@@ -79,6 +79,10 @@ The datasets can be loaded into spreadsheets, relational databases, graph databa
 
 The enumeration and order in BibleData-Commandments follow Rambam's Mishneh Torah, with slight variations for a Messianic Gentile perspective. Each `commandment_concept` is a short title that generally summarizes the plain reading of the cited verse, so its scope may be broader or narrower than the traditional ruling. For example, 168 speaks of offering a castrated animal, while the traditional ruling forbids castration itself. The `sefer_hachinuch_number` column is a cross-reference to the section of Sefer HaChinukh that gives the traditional treatment.
 
+### About the People
+
+The `surname` column was removed from BibleData-Person in December 2026. Full names and other names are in BibleData-PersonLabel. If you read the file by column position, columns after `person_name` have moved left by one.
+
 ## Contributing
 
 Contributions of any kind are warmly welcomed — whether corrections, new entries, removal of duplicates, additional fields, or improved documentation.
