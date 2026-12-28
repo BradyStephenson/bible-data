@@ -75,6 +75,10 @@ print(len(descendants_of_aaron))
 
 The datasets can be loaded into spreadsheets, relational databases, graph databases, or any analysis environment of your choosing.  
 
+### About the Commandments
+
+The enumeration and order in BibleData-Commandments follow Rambam's Mishneh Torah, with slight variations for a Messianic Gentile perspective. Each `commandment_concept` is a short title that generally summarizes the plain reading of the cited verse, so its scope may be broader or narrower than the traditional ruling. For example, 168 speaks of offering a castrated animal, while the traditional ruling forbids castration itself. The `sefer_hachinuch_number` column is a cross-reference to the section of Sefer HaChinukh that gives the traditional treatment.
+
 ## Contributing
 
 Contributions of any kind are warmly welcomed — whether corrections, new entries, removal of duplicates, additional fields, or improved documentation.
