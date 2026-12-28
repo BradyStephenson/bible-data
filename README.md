@@ -65,12 +65,16 @@ All files are provided as CSV format for broad compatibility.
 ```python
 import pandas as pd
 
-# Example: Load people data
-df = pd.read_csv('BibleData-Person.csv')
+# Example: Load relationship data
+# Each row reads: person_id_1 is the relationship_type of person_id_2
+df = pd.read_csv('BibleData-PersonRelationship.csv')
 
-# Quick example query
-descendants_of_aaron = df[df['related_to'].str.contains('Aaron', na=False)]
-print(len(descendants_of_aaron))
+# Quick example query: people recorded as a son, daughter, or descendant of Aaron
+descendants_of_aaron = df[
+    (df['person_id_2'] == 'Aaron_1')
+    & df['relationship_type'].isin(['son', 'daughter', 'descendant'])
+]
+print(descendants_of_aaron['person_id_1'].nunique())
 ```
 
 The datasets can be loaded into spreadsheets, relational databases, graph databases, or any analysis environment of your choosing.  
