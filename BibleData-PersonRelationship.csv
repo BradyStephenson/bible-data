@@ -709,8 +709,8 @@ Judith_1:Jalam_1:707,707,Judith_1,mother,Jalam_1,explicit,GEN 36:5,
 Jalam_1:Judith_1:708,708,Jalam_1,son,Judith_1,inferred,GEN 36:5,
 Esau_1:Korah_1:709,709,Esau_1,father,Korah_1,inferred,GEN 36:5,
 Korah_1:Esau_1:710,710,Korah_1,son,Esau_1,inferred,GEN 36:5,
-Judith_1:Korah_1:711,711,Judith_1,mother,Korah_1,explicit,GEN 36:5,Judith is also called Oholibama (Gen 36:2)
-Korah_1:Judith_1:712,712,Korah_1,son,Judith_1,inferred,GEN 36:5,Judith is also called Oholibama (Gen 36:2)
+Judith_1:Korah_1:711,711,Judith_1,mother,Korah_1,explicit,GEN 36:5,Judith is also called Oholibama (GEN 36:2)
+Korah_1:Judith_1:712,712,Korah_1,son,Judith_1,inferred,GEN 36:5,Judith is also called Oholibama (GEN 36:2)
 Eliphaz_1:Teman_1:713,713,Eliphaz_1,father,Teman_1,inferred,GEN 36:11,
 Teman_1:Eliphaz_1:714,714,Teman_1,son,Eliphaz_1,explicit,GEN 36:11,
 Eliphaz_1:Omar_1:715,715,Eliphaz_1,father,Omar_1,inferred,GEN 36:11,
@@ -735,8 +735,8 @@ Reuel_1:Shammah_1:733,733,Reuel_1,father,Shammah_1,inferred,GEN 36:13,
 Shammah_1:Reuel_1:734,734,Shammah_1,son,Reuel_1,explicit,GEN 36:13,
 Reuel_1:Mizzah_1:735,735,Reuel_1,father,Mizzah_1,inferred,GEN 36:13,
 Mizzah_1:Reuel_1:736,736,Mizzah_1,son,Reuel_1,inferred,GEN 36:13,
-Eliphaz_1:Korah_2:737,737,Eliphaz_1,father,Korah_2,inferred,GEN 36:16,Not enumerated in the list of sons (Gen 36:11-12) but counted in the list of chiefs (Gen 36:15-16) as a son of Eliphaz.
-Korah_2:Eliphaz_1:738,738,Korah_2,son,Eliphaz_1,explicit,GEN 36:16,Not enumerated in the list of sons (Gen 36:11-12) but counted in the list of chiefs (Gen 36:15-16) as a son of Eliphaz.
+Eliphaz_1:Korah_2:737,737,Eliphaz_1,father,Korah_2,inferred,GEN 36:16,Not enumerated in the list of sons (GEN 36:11-12) but counted in the list of chiefs (GEN 36:15-16) as a son of Eliphaz.
+Korah_2:Eliphaz_1:738,738,Korah_2,son,Eliphaz_1,explicit,GEN 36:16,Not enumerated in the list of sons (GEN 36:11-12) but counted in the list of chiefs (GEN 36:15-16) as a son of Eliphaz.
 Seir_1:Lotan_1:739,739,Seir_1,father,Lotan_1,inferred,GEN 36:20,
 Lotan_1:Seir_1:740,740,Lotan_1,son,Seir_1,explicit,GEN 36:20,
 Seir_1:Shobal_1:741,741,Seir_1,father,Shobal_1,inferred,GEN 36:20,
@@ -985,7 +985,7 @@ Gershon_1:Libni_1:983,983,Gershon_1,father,Libni_1,inferred,EXO 6:17,
 Libni_1:Gershon_1:984,984,Libni_1,son,Gershon_1,explicit,EXO 6:17,
 Gershon_1:Shimei_1:985,985,Gershon_1,father,Shimei_1,inferred,EXO 6:17,
 Shimei_1:Gershon_1:986,986,Shimei_1,son,Gershon_1,explicit,EXO 6:17,
-Kohath_1:Amram_1:987,987,Kohath_1,father,Amram_1,inferred,"EXO 6:18, NUM 26:58",
+Kohath_1:Amram_1:987,987,Kohath_1,father,Amram_1,inferred,EXO 6:18,See also NUM 26:58
 Amram_1:Kohath_1:988,988,Amram_1,son,Kohath_1,explicit,EXO 6:18,
 Kohath_1:Izhar_1:989,989,Kohath_1,father,Izhar_1,inferred,EXO 6:18,
 Izhar_1:Kohath_1:990,990,Izhar_1,son,Kohath_1,explicit,EXO 6:18,
@@ -999,16 +999,16 @@ Merari_1:Mushi_1:997,997,Merari_1,father,Mushi_1,inferred,EXO 6:19,
 Mushi_1:Merari_1:998,998,Mushi_1,son,Merari_1,explicit,EXO 6:19,
 Kohath_1:Jochebed_1:999,999,Kohath_1,brother,Jochebed_1,inferred,EXO 6:20,
 Jochebed_1:Kohath_1:1000,1000,Jochebed_1,sister,Kohath_1,explicit,EXO 6:20,
-Amram_1:Jochebed_1:1001,1001,Amram_1,husband,Jochebed_1,inferred,"EXO 6:20, NUM 26:59",
-Jochebed_1:Amram_1:1002,1002,Jochebed_1,wife,Amram_1,explicit,"EXO 6:20, NUM 26:59",
-Amram_1:Aaron_1:1003,1003,Amram_1,father,Aaron_1,explicit,"EXO 6:20, NUM 26:59",
-Aaron_1:Amram_1:1004,1004,Aaron_1,son,Amram_1,inferred,"EXO 6:20, NUM 26:59",
-Jochebed_1:Aaron_1:1005,1005,Jochebed_1,mother,Aaron_1,explicit,"EXO 6:20, NUM 26:59",
-Aaron_1:Jochebed_1:1006,1006,Aaron_1,son,Jochebed_1,inferred,"EXO 6:20, NUM 26:59",
-Amram_1:Moses_1:1007,1007,Amram_1,father,Moses_1,explicit,"EXO 6:20, NUM 26:59",
-Moses_1:Amram_1:1008,1008,Moses_1,son,Amram_1,inferred,"EXO 6:20, NUM 26:59",
-Jochebed_1:Moses_1:1009,1009,Jochebed_1,mother,Moses_1,explicit,"EXO 6:20, NUM 26:59",
-Moses_1:Jochebed_1:1010,1010,Moses_1,son,Jochebed_1,inferred,"EXO 6:20, NUM 26:59",
+Amram_1:Jochebed_1:1001,1001,Amram_1,husband,Jochebed_1,inferred,EXO 6:20,See also NUM 26:59
+Jochebed_1:Amram_1:1002,1002,Jochebed_1,wife,Amram_1,explicit,EXO 6:20,See also NUM 26:59
+Amram_1:Aaron_1:1003,1003,Amram_1,father,Aaron_1,explicit,EXO 6:20,See also NUM 26:59
+Aaron_1:Amram_1:1004,1004,Aaron_1,son,Amram_1,inferred,EXO 6:20,See also NUM 26:59
+Jochebed_1:Aaron_1:1005,1005,Jochebed_1,mother,Aaron_1,explicit,EXO 6:20,See also NUM 26:59
+Aaron_1:Jochebed_1:1006,1006,Aaron_1,son,Jochebed_1,inferred,EXO 6:20,See also NUM 26:59
+Amram_1:Moses_1:1007,1007,Amram_1,father,Moses_1,explicit,EXO 6:20,See also NUM 26:59
+Moses_1:Amram_1:1008,1008,Moses_1,son,Amram_1,inferred,EXO 6:20,See also NUM 26:59
+Jochebed_1:Moses_1:1009,1009,Jochebed_1,mother,Moses_1,explicit,EXO 6:20,See also NUM 26:59
+Moses_1:Jochebed_1:1010,1010,Moses_1,son,Jochebed_1,inferred,EXO 6:20,See also NUM 26:59
 Izhar_1:Korah_3:1011,1011,Izhar_1,father,Korah_3,inferred,EXO 6:21,
 Korah_3:Izhar_1:1012,1012,Korah_3,son,Izhar_1,explicit,EXO 6:21,
 Izhar_1:Nepheg_1:1013,1013,Izhar_1,father,Nepheg_1,inferred,EXO 6:21,
@@ -1029,20 +1029,20 @@ Elisheba_1:Nahshon_1:1027,1027,Elisheba_1,sister,Nahshon_1,explicit,EXO 6:23,
 Nahshon_1:Elisheba_1:1028,1028,Nahshon_1,brother,Elisheba_1,inferred,EXO 6:23,
 Amminadab_1:Nahshon_1:1029,1029,Amminadab_1,father,Nahshon_1,inferred,EXO 6:23,
 Nahshon_1:Amminadab_1:1030,1030,Nahshon_1,son,Amminadab_1,inferred,EXO 6:23,
-Aaron_1:Nadab_1:1031,1031,Aaron_1,father,Nadab_1,inferred,"EXO 6:23, NUM 26:60",
-Nadab_1:Aaron_1:1032,1032,Nadab_1,son,Aaron_1,inferred,"EXO 6:23, NUM 26:60",
+Aaron_1:Nadab_1:1031,1031,Aaron_1,father,Nadab_1,inferred,EXO 6:23,See also NUM 26:60
+Nadab_1:Aaron_1:1032,1032,Nadab_1,son,Aaron_1,inferred,EXO 6:23,See also NUM 26:60
 Elisheba_1:Nadab_1:1033,1033,Elisheba_1,mother,Nadab_1,inferred,EXO 6:23,
 Nadab_1:Elisheba_1:1034,1034,Nadab_1,son,Elisheba_1,inferred,EXO 6:23,
-Aaron_1:Abihu_1:1035,1035,Aaron_1,father,Abihu_1,inferred,"EXO 6:23, NUM 26:60",
-Abihu_1:Aaron_1:1036,1036,Abihu_1,son,Aaron_1,inferred,"EXO 6:23, NUM 26:60",
+Aaron_1:Abihu_1:1035,1035,Aaron_1,father,Abihu_1,inferred,EXO 6:23,See also NUM 26:60
+Abihu_1:Aaron_1:1036,1036,Abihu_1,son,Aaron_1,inferred,EXO 6:23,See also NUM 26:60
 Elisheba_1:Abihu_1:1037,1037,Elisheba_1,mother,Abihu_1,inferred,EXO 6:23,
 Abihu_1:Elisheba_1:1038,1038,Abihu_1,son,Elisheba_1,inferred,EXO 6:23,
-Aaron_1:Eleazar_1:1039,1039,Aaron_1,father,Eleazar_1,inferred,"EXO 6:23, NUM 26:60",
-Eleazar_1:Aaron_1:1040,1040,Eleazar_1,son,Aaron_1,inferred,"EXO 6:23, NUM 26:60",
+Aaron_1:Eleazar_1:1039,1039,Aaron_1,father,Eleazar_1,inferred,EXO 6:23,See also NUM 26:60
+Eleazar_1:Aaron_1:1040,1040,Eleazar_1,son,Aaron_1,inferred,EXO 6:23,See also NUM 26:60
 Elisheba_1:Eleazar_1:1041,1041,Elisheba_1,mother,Eleazar_1,inferred,EXO 6:23,
 Eleazar_1:Elisheba_1:1042,1042,Eleazar_1,son,Elisheba_1,inferred,EXO 6:23,
-Aaron_1:Ithamar_1:1043,1043,Aaron_1,father,Ithamar_1,inferred,"EXO 6:23, NUM 26:60",
-Ithamar_1:Aaron_1:1044,1044,Ithamar_1,son,Aaron_1,inferred,"EXO 6:23, NUM 26:60",
+Aaron_1:Ithamar_1:1043,1043,Aaron_1,father,Ithamar_1,inferred,EXO 6:23,See also NUM 26:60
+Ithamar_1:Aaron_1:1044,1044,Ithamar_1,son,Aaron_1,inferred,EXO 6:23,See also NUM 26:60
 Elisheba_1:Ithamar_1:1045,1045,Elisheba_1,mother,Ithamar_1,inferred,EXO 6:23,
 Ithamar_1:Elisheba_1:1046,1046,Ithamar_1,son,Elisheba_1,inferred,EXO 6:23,
 Korah_3:Assir_1:1047,1047,Korah_3,father,Assir_1,inferred,EXO 6:24,
@@ -1055,10 +1055,10 @@ Eleazar_1:Phinehas_1:1053,1053,Eleazar_1,father,Phinehas_1,inferred,EXO 6:25,
 Phinehas_1:Eleazar_1:1054,1054,Phinehas_1,son,Eleazar_1,inferred,EXO 6:25,
 Aaron_1:Miriam_1:1055,1055,Aaron_1,brother,Miriam_1,inferred,EXO 15:20,
 Miriam_1:Aaron_1:1056,1056,Miriam_1,sister,Aaron_1,explicit,EXO 15:20,
-Amram_1:Miriam_1:1057,1057,Amram_1,father,Miriam_1,inferred,"EXO 15:20, NUM 26:59",
-Miriam_1:Amram_1:1058,1058,Miriam_1,daughter,Amram_1,inferred,"EXO 15:20, NUM 26:59",
-Jochebed_1:Miriam_1:1059,1059,Jochebed_1,mother,Miriam_1,inferred,"EXO 15:20, NUM 26:59",
-Miriam_1:Jochebed_1:1060,1060,Miriam_1,daughter,Jochebed_1,inferred,"EXO 15:20, NUM 26:59",
+Amram_1:Miriam_1:1057,1057,Amram_1,father,Miriam_1,inferred,NUM 26:59,See also EXO 15:20
+Miriam_1:Amram_1:1058,1058,Miriam_1,daughter,Amram_1,inferred,NUM 26:59,See also EXO 15:20
+Jochebed_1:Miriam_1:1059,1059,Jochebed_1,mother,Miriam_1,inferred,NUM 26:59,See also EXO 15:20
+Miriam_1:Jochebed_1:1060,1060,Miriam_1,daughter,Jochebed_1,inferred,NUM 26:59,See also EXO 15:20
 Moses_1:Miriam_1:1061,1061,Moses_1,brother,Miriam_1,inferred,EXO 15:20,
 Miriam_1:Moses_1:1062,1062,Miriam_1,sister,Moses_1,inferred,EXO 15:20,
 Moses_1:Eliezer_2:1063,1063,Moses_1,father,Eliezer_2,inferred,EXO 18:4,
@@ -1200,7 +1200,7 @@ Dathan_1:Eliab_2:1198,1198,Dathan_1,son,Eliab_2,explicit,NUM 16:1,
 Eliab_2:Abiram_1:1199,1199,Eliab_2,father,Abiram_1,inferred,NUM 16:1,
 Abiram_1:Eliab_2:1200,1200,Abiram_1,son,Eliab_2,explicit,NUM 16:1,
 Reuben_1:Eliab_2:1201,1201,Reuben_1,ancestor,Eliab_2,inferred,NUM 16:1,
-Eliab_2:Reuben_1:1202,1202,Eliab_2,descendant,Reuben_1,explicit,"NUM 16:1, NUM 26:8",
+Eliab_2:Reuben_1:1202,1202,Eliab_2,descendant,Reuben_1,explicit,NUM 16:1,See also NUM 26:8
 Peleth_1:On_1:1203,1203,Peleth_1,father,On_1,inferred,NUM 16:1,
 On_1:Peleth_1:1204,1204,On_1,son,Peleth_1,explicit,NUM 16:1,
 Reuben_1:Peleth_1:1205,1205,Reuben_1,ancestor,Peleth_1,inferred,NUM 16:1,"implied from Peleth's tribe field, which matches Reuben"
@@ -1339,8 +1339,8 @@ Jael_1:Sisera_1:1337,1337,Jael_1,killer,Sisera_1,explicit,JDG 4:21,
 Sisera_1:Jael_1:1338,1338,Sisera_1,victim,Jael_1,inferred,JDG 4:21,
 Joash_1:Gideon_1:1339,1339,Joash_1,father,Gideon_1,inferred,JDG 6:11,
 Gideon_1:Joash_1:1340,1340,Gideon_1,son,Joash_1,explicit,JDG 6:11,
-Iezer_1:Joash_1:1341,1341,Iezer_1,ancestor,Joash_1,inferred,JDG 6:11,Iezer_1 is the only person given the label Abiezer to this point. Iezer_1 is also of the tribe of Manasseh which aligns to Gideon's statement in Judges 6:15.
-Joash_1:Iezer_1:1342,1342,Joash_1,descendant,Iezer_1,explicit,JDG 6:11,Iezer_1 is the only person given the label Abiezer to this point. Iezer_1 is also of the tribe of Manasseh which aligns to Gideon's statement in Judges 6:15.
+Iezer_1:Joash_1:1341,1341,Iezer_1,ancestor,Joash_1,inferred,JDG 6:11,Iezer_1 is the only person given the label Abiezer to this point. Iezer_1 is also of the tribe of Manasseh which aligns to Gideon's statement in JDG 6:15.
+Joash_1:Iezer_1:1342,1342,Joash_1,descendant,Iezer_1,explicit,JDG 6:11,Iezer_1 is the only person given the label Abiezer to this point. Iezer_1 is also of the tribe of Manasseh which aligns to Gideon's statement in JDG 6:15.
 Gideon_1:Purah_1:1343,1343,Gideon_1,master,Purah_1,inferred,JDG 7:10,
 Purah_1:Gideon_1:1344,1344,Purah_1,servant,Gideon_1,explicit,JDG 7:10,
 Gideon_1:Jether_1:1345,1345,Gideon_1,father,Jether_1,inferred,JDG 8:20,firstborn of seventy sons
@@ -1349,8 +1349,8 @@ Gideon_1:Zebah_1:1347,1347,Gideon_1,killer,Zebah_1,explicit,JDG 8:21,
 Gideon_1:Zalmunna_1:1348,1348,Gideon_1,killer,Zalmunna_1,explicit,JDG 8:21,
 Zebah_1:Gideon_1:1349,1349,Zebah_1,victim,Gideon_1,inferred,JDG 8:21,
 Zalmunna_1:Gideon_1:1350,1350,Zalmunna_1,victim,Gideon_1,inferred,JDG 8:21,
-Gideon_1:Abimelech_2:1351,1351,Gideon_1,father,Abimelech_2,inferred,JDG 8:31,son through Gideon's concubine in Shechem (Judges 8:31)
-Abimelech_2:Gideon_1:1352,1352,Abimelech_2,son,Gideon_1,explicit,JDG 8:31,son through Gideon's concubine in Shechem (Judges 8:31)
+Gideon_1:Abimelech_2:1351,1351,Gideon_1,father,Abimelech_2,inferred,JDG 8:31,son through Gideon's concubine in Shechem (JDG 8:31)
+Abimelech_2:Gideon_1:1352,1352,Abimelech_2,son,Gideon_1,explicit,JDG 8:31,son through Gideon's concubine in Shechem (JDG 8:31)
 Gideon_1:Jotham_1:1353,1353,Gideon_1,father,Jotham_1,inferred,JDG 9:5,lastborn of seventy sons
 Jotham_1:Gideon_1:1354,1354,Jotham_1,son,Gideon_1,explicit,JDG 9:5,lastborn of seventy sons
 Ebed_1:Gaal_1:1355,1355,Ebed_1,father,Gaal_1,inferred,JDG 9:26,
@@ -1388,13 +1388,13 @@ Chilion_1:Naomi_1:1386,1386,Chilion_1,son,Naomi_1,explicit,RUT 1:2,
 Chilion_1:Orpah_1:1387,1387,Chilion_1,husband,Orpah_1,inferred,RUT 1:4,
 Orpah_1:Chilion_1:1388,1388,Orpah_1,wife,Chilion_1,explicit,RUT 1:4,
 Mahlon_1:Ruth_1:1389,1389,Mahlon_1,husband,Ruth_1,inferred,RUT 1:4,
-Ruth_1:Mahlon_1:1390,1390,Ruth_1,wife,Mahlon_1,explicit,"RUT 1:4, RUT 4:10",
+Ruth_1:Mahlon_1:1390,1390,Ruth_1,wife,Mahlon_1,explicit,RUT 4:10,See also RUT 1:4
 Naomi_1:Orpah_1:1391,1391,Naomi_1,mother-in-law,Orpah_1,inferred,RUT 1:6,
 Orpah_1:Naomi_1:1392,1392,Orpah_1,daughter-in-law,Naomi_1,explicit,RUT 1:6,
 Naomi_1:Ruth_1:1393,1393,Naomi_1,mother-in-law,Ruth_1,inferred,RUT 1:6,
 Ruth_1:Naomi_1:1394,1394,Ruth_1,daughter-in-law,Naomi_1,explicit,RUT 1:6,
-Boaz_1:Ruth_1:1395,1395,Boaz_1,husband,Ruth_1,inferred,"RUT 4:10, RUT 4:13",
-Ruth_1:Boaz_1:1396,1396,Ruth_1,wife,Boaz_1,explicit,"RUT 4:10, RUT 4:13",
+Boaz_1:Ruth_1:1395,1395,Boaz_1,husband,Ruth_1,inferred,RUT 4:13,See also RUT 4:10
+Ruth_1:Boaz_1:1396,1396,Ruth_1,wife,Boaz_1,explicit,RUT 4:13,See also RUT 4:10
 Boaz_1:Obed_1:1397,1397,Boaz_1,father,Obed_1,inferred,RUT 4:13,
 Obed_1:Boaz_1:1398,1398,Obed_1,son,Boaz_1,inferred,RUT 4:13,
 Ruth_1:Obed_1:1399,1399,Ruth_1,mother,Obed_1,inferred,RUT 4:13,
@@ -1454,7 +1454,7 @@ Saul_1:Kish_1:1452,1452,Saul_1,son,Kish_1,explicit,1SA 9:2,
 Ben-ammi_1:Nahash_1:1453,1453,Ben-ammi_1,ancestor,Nahash_1,inferred,1SA 11:2,Ammonite = descendant of Ben-ammi (GEN 19:38)
 Nahash_1:Ben-ammi_1:1454,1454,Nahash_1,descendant,Ben-ammi_1,explicit,1SA 11:2,Ammonite = descendant of Ben-ammi (GEN 19:38)
 Saul_1:Jonathan_2:1455,1455,Saul_1,father,Jonathan_2,inferred,1SA 13:16,
-Jonathan_2:Saul_1:1456,1456,Jonathan_2,son,Saul_1,explicit,"1SA 13:16, 1SA 14:1",
+Jonathan_2:Saul_1:1456,1456,Jonathan_2,son,Saul_1,explicit,1SA 13:16,See also 1SA 14:1
 Ahitub_1:Ahijah_1:1457,1457,Ahitub_1,father,Ahijah_1,inferred,1SA 14:3,
 Ahijah_1:Ahitub_1:1458,1458,Ahijah_1,son,Ahitub_1,explicit,1SA 14:3,
 Ahitub_1:Ichabod_1:1459,1459,Ahitub_1,brother,Ichabod_1,explicit,1SA 14:3,
@@ -1793,8 +1793,8 @@ Jeroboam_1:Abijah_2:1791,1791,Jeroboam_1,father,Abijah_2,inferred,1KI 14:1,
 Abijah_2:Jeroboam_1:1792,1792,Abijah_2,son,Jeroboam_1,explicit,1KI 14:1,
 Jeroboam_1:Nadab_2:1793,1793,Jeroboam_1,father,Nadab_2,inferred,1KI 14:20,
 Nadab_2:Jeroboam_1:1794,1794,Nadab_2,son,Jeroboam_1,explicit,1KI 14:20,
-Naamah_2:Rehoboam_1:1795,1795,Naamah_2,mother,Rehoboam_1,explicit,"1KI 14:21, 1KI 14:31",
-Rehoboam_1:Naamah_2:1796,1796,Rehoboam_1,son,Naamah_2,inferred,"1KI 14:21, 1KI 14:31",
+Naamah_2:Rehoboam_1:1795,1795,Naamah_2,mother,Rehoboam_1,explicit,1KI 14:21,See also 1KI 14:31
+Rehoboam_1:Naamah_2:1796,1796,Rehoboam_1,son,Naamah_2,inferred,1KI 14:21,See also 1KI 14:31
 Rehoboam_1:Abijam_1:1797,1797,Rehoboam_1,father,Abijam_1,inferred,1KI 14:31,
 Abijam_1:Rehoboam_1:1798,1798,Abijam_1,son,Rehoboam_1,explicit,1KI 14:31,
 Maacah_3:Abijam_1:1799,1799,Maacah_3,mother,Abijam_1,explicit,1KI 15:2,
@@ -1861,10 +1861,10 @@ Naaman_2:Ben-hadad_1:1859,1859,Naaman_2,army captain,Ben-hadad_1,explicit,2KI 5:
 Ben-hadad_1:Naaman_2:1860,1860,Ben-hadad_1,king,Naaman_2,inferred,2KI 5:1,
 Jehoram_1:Ahaziah_2:1861,1861,Jehoram_1,father,Ahaziah_2,inferred,2KI 8:25,
 Ahaziah_2:Jehoram_1:1862,1862,Ahaziah_2,son,Jehoram_1,explicit,2KI 8:25,
-Jehoram_1:Athaliah_1:1863,1863,Jehoram_1,husband,Athaliah_1,inferred,"2KI 8:18, 2KI 8:26",
-Athaliah_1:Jehoram_1:1864,1864,Athaliah_1,wife,Jehoram_1,inferred,"2KI 8:18, 2KI 8:26",
-Ahab_1:Athaliah_1:1865,1865,Ahab_1,father,Athaliah_1,inferred,"2KI 8:18, 2KI 8:26",
-Athaliah_1:Ahab_1:1866,1866,Athaliah_1,daughter,Ahab_1,explicit,"2KI 8:18, 2KI 8:26",
+Jehoram_1:Athaliah_1:1863,1863,Jehoram_1,husband,Athaliah_1,inferred,2KI 8:18,See also 2KI 8:26
+Athaliah_1:Jehoram_1:1864,1864,Athaliah_1,wife,Jehoram_1,inferred,2KI 8:18,See also 2KI 8:26
+Ahab_1:Athaliah_1:1865,1865,Ahab_1,father,Athaliah_1,inferred,2KI 8:18,See also 2KI 8:26
+Athaliah_1:Ahab_1:1866,1866,Athaliah_1,daughter,Ahab_1,explicit,2KI 8:18,See also 2KI 8:26
 Athaliah_1:Ahaziah_2:1867,1867,Athaliah_1,mother,Ahaziah_2,explicit,2KI 8:26,
 Ahaziah_2:Athaliah_1:1868,1868,Ahaziah_2,son,Athaliah_1,inferred,2KI 8:26,
 Nimshi_1:Jehoshaphat_4:1869,1869,Nimshi_1,father,Jehoshaphat_4,inferred,2KI 9:2,
@@ -4893,8 +4893,8 @@ Harim_2:Adna_2:4891,4891,Harim_2,father,Adna_2,inferred,NEH 12:15,
 Adna_2:Harim_2:4892,4892,Adna_2,son,Harim_2,explicit,NEH 12:15,
 Meraioth_3:Helkai_1:4893,4893,Meraioth_3,father,Helkai_1,inferred,NEH 12:15,
 Helkai_1:Meraioth_3:4894,4894,Helkai_1,son,Meraioth_3,explicit,NEH 12:15,
-Iddo_6:Zechariah_13:4895,4895,Iddo_6,grandfather,Zechariah_13,inferred,NEH 12:16,"NEH 12:16 says ""father"" but ZEC 1:1 and ZEH 1:7 specify ""grandfather"""
-Zechariah_13:Iddo_6:4896,4896,Zechariah_13,grandson,Iddo_6,explicit,NEH 12:16,"NEH 12:16 says ""father"" but ZEC 1:1 and ZEH 1:7 specify ""grandfather"""
+Iddo_6:Zechariah_13:4895,4895,Iddo_6,grandfather,Zechariah_13,inferred,NEH 12:16,"NEH 12:16 says ""father"" but ZEC 1:1 and ZEC 1:7 specify ""grandfather"""
+Zechariah_13:Iddo_6:4896,4896,Zechariah_13,grandson,Iddo_6,explicit,NEH 12:16,"NEH 12:16 says ""father"" but ZEC 1:1 and ZEC 1:7 specify ""grandfather"""
 Ginnethon_1:Meshullam_13:4897,4897,Ginnethon_1,father,Meshullam_13,inferred,NEH 12:16,
 Meshullam_13:Ginnethon_1:4898,4898,Meshullam_13,son,Ginnethon_1,explicit,NEH 12:16,
 Abijah_6:Zichri_12:4899,4899,Abijah_6,father,Zichri_12,inferred,NEH 12:17,
@@ -5125,8 +5125,8 @@ Shelemiah_8:Jucal_1:5123,5123,Shelemiah_8,father,Jucal_1,inferred,JER 38:1,
 Jucal_1:Shelemiah_8:5124,5124,Jucal_1,son,Shelemiah_8,explicit,JER 38:1,
 Malchijah_10:Pashhur_4:5125,5125,Malchijah_10,father,Pashhur_4,inferred,JER 38:1,
 Pashhur_4:Malchijah_10:5126,5126,Pashhur_4,son,Malchijah_10,explicit,JER 38:1,
-Mattaniah_1:Malchijah_10:5127,5127,Mattaniah_1,father,Malchijah_10,inferred,JER 38:6,Mattaniah's name was changed to Zedekiah (2Kings 24:17)
-Malchijah_10:Mattaniah_1:5128,5128,Malchijah_10,son,Mattaniah_1,explicit,JER 38:6,Mattaniah's name was changed to Zedekiah (2Kings 24:17)
+Mattaniah_1:Malchijah_10:5127,5127,Mattaniah_1,father,Malchijah_10,inferred,JER 38:6,Mattaniah's name was changed to Zedekiah (2KI 24:17)
+Malchijah_10:Mattaniah_1:5128,5128,Malchijah_10,son,Mattaniah_1,explicit,JER 38:6,Mattaniah's name was changed to Zedekiah (2KI 24:17)
 Kareah_1:Jonathan_14:5129,5129,Kareah_1,father,Jonathan_14,inferred,JER 40:8,
 Jonathan_14:Kareah_1:5130,5130,Jonathan_14,son,Kareah_1,explicit,JER 40:8,
 Hoshaiah_2:Jaazaniah_1:5131,5131,Hoshaiah_2,father,Jaazaniah_1,inferred,JER 42:1,"This is the first place where Hoshaiah is named. Elsewhere he is called ""the Maacathite""."

@@ -17,7 +17,7 @@ Jabal_1_1,Jabal_1,Jabal,יָבָל,yaval,,H2989,Ιωβελ,Iobel,,none,GEN 4:20,
 Jubal_1_1,Jubal_1,Jubal,יוּבַל,yuval,,H3106,Ιουβαλ,Ioubal,,none,GEN 4:21,proper name,,,1,16
 Tubal-cain_1_1,Tubal-cain_1,Tubal-cain,תּ֣וּבַל קַ֔יִן,tuval qayin,,H8423,Θοβελ,THobel,,none,GEN 4:22,proper name,,,1,17
 Naamah_1_1,Naamah_1,Naamah,נַעֲמָה,naamah,pleasant,H5279,Νοεμα,Noema,,none,GEN 4:22,proper name,,,1,18
-Seth_1_1,Seth_1,Seth,שֵׁת,shet,"determined, granted, Ge 4:25; restitution",H8352,Σηθ,Seth,,G4589,GEN 4:25,proper name,,,1,19
+Seth_1_1,Seth_1,Seth,שֵׁת,shet,"determined, granted, GEN 4:25; restitution",H8352,Σηθ,Seth,,G4589,GEN 4:25,proper name,,,1,19
 Enosh_1_1,Enosh_1,Enosh,אֱנ֑וֹשׁ,enosh,[mortal] man,H583,Ενως,Enos,,G1800,GEN 4:26,proper name,,,1,20
 Kenan_1_1,Kenan_1,Kenan,קֵינָֽן,qeynan,,H7018,Καιναν,Kainan,,G2536,GEN 5:10,proper name,,,1,21
 Mahalalel_1_1,Mahalalel_1,Mahalalel,מַֽהֲלַלְאֵ֔ל,mahalalel,praise of G-d [El],H4111,Μαλελεήλ,Malele'el,,G3121,GEN 5:13,proper name,,,1,22
@@ -535,11 +535,11 @@ Salu_1_1,Salu_1,Salu,סָל֑וּא,salu,restored,H5543c,Σαλω,Salō,,none,NUM
 Cozbi_1_1,Cozbi_1,Cozbi,כָּזְבִּ֣י,kazəbiy,deceitful; luxuriant,H3579,Χασβι,Xasbi,,none,NUM 25:15,proper name,,,1,534
 Zur_1_1,Zur_1,Zur,צ֑וּר,tsur,rock,H6698,Σουρ,Sour,,none,NUM 25:15,proper name,,,1,535
 Jemuel_1_2,Jemuel_1,Nemuel,נְמוּאֵל,nəmuel,,H5241,Ναμουηλ,Namouēl,,none,NUM 26:12,proper name,,Corruption in the Hebrew (since the Greek matches the corrupted י -> נ)? In GEN 46:10 and EXO 6:15 this is Jemuel. Nemuelites (NUM 26:12),2,536
-Zohar_2_2,Zohar_2,Zerah,זֶרַח,zerach,"dawning, shining or flashing [red or scarlet] light",H2226,Ζαρα,Zara,,none,NUM 26:13,proper name,,Corruption in the Hebrew?  Transposition of זחר (Gen 46:10) to זרח (NUM 26:13)? The Greek follows NUM 26. Zerahites (NUM 26:13),2,537
+Zohar_2_2,Zohar_2,Zerah,זֶרַח,zerach,"dawning, shining or flashing [red or scarlet] light",H2226,Ζαρα,Zara,,none,NUM 26:13,proper name,,Corruption in the Hebrew?  Transposition of זחר (GEN 46:10) to זרח (NUM 26:13)? The Greek follows NUM 26. Zerahites (NUM 26:13),2,537
 Ziphion_1_2,Ziphion_1,Zephon,צָפוֹן,tsafon,"north, northern",H6827,Σαφων,Saphōn,,none,NUM 26:15,proper name,,Corruption in the Hebrew? NUM 26:24 in Rahlf's Septuaginta.  Zephonites (NUM 26:15),2,538
 Ezbon_1_2,Ezbon_1,Ozni,אָזְנִי,azəniy,"my ear, my hearing",H244a,Αζενι,Azeni,,none,NUM 26:16,proper name,,Corruption in the Hebrew? NUM 26:25 in Rahlf's Septuaginta. Oznites (NUM 26:16),2,539
-Puvvah_1_2,Puvvah_1,Puvah,פֻּוָּה,puvah,,H6312,Φουα,PHoua,,none,NUM 26:23,proper name,,"Variant English spelling (why did the Gen 26:13 transliteration have two ""v""s?)",2,540
-Iob_1_2,Iob_1,Jashub,יָשׁוּב,yashuv,he returns,H3437,Ιασουβ,Iasoub,,none,NUM 26:24,proper name,,Full name of Iob from Gen 46:13? Jashubites (NUM 26:24) NUM 26:20 in Rahlf's Septuaginta.,2,541
+Puvvah_1_2,Puvvah_1,Puvah,פֻּוָּה,puvah,,H6312,Φουα,PHoua,,none,NUM 26:23,proper name,,"Variant English spelling (why did the GEN 46:13 transliteration have two ""v""s?)",2,540
+Iob_1_2,Iob_1,Jashub,יָשׁוּב,yashuv,he returns,H3437,Ιασουβ,Iasoub,,none,NUM 26:24,proper name,,Full name of Iob from GEN 46:13? Jashubites (NUM 26:24) NUM 26:20 in Rahlf's Septuaginta.,2,541
 Nemuel_1_1,Nemuel_1,Nemuel,נְמוּאֵל,nəmuel,,H5241,Ναμουηλ,Namouēl,,none,NUM 26:9,proper name,,,1,542
 Gilead_1_1,Gilead_1,Gilead,גִּלְעָ֑ד,giləad,[perhaps] monument of stones,H1568,Γαλααδ,Galaad,,none,NUM 26:29,proper name,,The Rahlfs Septuaginta equivalent verse is NUM 26:33. Gileadites (NUM 26:30),1,543
 Iezer_1_1,Iezer_1,Iezer,אִיעֶ֕זֶר,iyezer,my [father] is help,H372,Αχιεζερ,Axiezer,,none,NUM 26:30,proper name,,The Rahlfs Septuaginta equivalent verse is NUM 26:34. Iezerites (NUM 26:30),1,544
@@ -637,8 +637,8 @@ King of Aphek_1_1,King of Aphek_1,King of Aphek,מֶ֤לֶךְ אֲפֵק֙,mele
 King of Lasharon_1_1,King of Lasharon_1,King of Lasharon,לֶךְ לַשָּׁר֖וֹן,melek lasharon,king of Lasharon,"H4428, H8289",[none],,,,JOS 12:18,title,,Possible scribal compression of Aphek and Lasharon into a single name in the Greek?,1,636
 King of Shimron-meron_1_1,King of Shimron-meron_1,King of Shimron-meron,מֶלֶךְ שִׁמְרוֹן מְראוֹן,melek shiməron məron,king of Shimron-meron,"H4428, H8112","βασιλέα Συμοων, βασιλέα Μαρρων","basiléa Symoōn, basiléa Marrōn","king of Shimron, king of Meron","G935, none, G935, none",JOS 12:20,title,,,1,637
 King of Taanach_1_1,King of Taanach_1,King of Taanach,מֶ֤לֶךְ תַּעְנַךְ֙,melek taanakh,king of Taanach,"H4428, H8590",βασιλέα Ταναχ,basiléa Tanax,king of Taanach,"G935, none",JOS 12:21,title,,,1,638
-King of Megiddo_1_1,King of Megiddo_1,King of Megiddo,מֶ֥לֶךְ מְגִדּ֖וֹ,melek məgido,king of Megiddo,"H4428, H4023b",βασιλέα Μαγεδων,basiléa Magedōn,king of Megiddo,"G935, none",JOS 12:21,title,,The Rahlfs Septuaginta equivalent verse is Josh 12:22,1,639
-King of Kedesh_1_1,King of Kedesh_1,King of Kedesh,מֶ֤לֶךְ קֶ֙דֶשׁ֙,melek qedesh,king of Kedesh,"H4428, H6943",βασιλέα Καδης,basiléa Kadēs,king of Kedesh,"G935, none",JOS 12:22,title,,The Rahlfs Septuaginta equivalent verse is Josh 12:21,1,640
+King of Megiddo_1_1,King of Megiddo_1,King of Megiddo,מֶ֥לֶךְ מְגִדּ֖וֹ,melek məgido,king of Megiddo,"H4428, H4023b",βασιλέα Μαγεδων,basiléa Magedōn,king of Megiddo,"G935, none",JOS 12:21,title,,The Rahlfs Septuaginta equivalent verse is JOS 12:22,1,639
+King of Kedesh_1_1,King of Kedesh_1,King of Kedesh,מֶ֤לֶךְ קֶ֙דֶשׁ֙,melek qedesh,king of Kedesh,"H4428, H6943",βασιλέα Καδης,basiléa Kadēs,king of Kedesh,"G935, none",JOS 12:22,title,,The Rahlfs Septuaginta equivalent verse is JOS 12:21,1,640
 King of Jokneam_1_1,King of Jokneam_1,King of Jokneam,מֶֽלֶךְ־יָקְנֳעָ֥ם,melek yaqənaam,king of Jokneam,"H4428, H3362",βασιλέα Ιεκοναμ,basiléa Iekonam,king of Jokneam,"G935, none",JOS 12:22,title,,,1,641
 King of Dor_1_1,King of Dor_1,King of Dor,מֶ֥לֶךְ דּ֛וֹר,melek dor,king of Dor,"H4428, H1756",βασιλέα Δωρ,basiléa Dōr,king of Dor,"G935, none",JOS 12:23,title,,,1,642
 King of Goiim in Gilgal_1_1,King of Goiim in Gilgal_1,King of Goiim in Gilgal,מֶֽלֶךְ־גּוֹיִ֥ם לְגִלְגָּ֖ל,melek goyim ləgiləgal,king of Goiim in Gilgal,"H4428, H1471, H1537","βασιλέα Γωιμ τῆς Γαλιλαίας,",basiléa Gōim tē̂s Galilaías,king of Goiim in Galilee,"G935, none, G1056",JOS 12:23,title,,,1,643
@@ -832,7 +832,7 @@ Rehob_1_1,Rehob_1,Rehob,רְחֹב,rəchov,"broad, wide [place, market]",H7340,�
 Hadadezer_1_2,Hadadezer_1,King of Zobah,מֶ֣לֶךְ צוֹבָ֑ה,melek tsobah,king of Zobah,"H4427, H6678",βασιλέα Σουβα,basiléa Souba,,"G935, none",2SA 8:3,title,,,2,831
 Toi_1_1,Toi_1,Toi,תֹּעוּ,tou,,H8583,Θοου,Thoou,,none,2SA 8:9,proper name,,,1,832
 Toi_1_2,Toi_1,King of Hamath,מֶ֣לֶךְ חֲמָ֑ת,malekh chamat,king of Hamath,"H4428, H2574",βασιλεὺς Ημαθ,basileùs Ēmath,,"G935, none",2SA 8:9,title,,,2,833
-Joram_1_1,Joram_1,Joram,יוֹרָם,yoram,y-h-v-h is exalted,H3141,Ιεδδουραν,Ieddouran,,none,2SA 8:10,proper name,,Hadoram in 1CHR 18:10,1,834
+Joram_1_1,Joram_1,Joram,יוֹרָם,yoram,y-h-v-h is exalted,H3141,Ιεδδουραν,Ieddouran,,none,2SA 8:10,proper name,,Hadoram in 1CH 18:10,1,834
 Jehoshaphat_1_1,Jehoshaphat_1,Jehoshaphat,יְהוֹשָׁפָט,yəhoshafat,y-h-v-h has judged,H3092,Ἰωσαφάτ,Iōsaphát,,G2498,2SA 8:16,proper name,,,1,835
 Ahilud_1_1,Ahilud_1,Ahilud,אֲחִילוּד,achiylud,[my] brother is born,H286,Αχια,Axia,,none,2SA 8:16,proper name,,,1,836
 Jehoshaphat_1_2,Jehoshaphat_1,recorder,מַזְכִּיר,mazəkhiyr,"recorder, clerk, secretary",H2142,ὑπομνημάτων,hypomnēmátōn,,none,2SA 8:16,title,,,2,837
@@ -2132,7 +2132,7 @@ Asharelah_1_1,Asharelah_1,Asharelah,אֲשַׂרְאֵלָה,asharəelah,,H841,Ε
 Gedaliah_2_1,Gedaliah_2,Gedaliah,גְּדַלְיָהוּ,gədaləyahu,great is y-h-v-h,H1436,Γοδολια,Godolia,,none,1CH 25:3,proper name,,,1,2131
 Zeri_1_1,Zeri_1,Zeri,צְרִי,tsəriy,balsam,H6874,Σουρι,Souri,,none,1CH 25:3,proper name,,,1,2132
 Jeshaiah_2_1,Jeshaiah_2,Jeshaiah,יְשַׁעְיָהוּ,yəshaəyahu,y-h-v-h will save,H3470,Ισαια,Isaia,,none,1CH 25:3,proper name,,,1,2133
-Shimei_10_1,Shimei_10,Shimei,[none],,,,Σεμεϊ,Semeï,,none,1CH 25:3,proper name,,This name is not present in the BHS text.,1,2134
+Shimei_10_1,Shimei_10,Shimei,[none],,,,Σεμεϊ,Semeï,,none,1CH 25:3,proper name,,This name is not present in the BHS text. (Septuagint numbering),1,2134
 Hashabiah_2_1,Hashabiah_2,Hashabiah,חֲשַׁבְיָהוּ,chashavəyahu,y-h-v-h has reckoned,H2811,Ασαβια,Asabia,,none,1CH 25:3,proper name,,,1,2135
 Mattithiah_3_1,Mattithiah_3,Mattithiah,מַתִּתְיָהוּ,matitəyahu,gift of y-h-v-h,H4993,Ματταθιας,Mattathias,,G3161,1CH 25:3,proper name,,,1,2136
 Bukkiah_1_1,Bukkiah_1,Bukkiah,בֻּקִּיָּהוּ,buqiyahu,proved of y-h-v-h,H1232,Βουκιας,Boukias,,none,1CH 25:4,proper name,,,1,2137
@@ -2667,7 +2667,7 @@ Zebina_1_1,Zebina_1,Zebina,זְבִינָא,zəviyna,"one bought, purchased",H20
 Jaddai_1_1,Jaddai_1,Jaddai,יַדַּו,yadav,,H3035,Ιαδαι,Iadai,,none,EZR 10:43,proper name,,,1,2666
 Joel_9_1,Joel_9,Joel,יוֹאֵ֔ל,yoel,y-h-v-h is G-d [El],H3100,Ιωηλ,Iōēl,,G2493,EZR 10:43,proper name,,,1,2667
 Benaiah_10_1,Benaiah_10,Benaiah,בְּנָיָה,bənayah,y-h-v-h has built,H1141,Βαναια,Banaia,,none,EZR 10:43,proper name,,,1,2668
-Artaxerxes_1_5,Artaxerxes_1,King of Babylon,מֶֽלֶךְ־בָּבֶ֛ל,melek bavel,king of Babel,"H4428, H894",βασιλεὺς Βαβυλῶνος,basileùs Babylō̂nos,,"G935, G897",EZR 13:6,title,,,5,2669
+Artaxerxes_1_5,Artaxerxes_1,King of Babylon,מֶֽלֶךְ־בָּבֶ֛ל,melek bavel,king of Babel,"H4428, H894",βασιλεὺς Βαβυλῶνος,basileùs Babylō̂nos,,"G935, G897",NEH 13:6,title,,,5,2669
 Hacaliah_1_1,Hacaliah_1,Hacaliah,חֲכַלְיָה,chakhaləyah,dark,H2446,Αχαλια,Axalia,,none,NEH 1:1,proper name,,,1,2670
 Hanani_4_1,Hanani_4,Hanani,חֲנָנִי,chananiy,gracious,H2607,Ανανι,Anani,,none,NEH 1:2,proper name,,,1,2671
 YHVH_1_51,YHVH_1,Great and Awesome G-d,הָאֵל הַגָּדוֹל וְהַנּוֹרָא,hael hagadol  vəhanora,the god the great and the awesome,"H410, H1419, H3372",ὁ ἰσχυρὸς ὁ μέγας καὶ ὁ φοβερός,o̔ i̓skhuròs o̔ mégas kaì o̔ phoberós,"the mighty, the great, and the fear-inducing (?)","G3588, G2478, G3588, G3173, G2352, G3588, G5398",NEH 1:5,title,Y,,51,2672
@@ -3016,26 +3016,26 @@ Keren-happuch_1_1,Keren-happuch_1,Keren-happuch,קֶרֶן הַפּוּךְ,qere
 David_1_9,David_1,His Annointed,מָשִׁיחַוֹ,mashiyachu,his [the LORD's] annointed,H4899,χριστοῦ,xristoû,his annointed,G5547,PSA 2:2,title,Y,,9,3015
 David_1_10,David_1,My King,מַלְכִּי,maləkhiy,my king,H4429,βασιλεὺς ὑπ̓ αὐτοῦ,basileùs hyp autoû,king of [from?] me,"G935, G5259, G846",PSA 2:6,title,Y,,10,3016
 David_1_11,David_1,My Son,בְּנִי,bəniy,my son,H1121,Υἱός,Hyiós,Son,G5207,PSA 2:7,title,Y,,11,3017
-YHVH_1_54,YHVH_1,G-d of my righteousness,אֱלֹהֵי צִדְקִי,elohiy tsidəqiy,god of my righteousness,"H430, H6664",θεὸς τῆς δικαιοσύνης μου,theòs tē̂s dikaiosýnēs mou,god of my righteousness,"G2316, G3588, G1343, G1473",PSA 4:1,title,Y,Psalm 4:2 in the BHS and Rahlfs Septuaginta,54,3018
-YHVH_1_55,YHVH_1,King,מֶ֣לֶךְ,mələkh,king,H4428,βασιλέα,basiléa,king,G935,PSA 5:2,title,Y,Psalm 5:3 in the BHS and Rahlfs Septuaginta,55,3019
-Cush_2_1,Cush_2,Cush,כּוּשׁ,kush,,H3568,Χουσι,Xousi,,none,PSA 7:0,proper name,,Psalm 7:1 in the BHS and Rahlfs Septuaginta,1,3020
-YHVH_1_56,YHVH_1,the LORD Most High,יְהוָה עֶלְיֽוֹן,y-h-v-h eləyon,[special name of G-d] Most High,"H3068, H5945",κυρίου τοῦ ὑψίστου,kyríou toû hypsístou,the lord most high,"G2962, G3588, G5310",PSA 7:17,title,Y,Psalm 7:18 in the BHS and Rahlfs Septuaginta,56,3021
-David_1_12,David_1,Your Holy One,חֲסִידְךָ,hasiydak,your holy one,H2623,ὅσιόν σου,hósión sou,your holy one,"G3741, G4771",PSA 16:10,title,Y,Psalm 16:10 in the BHS and Psalm 15:10 in Rahlfs Septuaginta,12,3022
+YHVH_1_54,YHVH_1,G-d of my righteousness,אֱלֹהֵי צִדְקִי,elohiy tsidəqiy,god of my righteousness,"H430, H6664",θεὸς τῆς δικαιοσύνης μου,theòs tē̂s dikaiosýnēs mou,god of my righteousness,"G2316, G3588, G1343, G1473",PSA 4:1,title,Y,PSA 4:2 in the BHS and Rahlfs Septuaginta,54,3018
+YHVH_1_55,YHVH_1,King,מֶ֣לֶךְ,mələkh,king,H4428,βασιλέα,basiléa,king,G935,PSA 5:2,title,Y,PSA 5:3 in the BHS and Rahlfs Septuaginta,55,3019
+Cush_2_1,Cush_2,Cush,כּוּשׁ,kush,,H3568,Χουσι,Xousi,,none,PSA 7:0,proper name,,PSA 7:1 in the BHS and Rahlfs Septuaginta,1,3020
+YHVH_1_56,YHVH_1,the LORD Most High,יְהוָה עֶלְיֽוֹן,y-h-v-h eləyon,[special name of G-d] Most High,"H3068, H5945",κυρίου τοῦ ὑψίστου,kyríou toû hypsístou,the lord most high,"G2962, G3588, G5310",PSA 7:17,title,Y,PSA 7:18 in the BHS and Rahlfs Septuaginta,56,3021
+David_1_12,David_1,Your Holy One,חֲסִידְךָ,hasiydak,your holy one,H2623,ὅσιόν σου,hósión sou,your holy one,"G3741, G4771",PSA 16:10,title,Y,PSA 16:10 in the BHS and PSA 15:10 in Rahlfs Septuaginta,12,3022
 YHVH_1_57,YHVH_1,Savior,מוֹשִׁיעַ,moshiya,"savior, deliverer, rescuer;",H4188a,[none],,,,PSA 17:7,title,Y,"This title is not present in the equivalent passage in Rahlfs' Septuaginta.  Rahlfs instead contains a verb phrase roughly translating as ""and send them as the lord, to save them"".",57,3023
-YHVH_1_58,YHVH_1,G-d of my salvation,אֱלוֹהֵי יִשְׁעִי,elohey yishəiy,god of my salvation,"H430, H3467",θεὸς τῆς σωτηρίας μου,theòs tē̂s sōtērías mou,god of my salvation,"G2316, G3588, G4991, G1473",PSA 18:46,title,Y,Psalm 18:47 in the BHS and Psalm 17:47 in Rahlfs Septuaginta,58,3024
-YHVH_1_59,YHVH_1,Redeemer,גֹאֲלֵ֖ךְ,galakh,"redeemer, deliverer, avenger",H1350,λυτρούμενός,lytroúmenós,"ransomer, redeemer, deliverer, liberator",G3084,PSA 19:14,title,Y,Psalm 19:15 in the BHS and Psalm 18:15 in Rahlfs Septuaginta,59,3025
+YHVH_1_58,YHVH_1,G-d of my salvation,אֱלוֹהֵי יִשְׁעִי,elohey yishəiy,god of my salvation,"H430, H3467",θεὸς τῆς σωτηρίας μου,theòs tē̂s sōtērías mou,god of my salvation,"G2316, G3588, G4991, G1473",PSA 18:46,title,Y,PSA 18:47 in the BHS and PSA 17:47 in Rahlfs Septuaginta,58,3024
+YHVH_1_59,YHVH_1,Redeemer,גֹאֲלֵ֖ךְ,galakh,"redeemer, deliverer, avenger",H1350,λυτρούμενός,lytroúmenós,"ransomer, redeemer, deliverer, liberator",G3084,PSA 19:14,title,Y,PSA 19:15 in the BHS and PSA 18:15 in Rahlfs Septuaginta,59,3025
 YHVH_1_60,YHVH_1,King of glory,מֶלֶךְ הַכָּבֽוֹד,melek hakavod,king [of] the glory,"H4428, H3519",βασιλεὺς τῆς δόξης,basileùs tē͂s dóxēs,king [of] the glory,"G935, G3588, G1391",PSA 24:7,title,Y,,60,3026
 YHVH_1_61,YHVH_1,G-d of Truth,אלֹהֵי אָמֵ֔ן,elohey amen,G-d [of] truth,"H430, H543",θεὸν τὸν ἀληθινόν,theòn tòn a̓lēthinón,G-d of truth,"G2316, G3588, G228",PSA 31:5,title,Y,,61,3027
-Achish_1_3,Achish_1,Abimelech,אֲבִימֶלֶךְ,aviymelekh,[my] father is king or [my] father is Molech,H40,Αβιμελεχ,Abimelex,,none,PSA 34:0,proper name,,Psalm 34:1 in the BHS and Psalm 33:1 in Rahlfs Septuaginta,3,3028
-YHVH_1_62,YHVH_1,Great King,מֶ֣לֶךְ גָּדוֹל,mələkh gadol,great king,"H4428, H1419",βασιλέως τοῦ μεγάλου,basiléōs tou͂ megálou,king the great,"G935, G3588, G3173",PSA 47:2,title,Y,Psalm 47:3 in the BHS and Rahlfs Septuaginta,62,3029
-YHVH_1_63,YHVH_1,King of all the earth,מֶלֶךְ כָּל־הָאָרֶץ,melek kal haarets,king of all land (earth),"H4428, H3605, H776",βασιλεὺς πάσης τῆς γῆς,basileùs pásēs tē̂s gē̂s,king [of] all the land (earth),"G935, G3956, G3588, G1093",PSA 47:7,title,Y,Psalm 47:8 in the BHS and Psalm 46:8 in Rahlfs Septuaginta.,63,3030
-YHVH_1_64,YHVH_1,G-d of Abraham,אֱלֹהֵי אַבְרָהָם,elohey avəraham,G-d [of] Abraham,"H430, H85",θεοῦ Αβρααμ,theou͂ Abraam,G-d [of] Abraham,"G2316, G11",PSA 47:9,title,Y,Psalm 47:10 in the BHS and Psalm 46:8 in Rahlfs Septuaginta,64,3031
-YHVH_1_65,YHVH_1,Lord G-D of Hosts,אֲדֹנָי יְהוִה צְבָאֽוֹת,adonay YHVH tsəvaəot,lord [special name of G-d] of hosts,"H113, H3068, H6635",κύριε κύριε τῶν δυνάμεων,kúrie kúrie tō͂n dunámeōn,"lord, lord of (military) power","G2962, G2962, G3588, G1411",PSA 69:6,title,Y,Psalm 69:7 in the BHS and Psalm 68:7 in Rahlfs Septuaginta,65,3032
-YHVH_1_66,YHVH_1,Shepherd of Israel,רֹעֵה יִשְׂרָאֵל,roeh yisərael,shepherd of Israel,"H7473, H3478",Ὁ ποιμαίνων τὸν Ισραηλ,poimaínōn tòn Israēl,shepherd of Israel,"G4165, G3588, G2474",PSA 80:1,title,Y,Psalm 80:2 in the BHS and Psalm 79:2 in Rahlfs Septuaginta.,66,3033
-YHVH_1_67,YHVH_1,G-d of Hosts,אֲדֹנָי צְבָאֽוֹת,adonay tsəvaəot,lord [of] hosts,"H113, H6635",κύριε ὁ θεὸς τῶν δυνάμεων,kúrie o̔ theòs tō͂n dunámeōn,lord the god of power,"G2962, G3588, G2316, G1411",PSA 80:7,title,Y,Psalm 80:8 in the BHS and Psalm 79:8 in Rahlfs Septuaginta.,67,3034
-YHVH_1_68,YHVH_1,Lord G-d,אֲדֹנָי אֱלֹהֵ֗ינוּ,adonay eloheynu,lord [our] g-d,"H113, H430",κυρίου τοῦ θεοῦ,kuríou tou͂ theou͂,lord [our] g-d,"G2962, G3588, G2316",PSA 90:17,title,Y,Psalm 89:17 in Rahlfs Septuaginta,68,3035
-YHVH_1_69,YHVH_1,G-d of vengeance,אֵל־נְקָמוֹת,el nəqamot,god of vengeance,"H410, H5360",θεὸς ἐκδικήσεων,theòs ekdikḗseōn,god of vengeance,"G2316, G1557",PSA 94:1,title,Y,Psalm 94:1 in the BHS and Psalm 93:1 in Rahlfs Septuaginta,69,3036
-YHVH_1_70,YHVH_1,Maker of heaven and earth,עֹשֵׂה שָׁמַיִם וָאָרֶץ,oseh shamayim vaarets,maker of heaven and earth,"H6213, H8064, H776",ποιήσαντι τὸν οὐρανὸν καὶ τὴν γῆν,poiḗsanti tòn ouranòn kaì tḕn gē̂n,maker of heaven and earth (land),"G4160, G3772, G1093",PSA 115:15,title,Y,Psalm 115:15 in the BHS and Psalm 113:23 in Rahlfs Septuaginta,70,3037
+Achish_1_3,Achish_1,Abimelech,אֲבִימֶלֶךְ,aviymelekh,[my] father is king or [my] father is Molech,H40,Αβιμελεχ,Abimelex,,none,PSA 34:0,proper name,,PSA 34:1 in the BHS and PSA 33:1 in Rahlfs Septuaginta,3,3028
+YHVH_1_62,YHVH_1,Great King,מֶ֣לֶךְ גָּדוֹל,mələkh gadol,great king,"H4428, H1419",βασιλέως τοῦ μεγάλου,basiléōs tou͂ megálou,king the great,"G935, G3588, G3173",PSA 47:2,title,Y,PSA 47:3 in the BHS and PSA 46:3 in Rahlfs Septuaginta,62,3029
+YHVH_1_63,YHVH_1,King of all the earth,מֶלֶךְ כָּל־הָאָרֶץ,melek kal haarets,king of all land (earth),"H4428, H3605, H776",βασιλεὺς πάσης τῆς γῆς,basileùs pásēs tē̂s gē̂s,king [of] all the land (earth),"G935, G3956, G3588, G1093",PSA 47:7,title,Y,PSA 47:8 in the BHS and PSA 46:8 in Rahlfs Septuaginta.,63,3030
+YHVH_1_64,YHVH_1,G-d of Abraham,אֱלֹהֵי אַבְרָהָם,elohey avəraham,G-d [of] Abraham,"H430, H85",θεοῦ Αβρααμ,theou͂ Abraam,G-d [of] Abraham,"G2316, G11",PSA 47:9,title,Y,PSA 47:10 in the BHS and PSA 46:10 in Rahlfs Septuaginta,64,3031
+YHVH_1_65,YHVH_1,Lord G-D of Hosts,אֲדֹנָי יְהוִה צְבָאֽוֹת,adonay YHVH tsəvaəot,lord [special name of G-d] of hosts,"H113, H3068, H6635",κύριε κύριε τῶν δυνάμεων,kúrie kúrie tō͂n dunámeōn,"lord, lord of (military) power","G2962, G2962, G3588, G1411",PSA 69:6,title,Y,PSA 69:7 in the BHS and PSA 68:7 in Rahlfs Septuaginta,65,3032
+YHVH_1_66,YHVH_1,Shepherd of Israel,רֹעֵה יִשְׂרָאֵל,roeh yisərael,shepherd of Israel,"H7473, H3478",Ὁ ποιμαίνων τὸν Ισραηλ,poimaínōn tòn Israēl,shepherd of Israel,"G4165, G3588, G2474",PSA 80:1,title,Y,PSA 80:2 in the BHS and PSA 79:2 in Rahlfs Septuaginta.,66,3033
+YHVH_1_67,YHVH_1,G-d of Hosts,אֲדֹנָי צְבָאֽוֹת,adonay tsəvaəot,lord [of] hosts,"H113, H6635",κύριε ὁ θεὸς τῶν δυνάμεων,kúrie o̔ theòs tō͂n dunámeōn,lord the god of power,"G2962, G3588, G2316, G1411",PSA 80:7,title,Y,PSA 80:8 in the BHS and PSA 79:8 in Rahlfs Septuaginta.,67,3034
+YHVH_1_68,YHVH_1,Lord G-d,אֲדֹנָי אֱלֹהֵ֗ינוּ,adonay eloheynu,lord [our] g-d,"H113, H430",κυρίου τοῦ θεοῦ,kuríou tou͂ theou͂,lord [our] g-d,"G2962, G3588, G2316",PSA 90:17,title,Y,PSA 89:17 in Rahlfs Septuaginta,68,3035
+YHVH_1_69,YHVH_1,G-d of vengeance,אֵל־נְקָמוֹת,el nəqamot,god of vengeance,"H410, H5360",θεὸς ἐκδικήσεων,theòs ekdikḗseōn,god of vengeance,"G2316, G1557",PSA 94:1,title,Y,PSA 94:1 in the BHS and PSA 93:1 in Rahlfs Septuaginta,69,3036
+YHVH_1_70,YHVH_1,Maker of heaven and earth,עֹשֵׂה שָׁמַיִם וָאָרֶץ,oseh shamayim vaarets,maker of heaven and earth,"H6213, H8064, H776",ποιήσαντι τὸν οὐρανὸν καὶ τὴν γῆν,poiḗsanti tòn ouranòn kaì tḕn gē̂n,maker of heaven and earth (land),"G4160, G3772, G1093",PSA 115:15,title,Y,PSA 115:15 in the BHS and PSA 113:23 in Rahlfs Septuaginta,70,3037
 Agur_1_1,Agur_1,Agur,אָגוּר,agur,gatherer [or poss.] wage earner,H94,[none],,,,PRO 30:1,proper name,,This name is not present in the equivalent passage in Rahlfs' Septuaginta.,1,3038
 Jakeh_1_1,Jakeh_1,Jakeh,יָקֶה,yaqeh,prudent,H3348,[none],,,,PRO 30:1,proper name,,This name is not present in the equivalent passage in Rahlfs' Septuaginta.,1,3039
 Ithiel_2_1,Ithiel_2,Ithiel,אִיתִיאֵל,iytiyel,G-d [El] is with me,H384,[none],,,,PRO 30:1,proper name,,This name is not present in the equivalent passage in Rahlfs' Septuaginta.,1,3040
@@ -3076,7 +3076,7 @@ YHVH_1_86,YHVH_1,Majestic One,אַדִּיר,adiyr,"(as a divine title) the Migh
 Pharaoh_7_2,Pharaoh_7,King of Egypt,מֶֽלֶךְ־מִצְרַ֔יִם,melek mitsərayim,king of Egypt,"H4428, H4714",βασιλεὺς ἐπ᾿ Αἴγυπτον,basileùs ep᾿ Aígypton,king of Egypt,"G935, G125",ISA 36:6,title,,,2,3075
 Berodach-baladan_1_3,Berodach-baladan_1,Merodach-baladan,מְרֹדַ֣ךְ-בַּלְאֲדָן ,mərodakh-baləadan,,H4757,Μαρωδαχ,Marōdax,,none,ISA 39:1,proper name,,,3,3076
 Jacob_1_4,Jacob_1,Israel My servant,יִשְׂרָאֵל עַבְדִּ֔י,yisərael avədiy,Israel [my] servant,"H3478, H5650","Ισραηλ, παῖς μου","Israēl, paîs mou",Israel servant [attendant?] mine,"G2474, G3816, G1473",ISA 41:8,title,Y,"Jacob/Israel is the eighth person called ""My servant"".  Others include Abraham, Moses, David, and Messiah.",4,3077
-Abram_1_4,Abram_1,Abraham My friend,אַבְרָהָם אֹהֲבִֽי,avəraham ochaviy,"Abraham [my] friend [literally, ""my love""]","H85, H157","Αβρααμ, ὃν ἠγάπησα","Abraam, o̔̀n ē̓gápēsa",Abraham who [I] love [as a friend],"G11, G3739, G25",IS 41:8,title,Y,"Abraham the only person labeled ""My friend""",4,3078
+Abram_1_4,Abram_1,Abraham My friend,אַבְרָהָם אֹהֲבִֽי,avəraham ochaviy,"Abraham [my] friend [literally, ""my love""]","H85, H157","Αβρααμ, ὃν ἠγάπησα","Abraam, o̔̀n ē̓gápēsa",Abraham who [I] love [as a friend],"G11, G3739, G25",ISA 41:8,title,Y,"Abraham the only person labeled ""My friend""",4,3078
 YHVH_1_87,YHVH_1,King of Jacob,מֶ֥לֶךְ יַעֲקֹֽב,melek yaaqov,king of Jacob,"H4428, H3290",βασιλεὺς Ιακωβ,basileùs Iakōb,king of Jacob,"G935, G2384",ISA 41:21,title,Y,This is the only reference to this title in Scripture.,87,3079
 YHVH_1_88,YHVH_1,My Servant,עַבְדִּי֙,avədiy,my servant,H5650,Ιακωβ ὁ παῖς,Iakōb ho paîs,Jacob the slave/servant,"G2384, G3816",ISA 42:1,title,Y,,88,3080
 YHVH_1_89,YHVH_1,The LORD Your Redeemer,יְהוָ֛ה גֹּאַלְכֶ֖ם,yhvh goalekem,[special name of G-d] your redeemer,"H3068, H1350",κύριος ὁ θεὸς ὁ λυτρούμενος ὑμᾶς,kýrios ho theòs ho lytroúmenos hymâs,"lord the god, the redeemer [of] you","G2962, G2316, G3084, G4771",ISA 43:14,title,Y,,89,3081
@@ -3193,22 +3193,22 @@ Azariah_17_1,Azariah_17,Azariah,עֲזַרְיָה,azarəiyah,y-h-v-h has helped
 Pharaoh_8_3,Pharaoh_8,Pharaoh Hophrah,פַּרְעֹה חָפְרַע,parəoh chafəra,Pharaoh Hophrah,"H6547, H6548",[none],,,,JER 44:30,title,,The Rahlfs Septuaginta equivalent verse is JER 51:30,3,3192
 Amon_3_1,Amon_3,Amon,אָמוֹן,amon,trustworthy,H526,Αμων,Amōn,,none,JER 46:25,proper name,,The Rahlfs Septuaginta equivalent verse is JER 26:25,1,3193
 Seraiah_10_1,Seraiah_10,Seraiah,שְׂרָיָה,səraiyah,y-h-v-h persists; y-h-v-h is prince; y-h-v-h contends,H8304,Σαραια,Saraia,,none,JER 51:59,proper name,,The Rahlfs Septuaginta equivalent verse is JER 28:59,1,3194
-Jehoiachin_1_5,Jehoiachin_1,King Jehoiachin,מֶּלֶךְ יוֹיָכִֽין,melek yəhoyakhiyn,king Jehoiachin,"H4428, H3078",βασιλέως Ιωακιμ,basiléōs Iōakim,king Jehoiachim,"G935, none",EZK  1:2,title,,,5,3195
-Ezekiel_1_1,Ezekiel_1,Ezekiel,יְחֶזְקֵאל,yəchezəqel,G-d [El] gives strength,H3168,Ιεζεκιηλ,Iezekiēl,,none,EZK  1:3,proper name,,,1,3196
-Buzi_1_1,Buzi_1,Buzi,בּוּזִי,buziy,contempt,H941,Βουζι,Bouzi,,none,EZK  1:3,proper name,,,1,3197
-Ezekiel_1_2,Ezekiel_1,Son of man,בֶּן־אָדָם,ben adam,son of man,"H1121, H120",Υἱὲ ἀνθρώπου,Ui̔è a̓nthrṓpou,,"G5207, G444",EZK  2:1,title,,,2,3198
-Jaazaniah_3_1,Jaazaniah_3,Jaazaniah,יַאֲזַנְיָהוּ,yaəzaniyahu,y-h-v-h listens,H2970,Ιεζονιας,Iezonias,,none,EZK  8:11,proper name,,,1,3199
-Shaphan_3_1,Shaphan_3,Shaphan,שָׁפָן,shafan,rock badger,H8227,Σαφαν,Saphan,,none,EZK  8:11,proper name,,,1,3200
-Jaazaniah_4_1,Jaazaniah_4,Jaazaniah,יַאֲזַנְיָה,yaəzaniyah,y-h-v-h listens,H2970,Ιεζονιαν,Iezonian,,none,EZK  11:1,proper name,,,1,3201
-Azzur_3_1,Azzur_3,Azzur,עַזֻּר,azur,help,H5809,Εζερ,Ezer,,none,EZK  11:1,proper name,,,1,3202
-Pelatiah_4_1,Pelatiah_4,Pelatiah,פְּלַטְיָהוּ,pəlatəyahu,y-h-v-h rescues,H6410,Φαλτιαν,Phaltian,,none,EZK  11:1,proper name,,,1,3203
-Benaiah_11_1,Benaiah_11,Benaiah,בְּנָיָהוּ,bənayahu,y-h-v-h has built,H1141,Βαναιου,Banaiou,,none,EZK  11:1,proper name,,,1,3204
-Daniel_2_1,Daniel_2,Daniel,דָּנִיֵּאל,daniyel,G-d [El] is my judge,H1840,Δανιηλ,Daniēl,,G1158,EZK  14:14,proper name,,,1,3205
-Mattaniah_1_5,Mattaniah_1,Prince of Israel,נְשִׂיא יִשְׂרָאֵל,nəsiy yisrael,prince [of] Israel,"H5387, H3478",[none],,,,EZK  21:25,title,,EZK  21:30 in the BHS and Rahlfs Septuaginta,5,3206
-Nebuchadnezzar_1_,Nebuchadnezzar_1,king of kings,מֶלֶךְ מְלָכִים,melek məlakiym,king [of] kings,"H4428, H4428",βασιλεὺς βασιλέων,basileùs basiléōn,king of kings,"G935, G935",EZK  26:7,title,,,7,3207
-Pharaoh_8_4,Pharaoh_8,King of Egypt,מֶֽלֶךְ מִצְרָ֑יִם,melek mitsərayim,king [of] Egypt,"H4428, H4714",βασιλέα Αἰγύπτου ,basiléa Ai̓gúptou ,king [of] Egypt,"G935, G125",EZK  29:1,title,,,4,3208
-Gog_2_1,Gog_2,Gog,גּוֹג,gog,precious golden object,H1463,Γωγ,Gōg,,G1136,EZK  38:2,proper name,,,1,3209
-Gog_2_2,Gog_2,"Prince of Rosh, Meshech, and Tubal",נְשִׂ֕יא רֹאשׁ מֶשֶׁךְ וְתֻבָל,nəsiy rosh meshekh v'tuval,"prince of Rosh, Meshech, and Tubal","H5387, H7218, H4901, H8422","ἄρχοντα Ρως, Μοσοχ καὶ Θοβελ","a̓́rkhonta Rōs, Mosokh kaì Thobel","ruler [of] Rosh, Meshech, and Tubal","G758, none, none, G2532, none",EZK  38:2,title,,,2,3210
+Jehoiachin_1_5,Jehoiachin_1,King Jehoiachin,מֶּלֶךְ יוֹיָכִֽין,melek yəhoyakhiyn,king Jehoiachin,"H4428, H3078",βασιλέως Ιωακιμ,basiléōs Iōakim,king Jehoiachim,"G935, none",EZK 1:2,title,,,5,3195
+Ezekiel_1_1,Ezekiel_1,Ezekiel,יְחֶזְקֵאל,yəchezəqel,G-d [El] gives strength,H3168,Ιεζεκιηλ,Iezekiēl,,none,EZK 1:3,proper name,,,1,3196
+Buzi_1_1,Buzi_1,Buzi,בּוּזִי,buziy,contempt,H941,Βουζι,Bouzi,,none,EZK 1:3,proper name,,,1,3197
+Ezekiel_1_2,Ezekiel_1,Son of man,בֶּן־אָדָם,ben adam,son of man,"H1121, H120",Υἱὲ ἀνθρώπου,Ui̔è a̓nthrṓpou,,"G5207, G444",EZK 2:1,title,,,2,3198
+Jaazaniah_3_1,Jaazaniah_3,Jaazaniah,יַאֲזַנְיָהוּ,yaəzaniyahu,y-h-v-h listens,H2970,Ιεζονιας,Iezonias,,none,EZK 8:11,proper name,,,1,3199
+Shaphan_3_1,Shaphan_3,Shaphan,שָׁפָן,shafan,rock badger,H8227,Σαφαν,Saphan,,none,EZK 8:11,proper name,,,1,3200
+Jaazaniah_4_1,Jaazaniah_4,Jaazaniah,יַאֲזַנְיָה,yaəzaniyah,y-h-v-h listens,H2970,Ιεζονιαν,Iezonian,,none,EZK 11:1,proper name,,,1,3201
+Azzur_3_1,Azzur_3,Azzur,עַזֻּר,azur,help,H5809,Εζερ,Ezer,,none,EZK 11:1,proper name,,,1,3202
+Pelatiah_4_1,Pelatiah_4,Pelatiah,פְּלַטְיָהוּ,pəlatəyahu,y-h-v-h rescues,H6410,Φαλτιαν,Phaltian,,none,EZK 11:1,proper name,,,1,3203
+Benaiah_11_1,Benaiah_11,Benaiah,בְּנָיָהוּ,bənayahu,y-h-v-h has built,H1141,Βαναιου,Banaiou,,none,EZK 11:1,proper name,,,1,3204
+Daniel_2_1,Daniel_2,Daniel,דָּנִיֵּאל,daniyel,G-d [El] is my judge,H1840,Δανιηλ,Daniēl,,G1158,EZK 14:14,proper name,,,1,3205
+Mattaniah_1_5,Mattaniah_1,Prince of Israel,נְשִׂיא יִשְׂרָאֵל,nəsiy yisrael,prince [of] Israel,"H5387, H3478",[none],,,,EZK 21:25,title,,EZK 21:30 in the BHS and Rahlfs Septuaginta,5,3206
+Nebuchadnezzar_1_,Nebuchadnezzar_1,king of kings,מֶלֶךְ מְלָכִים,melek məlakiym,king [of] kings,"H4428, H4428",βασιλεὺς βασιλέων,basileùs basiléōn,king of kings,"G935, G935",EZK 26:7,title,,,7,3207
+Pharaoh_8_4,Pharaoh_8,King of Egypt,מֶֽלֶךְ מִצְרָ֑יִם,melek mitsərayim,king [of] Egypt,"H4428, H4714",βασιλέα Αἰγύπτου ,basiléa Ai̓gúptou ,king [of] Egypt,"G935, G125",EZK 29:1,title,,,4,3208
+Gog_2_1,Gog_2,Gog,גּוֹג,gog,precious golden object,H1463,Γωγ,Gōg,,G1136,EZK 38:2,proper name,,,1,3209
+Gog_2_2,Gog_2,"Prince of Rosh, Meshech, and Tubal",נְשִׂ֕יא רֹאשׁ מֶשֶׁךְ וְתֻבָל,nəsiy rosh meshekh v'tuval,"prince of Rosh, Meshech, and Tubal","H5387, H7218, H4901, H8422","ἄρχοντα Ρως, Μοσοχ καὶ Θοβελ","a̓́rkhonta Rōs, Mosokh kaì Thobel","ruler [of] Rosh, Meshech, and Tubal","G758, none, none, G2532, none",EZK 38:2,title,,,2,3210
 Ashpenaz_1_1,Ashpenaz_1,Ashpenaz,אַשְׁפְּנַז,ashəpənaz,guest,H828,Αβιεσδρι,Abiesdri,,none,DAN 1:3,proper name,,,1,3211
 Hananiah_12_1,Hananiah_12,Hananiah,חֲנַנְיָה,chənanəyah,y-h-v-h is gracious,H2608,Ἁνανίας,A̔nanías,,G367,DAN 1:6,proper name,,,1,3212
 Mishael_3_1,Mishael_3,Mishael,מִישָׁאֵל,miyshael,Who belongs to G-d [El]?,H4332,Μισαηλ,Misaēl,,none,DAN 1:6,proper name,,,1,3213
@@ -3308,7 +3308,7 @@ YHVH_1_130,YHVH_1,King of the Jews,מֶלֶךְ הַיְּהוּדִים,melek h
 YHVH_1_131,YHVH_1,Son,בֵּן,ben,son,H1121,υἱός,huiós,son,G5207,MAT 2:15,title,Y,referring to His bodily incarnation,131,3307
 Archelaus_1_1,Archelaus_1,Archelaus,אַרְכֵלָאוֹס,arəkelaos,,none,Ἀρχέλαος,A̓rkhélaos,,G745,MAT 2:22,proper name,,,1,3308
 YHVH_1_132,YHVH_1,Nazarene,נָצְרִי,natsariy,"watcher, guardian, keeper",H5341,Ναζωραῖος,Nazōrai͂os,,G3480,MAT 2:23,title,Y,referring to His bodily incarnation,132,3309
-John_1_1,John_1,John,יוֹחָנָן,yochanan,y-h-v-h is gracious,H3110,Ἰωάννης,I̓ōánnēs,,G2491,MAT 3:1,proper name,Y,name given in Luke 1:13,1,3310
+John_1_1,John_1,John,יוֹחָנָן,yochanan,y-h-v-h is gracious,H3110,Ἰωάννης,I̓ōánnēs,,G2491,MAT 3:1,proper name,Y,name given in LUK 1:13,1,3310
 John_1_2,John_1,John the Baptist,יוֹחָנָן הַמַּטְבִּיל,yochanan hametəbaiyl,john the immerser,"H3110, H4315",Ιωάννης ὁ βαπτιστὴς,Iōánnēs o̔ baptistḕs,John the immerser,"G2491, G3588, G910",MAT 3:1,title,,,2,3311
 YHVH_1_133,YHVH_1,My beloved Son,בְּנִי אֲהוּבִי,bəniy ahuviy,[my]son beloved,"H1121, H159",ὁ υἱός μου ὁ ἀγαπητός,o̔ ui̔ós mou o̔ a̓gapētós,the son mine the beloved,"G3588, G5207, G1473, G3588, G27",MAT 3:17,title,Y,referring to His bodily incarnation,133,3312
 Satan_1_2,Satan_1,the devil,הַשָׂטָן,hasatan,"adversary, accuser, one who opposes, slanderer;",H7854,διάβολος,diábolos,"slanderer, a treacherous informer, traitor,",G1228,MAT 4:2,title,,,2,3313
@@ -3317,7 +3317,7 @@ YHVH_1_134,YHVH_1,Son of G-d,בֶּן־הָאֱלֹהִים,ben-haelohiym,son [o
 YHVH_1_135,YHVH_1,LORD G-d,יהוה אֱלֹהֶיךָ,y-h-v-h eloheykha,y-h-v-h [your] god,"H3068, H430",κύριον τὸν θεόν,kúrion tòn theón,lord the god,"G2962, G3588, G2316",MAT 4:7,title,Y,,135,3316
 Satan_1_4,Satan_1,Satan,הַשָׂטָן,hasatan,"the adversary, accuser, one who opposes, slanderer;",H7854,Σατανᾶς,Satana͂s,"an adversary, opponent, enemy, perhaps",G4567,MAT 4:10,proper name,,,4,3317
 Simon_1_1,Simon_1,Simon,שִׁמְעוֹן,shimon,he has heard or obedient one,H8095,Σίμων,Símōn,,G4613,MAT 4:18,proper name,,,1,3318
-Simon_1_2,Simon_1,Peter,כֵּיפָא,keyfa,rock,H3710,Πέτρος,Pétros,a stone,G4074,MAT 4:18,proper name,Y,given by G-d (see Mark 3:16),2,3319
+Simon_1_2,Simon_1,Peter,כֵּיפָא,keyfa,rock,H3710,Πέτρος,Pétros,a stone,G4074,MAT 4:18,proper name,Y,given by G-d (see MRK 3:16),2,3319
 Andrew_1_1,Andrew_1,Andrew,אַנְדְּרֵי,anədərey,,none,Ἀνδρέας,A̓ndréas,,G406,MAT 4:18,proper name,,,1,3320
 James_1_1,James_1,James,יַעֲקֹ֑ב,yaaqov,"follower, replacer, one who follows at the heel",H3290,Ἰάκωβος,I̓ákōbos,,G2385,MAT 4:21,proper name,,,1,3321
 Zebedee_1_1,Zebedee_1,Zebedee,זַבְדִּי,zavədiy,y-h-v-h bestows,H2067,Ζεβεδαῖος,Zebedai͂os,,G2199,MAT 4:21,proper name,,,1,3322
@@ -3386,7 +3386,7 @@ Bartimaeus_1_1,Bartimaeus_1,Bartimaeus,בַּרְטִימַי,bartiymay,,none,Β
 Timaeus_1_1,Timaeus_1,Timaeus,טִימַי,tiymay,,none,Τιμαίου,Timaíou,,G5090,MRK 10:46,proper name,,,1,3385
 YHVH_1_151,YHVH_1,Rabboni,רַבִּי,rabiy,my master,none,ῥαββουνί,r̔abbouní,,G4462,MRK 10:51,title,Y,Greek transliteration of the Aramaic,151,3386
 YHVH_2_4,YHVH_2,Abba Father,אַבָּא אָבִי,aba aviy,father my father,"H1, H1",αββα ὁ πατήρ,abba o̔ patḗr,"father, the father","G5, G3588, G3962",MRK 14:36,title,Y,abba is a Greek transliteration of the Aramaic,4,3387
-YHVH_1_152,YHVH_1,Son of the Blessed One,בֶּן־הַמְבֹרָךְ,ben-haməvrakh,son [of] the blessed [one],"H1121, H1288",υἱὸς τοῦ εὐλογητοῦ,ui̔òs tou͂ eu̓logētou͂,son [of] the blessed [one],"G5207, G3588, G2128",MRK 14.62,title,Y,referring to His bodily incarnation,152,3388
+YHVH_1_152,YHVH_1,Son of the Blessed One,בֶּן־הַמְבֹרָךְ,ben-haməvrakh,son [of] the blessed [one],"H1121, H1288",υἱὸς τοῦ εὐλογητοῦ,ui̔òs tou͂ eu̓logētou͂,son [of] the blessed [one],"G5207, G3588, G2128",MRK 14:62,title,Y,referring to His bodily incarnation,152,3388
 Alexander_1_1,Alexander_1,Alexander,אֲלֶכְּסַנְדֶּר,aleksander,,none,Ἀλεξάνδρου,A̓lexándrou,,G223,MRK 15:21,proper name,,,1,3389
 Rufus_1_1,Rufus_1,Rufus,רוּפוֹס,rufus,,none,Ῥούφου,R̔oúphou,,G4504,MRK 15:21,proper name,,,1,3390
 James_3_2,James_3,James the Less,יַעֲקֹב הַצָּעִיר,yaaqov hamatsayr,Jacob the younger,H3290,Ἰακώβου τοῦ μικροῦ,I̓akṓbou tou͂ mikrou͂,Jacob the smaller/lesser,"G2385, G3588, G3398",MRK 15:40,title,,,2,3391
@@ -3590,7 +3590,7 @@ Tertullus_1_1,Tertullus_1,Tertullus,טֶרְטוּלוֹס,terətulos,,none,Τε
 Claudius_2_2,Claudius_2,Lysias,‏לִיסִיאַס,liysiyas,,none,Λυσίας,Lusías,,G3079,ACT 24:7,proper name,,,2,3589
 Drusilla_1_1,Drusilla_1,Drusilla,דְּרוּסִילָה,dərusiylah,,none,Δρούσιλλα,Droúsilla,,G1409,ACT 24:24,proper name,,,1,3590
 YHVH_1_170,YHVH_1,Christ Jesus,מָּשִׁיחַ יֵשׁוּעַ,mashiyach yeshua,Messiah Yeshua,"H4899, H3442",Χριστὸν Ἰησοῦν,Xristòn I̓ēsou͂n,,"G5547, G2424",ACT 24:24,title,Y,,170,3591
-Porcius_1_1,Porcius_1,Porcius Festus,‏פּוֹרְקְיוֹס פֶסְטוֹס,porəqyos fesətos,,none,Πόρκιος Φῆστον,Pórkios Phē͂ston,,"G4201, G5347",ACT 24:47,proper name,,,1,3592
+Porcius_1_1,Porcius_1,Porcius Festus,‏פּוֹרְקְיוֹס פֶסְטוֹס,porəqyos fesətos,,none,Πόρκιος Φῆστον,Pórkios Phē͂ston,,"G4201, G5347",ACT 24:27,proper name,,,1,3592
 Porcius_1_2,Porcius_1,Festus,פֶסְטוֹס,fesətos,,none,Φῆστον,Phē͂ston,,G5347,ACT 25:1,proper name,,,2,3593
 Caesar_2_1,Caesar_2,Caesar,קֵּיסָר,qaysar,caesar,none,Καῖσαρ,Kai͂sar,Caesar,G2541,ACT 25:8,title,,,1,3594
 Agrippa_1_1,Agrippa_1,Agrippa,אַגְרִיפַּס,agəriypas,,none,Ἀγρίππας,A̓gríppas,,G67,ACT 25:13,proper name,,,1,3595
@@ -3680,8 +3680,8 @@ Linus_1_1,Linus_1,Linus,לִינוֹס,liynos,,none,Λίνος,Linos,,G3044,2T
 Claudia_1_1,Claudia_1,Claudia,קְלוֹדְיָה,qəlodəyah,,none,Κλαυδία,Klaudia,,G2803,2TI 4:21,proper name,,,1,3679
 Artemas_1_1,Artemas_1,Artemas,אַרְטֶמַס,arətemas,,none,Ἀρτεμᾶς,A̓rtema͂s,,G734,TIT 3:12,proper name,,,1,3680
 Zenas_1_1,Zenas_1,Zenas,זִינַס,ziynas,,none,Ζηνᾶς,Zēna͂s,,G2211,TIT 3:12,proper name,,,1,3681
-Philemon_1_1,Philemon_1,Philemon,פִילִימוֹן,fiyliymon,,none,Philēmōn,Philēmōn,,G5371,PHM 1,proper name,,,1,3682
-Apphia_1_1,Apphia_1,Apphia,אַפִּיָה,apiyah,,none,Ἀπφία,A̓pphía,,G682,PHM 2,proper name,,,1,3683
+Philemon_1_1,Philemon_1,Philemon,פִילִימוֹן,fiyliymon,,none,Philēmōn,Philēmōn,,G5371,PHM 1:1,proper name,,,1,3682
+Apphia_1_1,Apphia_1,Apphia,אַפִּיָה,apiyah,,none,Ἀπφία,A̓pphía,,G682,PHM 1:2,proper name,,,1,3683
 YHVH_1_183,YHVH_1,the Apostle,הַשָּׁלִיחַ,hashaliyach,"the sent one, ambassador",none,τὸν ἀπόστολον,tòn a̓póstolon,"the messenger, agent","G3588, G652",HEB 3:1,title,,,183,3684
 YHVH_1_184,YHVH_1,High Priest,הַכֹּהֵן הַגָּדוֹל,hakohen hagadol,the high priest,"H3548, H1419",ἀρχιερεύς,a̓rkhiereús,"high priest, chief priest",G749,HEB 3:1,title,,,184,3685
 YHVH_1_185,YHVH_1,Lord,אֱלֹהִים,elohiym,G-d,H430,κύριος,kúrios,"lord, master, owner",G2962,HEB 7:21,title,Y,,185,3686
@@ -3737,12 +3737,12 @@ YHVH_1_214,YHVH_1,Faithful and True,נֶּאֱמָן וְאֲמִתִּי,neeman
 YHVH_1_215,YHVH_1,Word of G-d,דְּבַר הָאֱלֹהִים,dəvar haelohiym,word the G-d,"H1696, H430",ὁ λόγος τοῦ θεοῦ,o̔ lógos tou͂ theou͂,the word [of] the G-d,"G3588, G3056, G3588, G2316",REV 19:13,title,Y,,215,3736
 YHVH_1_216,YHVH_1,The Beginning and the End,הָרֵאשִׁית וְהַתַּכְלִית,harashiyt vəhatakəliyt,the beginning and the end,"H7225, H8503",ἡ ἀρχὴ καὶ τὸ τέλος,ē̔ a̓rkhḕ kaì tò télos,the beginning and the end,"G3588, G746, G2532, G3588, G5056",REV 22:13,title,Y,,216,3737
 YHVH_1_217,YHVH_1,The Bright Morning Star,כּוֹכַב נֹגַהּ הַשַּׁחַר,"kokhav, nogah, hashachar",star bright dawn,"H3556, H5051, H6890",ὁ λαμπρὸς ὁ πρωϊνός,o̔ lampròs o̔ prōïnós,the bright the morning,"G3588, G2986, G3588, G4407",REV 22:16,title,Y,,217,3738
-Elishah_2_1,Elishah_2,Elishah,[none],,,,Ελισα,Elisa,,none,GEN 10:2,proper name,,Elisa/Elisha is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta.  Perhaps a scribal copy error from Gen 10:4?,1,3739
-Abdeel_2_1,Abdeel_2,Abdeel,[none],,,,Ναβδεηλ,Nabdeēl,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3740
-Reuel_4_1,Reuel_4,Reuel,[none],,,,Ραγουηλ,Ragouēl,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3741
-Tema_2_1,Tema_2,Tema,[none],,,,Θαιμαν,THaiman,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3742
-Jucam_1_1,Jucam_1,Jucam,[none],,,,Ιωυκαμ,Iōykam,,none,GEN 36:27,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3743
-Zaboud_1_1,Zaboud_1,Zaboud,[none],,,,Σαβουδ,Saboud,,none,1CH 4:26,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3744
-Omri_3_2,Omri_3,Omri,[none],,,,Αμβρι,Ambri,,none,1CH 8:24,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,2,3745
-Rokeim_1_1,Rokeim_1,Rokeim,[none],,,,Ρωκεϊμ,Rōkeïm,,none,NEH 3:8,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta.  Rahlfs names this person as the father of Hananiah_6.,1,3748
-Ezra_2_1,Ezra_2,Ezra,[none],,,,Εσδρα,Esdra,,none,NEH 7:7,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta,1,3749
+Elishah_2_1,Elishah_2,Elishah,[none],,,,Ελισα,Elisa,,none,GEN 10:2,proper name,,Elisa/Elisha is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta.  Perhaps a scribal copy error from GEN 10:4? (Septuagint numbering),1,3739
+Abdeel_2_1,Abdeel_2,Abdeel,[none],,,,Ναβδεηλ,Nabdeēl,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3740
+Reuel_4_1,Reuel_4,Reuel,[none],,,,Ραγουηλ,Ragouēl,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3741
+Tema_2_1,Tema_2,Tema,[none],,,,Θαιμαν,THaiman,,none,GEN 25:3,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3742
+Jucam_1_1,Jucam_1,Jucam,[none],,,,Ιωυκαμ,Iōykam,,none,GEN 36:27,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3743
+Zaboud_1_1,Zaboud_1,Zaboud,[none],,,,Σαβουδ,Saboud,,none,1CH 4:26,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3744
+Omri_3_2,Omri_3,Omri,[none],,,,Αμβρι,Ambri,,none,1CH 8:24,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),2,3745
+Rokeim_1_1,Rokeim_1,Rokeim,[none],,,,Ρωκεϊμ,Rōkeïm,,none,NEH 3:8,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta.  Rahlfs names this person as the father of Hananiah_6. (Septuagint numbering),1,3748
+Ezra_2_1,Ezra_2,Ezra,[none],,,,Εσδρα,Esdra,,none,NEH 7:7,proper name,,This name is not present in the BHS Hebrew text but is present in Rahlfs Septuaginta (Septuagint numbering),1,3749

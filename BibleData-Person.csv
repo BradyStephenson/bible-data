@@ -306,7 +306,7 @@ Kohath_1,Kohath,,son of Levi (GEN 46:11),male,Levi,"from the list of ""sons of I
 Merari_1,Merari,,son of Levi (GEN 46:11),male,Levi,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Merarites (NUM 26:57)",1,305
 Hezron_2,Hezron,,son of Perez and grandson of Judah (GEN 46:12),male,Judah,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the (other) Hezronites (NUM 26:21) [see NUM 26:6 for the Reubenite clan]",2,306
 Hamul_1,Hamul,,son of Perez and grandson of Judah (GEN 46:12),male,Judah,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Hamulites (NUM 26:21)",1,307
-Tola_1,Tola,,son of Issachar (GEN 46:13),male,Issachar,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Tolaites (NUM 25:23)",1,308
+Tola_1,Tola,,son of Issachar (GEN 46:13),male,Issachar,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Tolaites (NUM 26:23)",1,308
 Puvvah_1,Puvvah,,son of Issachar (GEN 46:13),male,Issachar,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Punites (NUM 26:23)",1,309
 Iob_1,Iob,,son of Issachar (GEN 46:13),male,Issachar,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Jashubites (NUM 26:24) [Iob is also called Jashub]",1,310
 Shimron_1,Shimron,,son of Issachar (GEN 46:13),male,Issachar,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Shimronites (NUM 26:24)",1,311
@@ -329,7 +329,7 @@ Heber_1,Heber,,son of Beriah (GEN 46:17),male,Asher,"from the list of ""sons of 
 Malchiel_1,Malchiel,,son of Beriah (GEN 46:17),male,Asher,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Malchielites (NUM 26:45)",1,328
 Bela_2,Bela,,son of Benjamin (GEN 46:21),male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Belaites (NUM 26:38)",2,329
 Becher_1,Becher,,son of Benjamin (GEN 46:21),male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27)",1,330
-Ashbel_1,Ashbel,,son of Benjamin (GEN 46:21),male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Ashbelites (NUM26:38)",1,331
+Ashbel_1,Ashbel,,son of Benjamin (GEN 46:21),male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Ashbelites (NUM 26:38)",1,331
 Gera_1,Gera,,"(grand?)son of Benjamin (GEN 46:21), son of Bela (1CH 8:3)",male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27)",1,332
 Naaman_1,Naaman,,"(grand?)son of Benjamin (GEN 46:21), son of Bela (NUM 26:40)",male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27)",1,333
 Ehi_1,Ehi,,son of Benjamin (GEN 46:21),male,Benjamin,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Ahiramites (NUM 26:38) [Ehi is also called Ahiram]",1,334
@@ -343,13 +343,13 @@ Guni_1,Guni,,son of Naphtali (GEN 46:24),male,Naphtali,"from the list of ""sons 
 Jezer_1,Jezer,,son of Naphtali (GEN 46:24),male,Naphtali,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Jezerites (NUM 26:49)",1,342
 Shillem_1,Shillem,,son of Naphtali (GEN 46:24),male,Naphtali,"from the list of ""sons of Israel"" who ""went to Egypt"" (GEN 46:8-27), the Shillemites (NUM 26:49)",1,343
 Machir_1,Machir,,son of Manasseh (GEN 50:23),male,Manasseh,the Machirites (NUM 26:29),1,344
-Pharaoh_3,Pharaoh,,Pharaoh when Moses was born (EXO 1:11),male,,This Pharaoh dies before Moses returns from his exile in Midian (Exodus 2:23),3,345
+Pharaoh_3,Pharaoh,,Pharaoh when Moses was born (EXO 1:11),male,,This Pharaoh dies before Moses returns from his exile in Midian (EXO 2:23),3,345
 Shiphrah_1,Shiphrah,,Hebrew midwife of Exodus (EXO 1:15),female,,,1,346
 Puah_1,Puah,,Hebrew midwife of Exodus (EXO 1:15),female,,,1,347
 Moses_1,Moses,,led Israel out of Egypt in the Exodus (EXO 13:3),male,Levi,,1,348
 Reuel_2,Reuel,,"Moses' father-in-law (EXO 2:18, NUM 10:29)",male,,Reuel was a Kenite (JDG 1:16),2,349
 Zipporah_1,Zipporah,,"daughter of Reuel (EXO 2:18), Moses' wife (EXO 2:21), a Cushite (NUM 12:1)",female,,,1,350
-Gershom_1,Gershom,,Moses' first son (EXO 2:22),male,Levi,Both Gershom and Eliezer were born to Moses in Midian since he left Midian with sons (plural)- Exodus 4:20,1,351
+Gershom_1,Gershom,,Moses' first son (EXO 2:22),male,Levi,Both Gershom and Eliezer were born to Moses in Midian since he left Midian with sons (plural)- EXO 4:20,1,351
 Pharaoh_4,Pharaoh,,Pharaoh during Israel's Exodus from Egypt (EXO 3:10),male,,,4,352
 Aaron_1,Aaron,,brother of Moses (EXO 4:14) and Levitical priest (EXO 28:1),male,Levi,,1,353
 Libni_1,Libni,,son of Gershon (EXO 6:17),male,Levi,the Libnites (NUM 26:58),1,354
@@ -424,7 +424,7 @@ Zaccur_1,Zaccur,,father of Shammua (NUM 13:4),male,Reuben,,1,422
 Shaphat_1,Shaphat,,1 of the 12 spies- from Simeon (NUM 13:5),male,Simeon,1 of 12 spies- from Simeon,1,423
 Hori_2,Hori,,father of Shaphat (NUM 13:5),male,Simeon,,2,424
 Caleb_1,Caleb,,1 of the 12 spies- from Judah (NUM 13:6),male,Judah,1 of 12 spies- from Judah,1,425
-Jephunneh_1,Jephunneh,,father of Caleb (NUM 13:6),male,Judah,the Kenizzite (Joshua 14:6),1,426
+Jephunneh_1,Jephunneh,,father of Caleb (NUM 13:6),male,Judah,the Kenizzite (JOS 14:6),1,426
 Igal_1,Igal,,1 of the 12 spies- from Issachar (NUM 13:7),male,Issachar,1 of 12 spies- from Issachar,1,427
 Joseph_2,Joseph,,father of Igal (NUM 13:7),male,Issachar,,2,428
 Palti_1,Palti,,1 of the 12 spies- from Benjamin (NUM 13:9),male,Benjamin,1 of 12 spies- from Benjamin,1,429
@@ -457,7 +457,7 @@ King of Moab_1,King of Moab,,former King of Moab from whom Sihon had taken land 
 Og_1,Og,,King of Bashan (NUM 21:33),male,,during the time of the Exodus,1,456
 Balak_1,Balak,,"Midianite prophet who worked against Israel, son of Zippor (NUM 22:2)",male,Midianite,,1,457
 Zippor_1,Zippor,,father of Balak (NUM 22:2),male,Midianite,,1,458
-Balaam_1,Balaam,,"from Pethor of Mesopotamia (NUM 22:5, DEUT 23:4)",male,,,1,459
+Balaam_1,Balaam,,"from Pethor of Mesopotamia (NUM 22:5, DEU 23:4)",male,,,1,459
 Beor_2,Beor,,father of Balaam (NUM 22:5),male,,,2,460
 Agag_1,Agag,,the King of Israel will be higher than him (NUM 24:7),male,,"As a comparison, Agag must have been known in Balaam's time but is this Agag a foreshadowing of Agag, King of the Amalekites?",1,461
 Zimri_1,Zimri,,man pierced by Phinehas (NUM 25:14),male,Simeon,,1,462
@@ -488,7 +488,7 @@ Zur_2,Zur,,"King of Midian (NUM 31:8)- possibly the same as Zur_1, father of Coz
 Hur_2,Hur,,King of Midian (NUM 31:8),male,,,2,487
 Reba_1,Reba,,King of Midian (NUM 31:8),male,,,1,488
 Jair_1,Jair,,captured the region of Argob and called it Havvoth-jair (NUM 32:41),male,Manasseh,,1,489
-Nobah_1,Nobah,,captured Kenath and renamed it Nobah (NUM 23:41),male,,,1,490
+Nobah_1,Nobah,,captured Kenath and renamed it Nobah (NUM 32:42),male,,,1,490
 Samuel_1,Samuel,,the leader of the tribe of Simeon (NUM 34:20) to apportion the Land (NUM 34:17),male,Simeon,leader of Simeon apportioning the Land (NUM 34:20),1,491
 Ammihud_2,Ammihud,,"father of Samuel, the leader of the tribe of Simeon (NUM 34:20)",male,Simeon,,2,492
 Elidad_1,Elidad,,the leader of the tribe of Benjamin (NUM 34:21) to apportion the Land (NUM 34:17),male,Benjamin,leader of Benjamin apportioning the Land (NUM 34:21),1,493
@@ -632,7 +632,7 @@ Aphiah_1,Aphiah,,"father of Becorath (1SA 9:1), ancestor of King Saul",male,Benj
 Saul_1,Saul,,"son of Kish (1SA 9:2), King of Israel (1SA 11:15)",male,Benjamin,,1,631
 Nahash_1,Nahash,,King of the Ammonites (1SA 11:2),male,Ammonite,,1,632
 Jonathan_2,Jonathan,,son of King Saul (1SA 13:16),male,Benjamin,,2,633
-Ahijah_1,Ahijah,,"priest at Shiloh, nephew of Ichabod (1 SA 14:3), and prophet (1KI 11:29)",male,Levi,"called ""the Shilonite"" in 1KI 11:29",1,634
+Ahijah_1,Ahijah,,"priest at Shiloh, nephew of Ichabod (1SA 14:3), and prophet (1KI 11:29)",male,Levi,"called ""the Shilonite"" in 1KI 11:29",1,634
 Ahitub_1,Ahitub,,"son of Phinehas, grandson of Eli, and father of Ahijah (1SA 14:3)",male,Levi,,1,635
 Ishvi_2,Ishvi,,son of Saul (1SA 14:49),male,Benjamin,,2,636
 Malchi-shua_1,Malchi-shua,,son of Saul (1SA 14:49),male,Benjamin,,1,637
@@ -656,7 +656,7 @@ Gad_2,Gad,,"the prophet (1SA 22:5), the seer (1CH 21:9, 1CH 29:29)",male,,,2,654
 Abiathar_1,Abiathar,,"son of Ahimelech, the priest (1SA 22:20), counselor to David (1CH 27:34)",male,Levi,,1,655
 Nabal_1,Nabal,,"the rich man of Maon, husband of Abigail (1SA 25:3)",male,Judah,,1,656
 Abigail_1,Abigail,,the Carmelitess (1SA 25:3),female,,,1,657
-Ahinoam_2,Ahinoam,,of Jezreel.  Same as Ahinoam_1? (see 2SA 12:8),female,,"Only one other character named Ahinoam appears in the Hebrew Bible (Saul’s wife; see 1SA 14:50). Because she is roughly a contemporary of David’s wife, it is possible that “Ahinoam of Jezreel” is Saul’s wife Ahinoam. Citing YHWH’s words (via the prophet Nathan) to David, “I gave you … your master’s wives” (2 Sam 12:8), Levenson and Halpern argue that David’s marriage to Ahinoam constituted a claim to Saul’s throne (see Absalom’s actions in 2 Sam 16:22). Perhaps David, like other kings who appropriated the harems of their predecessors or rivals, strengthened his claim to the throne in this way. - Linda Schearing (taken 4/10/2020 from https://jwa.org/encyclopedia/article/ahinoam-bible)",2,658
+Ahinoam_2,Ahinoam,,of Jezreel.  Same as Ahinoam_1? (see 2SA 12:8),female,,"Only one other character named Ahinoam appears in the Hebrew Bible (Saul’s wife; see 1SA 14:50). Because she is roughly a contemporary of David’s wife, it is possible that “Ahinoam of Jezreel” is Saul’s wife Ahinoam. Citing YHWH’s words (via the prophet Nathan) to David, “I gave you … your master’s wives” (2SA 12:8), Levenson and Halpern argue that David’s marriage to Ahinoam constituted a claim to Saul’s throne (see Absalom’s actions in 2SA 16:22). Perhaps David, like other kings who appropriated the harems of their predecessors or rivals, strengthened his claim to the throne in this way. - Linda Schearing (taken 4/10/2020 from https://jwa.org/encyclopedia/article/ahinoam-bible)",2,658
 Palti_2,Palti,,Michal's new husband (1SA 25:44),male,,,2,659
 Laish_1,Laish,,from Gallim (1SA 25:44),male,,,1,660
 Ahimelech_2,Ahimelech,,the Hittite (1SA 26:6),male,,,2,661
@@ -737,7 +737,7 @@ Gera_3,Gera,,"father of Shimei (2SA 16:5), son of Bela (1CH 8:5)",male,Benjamin,
 Amasa_1,Amasa,,set over David's army in place of Joab (2SA 17:25),male,,,1,736
 Ithra_1,Ithra,,father of Amasa (2SA 17:25),male,,,1,737
 Abigail_2,Abigail,,"daughter of Nahash, sister of Zeruiah (2SA 17:25), (half-?) sister of King David (1CH 2:16)",female,,,2,738
-Nahash_2,Nahash,,"mother of Abigail (2SA 17:25) [and wife of Jesse, David's father (1 Chr 2:13-16) ?]",female,,,2,739
+Nahash_2,Nahash,,"mother of Abigail (2SA 17:25) [and wife of Jesse, David's father (1CH 2:13-16) ?]",female,,,2,739
 Shobi_1,Shobi,,the son of Nahash from Rabbah (2SA 17:27),male,,,1,740
 Barzillai_1,Barzillai,,the Gileadite from Rogelim (2SA 17:27),male,,,1,741
 Chimham_1,Chimham,,the servant of Barzillai (2SA 19:37),male,,,1,742
@@ -847,8 +847,8 @@ Zeruah_1,Zeruah,,"mother of Jeroboam, a widow (1KI 11:26)",female,,,1,845
 Rehoboam_1,Rehoboam,,son of Solomon who became king after him (1KI 11:43),male,Judah,,1,846
 Shemaiah_1,Shemaiah,,"the man of G-d (1KI 12:22, 2CH 11:2)",male,,a prophet (2CH 12:5),1,847
 Josiah_1,Josiah,,"prophesied son of the house of David (1KI 13:2), King of Judah and son of Amon (2KI 21:24)",male,,He did right in the sight of the LORD (2KI 22:2),1,848
-Abijah_2,Abijah,,son of Jeroboam (1KI 14:1),male,Ephraim,"""in him something good was found toward the LORD God of Israel in the house of Jeroboam"" (1Ki 14:13)",2,849
-Nadab_2,Nadab,,son of Jeroboam (1Ki 14:20),male,Ephraim,,2,850
+Abijah_2,Abijah,,son of Jeroboam (1KI 14:1),male,Ephraim,"""in him something good was found toward the LORD God of Israel in the house of Jeroboam"" (1KI 14:13)",2,849
+Nadab_2,Nadab,,son of Jeroboam (1KI 14:20),male,Ephraim,,2,850
 Naamah_2,Naamah,,"the Ammonitess, mother of Rehoboam (1KI 14:21, 1KI 14:31, 2CH 12:13))",female,Ammonite,,2,851
 Shishak_1,Shishak,,King of Egypt (1KI 14:25),male,,,1,852
 Abijam_1,Abijam,,"King of Judah, son of Rehoboam (1KI 14:31) [Abijah in 2CH 12:16]",male,Judah,,1,853
@@ -865,7 +865,7 @@ Jehu_1,Jehu,,son of Hanani (1KI 16:1) and a prophet (1KI 16:12) [seer in 2CH 16:
 Hanani_1,Hanani,,"father of Jehu (1KI 16:1, 2CH 19:2)",male,,,1,864
 Elah_2,Elah,,son of Baasha and King of Israel (1KI 16:6),male,,,2,865
 Zimri_2,Zimri,,commander of Elah's chariots (1KI 16:9),male,,,2,866
-Arza_1,Arza,,over the household at Tirzah (1Ki 16:9),male,,,1,867
+Arza_1,Arza,,over the household at Tirzah (1KI 16:9),male,,,1,867
 Omri_1,Omri,,commander of the army and king over Israel (1KI 16:16),male,,"he ""did evil in the sight of the LORD, and acted more wickedly than all who were before him"" (1KI 16:25)",1,868
 Tibni_1,Tibni,,half of Israel wanted him to be king (1KI 16:21),male,,,1,869
 Ginath_1,Ginath,,father of Tibni (1KI 16:21),male,,,1,870
@@ -1348,7 +1348,7 @@ Elkanah_4,Elkanah,,father of Amasai and Ahimoth (1CH 6:25) and son of Joel (1CH 
 Amasai_1,Amasai,,"son of Elkanah_4 (1CH 6:25, 1CH 6:35)",male,Levi,Kohathite,1,1347
 Ahimoth_1,Ahimoth,,son of Elkanah_4 (1CH 6:25),male,Levi,Kohathite,1,1348
 Elkanah_5,Elkanah,,father of Zophai [Zuph_1] (1CH 6:26) and son of Mahath_1 (1CH 6:35),male,Levi,Kohathite,5,1349
-Libni_2,Libni,,son of Mahli (1CH6:29),male,Levi,"Mahlites (from Merari, son of Levi)",2,1350
+Libni_2,Libni,,son of Mahli (1CH 6:29),male,Levi,"Mahlites (from Merari, son of Levi)",2,1350
 Shimei_7,Shimei,,son of Libni (1CH 6:29),male,Levi,"Mahlites (from Merari, son of Levi)",7,1351
 Uzzah_2,Uzzah,,son of Shimei (1CH 6:29),male,Levi,"Mahlites (from Merari, son of Levi)",2,1352
 Shimea_1,Shimea,,son of Uzzah (1CH 6:30),male,Levi,"Mahlites (from Merari, son of Levi)",1,1353
@@ -1605,8 +1605,8 @@ Jachin_2,Jachin,,"priest (1CH 9:10, NEH 11:10)",male,Levi,,2,1603
 Meraioth_2,Meraioth,,son of Ahitub (1CH 9:11),male,Levi,Aaronic priest via Phinehas son of Eliezer,2,1604
 Adaiah_4,Adaiah,,son of Jeroham (1CH 9:12),male,Levi,,4,1605
 Jeroham_3,Jeroham,,son of Pashhur (1CH 9:12),male,Levi,,3,1606
-Pashhur_1,Pashhur,,"son of Malchijah (1CH 9:12), priest (EZR 2:38, NEH 7:41)",male,Levi,named on the sealed document of Neh 10:1-27 (NEH 10:3),1,1607
-Malchijah_2,Malchijah,,"father of Pashhur (1CH 9:12), stood on Ezra's left hand as he read from the Law (NEH 8:4)",male,Levi,named on the sealed document of Neh 10:1-27 (NEH 10:3),2,1608
+Pashhur_1,Pashhur,,"son of Malchijah (1CH 9:12), priest (EZR 2:38, NEH 7:41)",male,Levi,named on the sealed document of NEH 10:1-27 (NEH 10:3),1,1607
+Malchijah_2,Malchijah,,"father of Pashhur (1CH 9:12), stood on Ezra's left hand as he read from the Law (NEH 8:4)",male,Levi,named on the sealed document of NEH 10:1-27 (NEH 10:3),2,1608
 Maasai_1,Maasai,,son of Adiel (1CH 9:12),male,Levi,,1,1609
 Adiel_2,Adiel,,son of Jahzerah (1CH 9:12),male,Levi,,2,1610
 Jahzerah_1,Jahzerah,,son of Meshullam (1CH 9:12),male,Levi,,1,1611
@@ -1620,7 +1620,7 @@ Bakbakkar_1,Bakbakkar,,counted among the Levites carried into exile (1CH 9:15),m
 Heresh_1,Heresh,,counted among the Levites carried into exile (1CH 9:15),male,Levi,,1,1619
 Galal_1,Galal,,counted among the Levites carried into exile (1CH 9:15)- son of Jeduthun (1CH 9:16),male,Levi,,1,1620
 Mattaniah_2,Mattaniah,,"son of Mica (1CH 9:15), Levite (NEH 12:8)",male,Levi,,2,1621
-Mica_2,Mica,,son of Zichri (1CH 9:15),male,Levi,named on the sealed document of Neh 10:1-27 (NEH 10:11),2,1622
+Mica_2,Mica,,son of Zichri (1CH 9:15),male,Levi,named on the sealed document of NEH 10:1-27 (NEH 10:11),2,1622
 Zichri_5,Zichri,,son of Asaph (1CH 9:15),male,Levi,,5,1623
 Asaph_3,Asaph,,"father of Zichri (1CH 9:15), singer (EZR 2:41, NEH 7:44)",male,Levi,,3,1624
 Obadiah_5,Obadiah,,son of Shemaiah (1CH 9:16),male,Levi,,5,1625
@@ -2013,7 +2013,7 @@ Mithredath_1,Mithredath,,treasurer of Cyrus (EZR 1:8),male,,,1,2011
 Sheshbazzar_1,Sheshbazzar,,the prince of Judah (EZR 1:8),male,Judah,"Same as Shenazzar_1? EZR 1:7 labels him the ""prince"" of Judah.",1,2012
 Zerubbabel_2,Zerubbabel,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7), son of Shealtiel (EZR 3:2)",male,Levi,,2,2013
 Jeshua_3,Jeshua,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7)",male,Levi,son of Jozadak who helped to build the altar (EZR 3:2),3,2014
-Nehemiah_1,Nehemiah,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7), son of Hacaliah (Neh 1:1)",male,,cup-bearer to King Artaxerxes (NEH 2:1),1,2015
+Nehemiah_1,Nehemiah,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7), son of Hacaliah (NEH 1:1)",male,,cup-bearer to King Artaxerxes (NEH 2:1),1,2015
 Seraiah_6,Seraiah,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7) [called Azariah in NEH 7:7]",male,,,6,2016
 Reelaiah_1,Reelaiah,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7) [called Raamiah in NEH 7:7]",male,,,1,2017
 Mordecai_1,Mordecai,,"returned to Judah after the Babylonian captivity (EZR 2:2, NEH 7:7)",male,,,1,2018
@@ -2066,7 +2066,7 @@ Hagabah_1,Hagabah,,temple servant (EZR 2:45),male,Levi,,1,2064
 Akkub_3,Akkub,,"temple servant (EZR 2:45), explained the law to the people (NEH 8:7)",male,Levi,,3,2065
 Hagab_1,Hagab,,temple servant (EZR 2:46),male,Levi,,1,2066
 Shalmai_1,Shalmai,,temple servant (EZR 2:46),male,Levi,,1,2067
-Hanan_4,Hanan,,"temple servant (EZR 2:46), explained the law to the people (NEH 8:7)",male,Levi,named on the sealed document of Neh 10:1-27 (NEH 10:10),4,2068
+Hanan_4,Hanan,,"temple servant (EZR 2:46), explained the law to the people (NEH 8:7)",male,Levi,named on the sealed document of NEH 10:1-27 (NEH 10:10),4,2068
 Giddel_1,Giddel,,temple servant (EZR 2:47),male,Levi,,1,2069
 Gahar_1,Gahar,,temple servant (EZR 2:47),male,Levi,,1,2070
 Reaiah_3,Reaiah,,temple servant (EZR 2:47),male,Levi,,3,2071
@@ -2107,7 +2107,7 @@ Barzillai_3,Barzillai,,man who took a wife from the the daughters of Barzillai a
 Jozadak_1,Jozadak,,father of Jeshua_3 who built the altar (EZR 3:2),male,Levi,priest,1,2106
 Shealtiel_2,Shealtiel,,father of Zerubbabel (EZR 3:2),male,Levi,,2,2107
 Darius_1,Darius,,King of Persia (EZR 4:5),male,,"likely Darius III, the last King of Persia, conquered by Alexander the Great",1,2108
-Ahasuerus_1,Ahasuerus,,King of Persia (EZR 4:6),male,,This is the same person in Esther 1:1 and Daniel 9:1,1,2109
+Ahasuerus_1,Ahasuerus,,King of Persia (EZR 4:6),male,,This is the same person in EST 1:1 and DAN 9:1,1,2109
 Artaxerxes_1,Artaxerxes,,King of Persia (EZR 4:7),male,,,1,2110
 Bishlam_1,Bishlam,,wrote against Judah (EZR 4:7),male,,,1,2111
 Mithredath_2,Mithredath,,wrote against Judah (EZR 4:7),male,,,2,2112
@@ -2121,7 +2121,7 @@ Tattenai_1,Tattenai,,governor who opposed Israel rebuilding the Temple (EZR 5:3)
 Shethar-bozenai_1,Shethar-bozenai,,opposed Israel rebuilding the Temple (EZR 5:3),male,,,1,2120
 Ezra_1,Ezra,,"son of Seraiah (EZR 7:1), scribe skilled in the Law (EZR 7:6)",male,Levi,"as ""priest"" would be a descendant of Aaron",1,2121
 Gershom_3,Gershom,,descendant of Phinehas who went up with Ezra (EZR 8:2),male,Levi,,3,2122
-Daniel_1,Daniel,,descendant of Ithamar who went up with Ezra (EZR 8:2),male,Levi,"named on the sealed document of Neh 10:1-27 (NEH 10:6), Aaronic priest (NEH 10:8)",1,2123
+Daniel_1,Daniel,,descendant of Ithamar who went up with Ezra (EZR 8:2),male,Levi,"named on the sealed document of NEH 10:1-27 (NEH 10:6), Aaronic priest (NEH 10:8)",1,2123
 Zechariah_16,Zechariah,,"descendant of Shecaniah (EZR 8:3), a Levite Ezra sent to Iddo (EZR 8:16) (his grandfather?)",male,Levi,,16,2124
 Eliehoenai_2,Eliehoenai,,descendant of Pahath-moab and son of Zerahiah who went up with Ezra (EZR 8:4),male,,,2,2125
 Zerahiah_2,Zerahiah,,father of Eliehoenai who went up with Ezra (EZR 8:4),male,,,2,2126
@@ -2145,7 +2145,7 @@ Jeuel_2,Jeuel,,"descendant of Adonikam, went up with Ezra (EZR 8:13)",male,,,2,2
 Shemaiah_13,Shemaiah,,"descendant of Adonikam, went up with Ezra (EZR 8:13)",male,,,13,2144
 Uthai_2,Uthai,,"descendant of Bigvai, went up with Ezra (EZR 8:14)",male,,,2,2145
 Zabbud_1,Zabbud,,"descendant of Bigvai, went up with Ezra (EZR 8:14)",male,,,1,2146
-Eliezer_7,Eliezer,,"Priest Ezra sent to Iddo (EZR 8:16), married a foreign wife (EZR 10:18, EZ 10:23)",male,Levi,Aaronic priest (EZR 10:18),7,2147
+Eliezer_7,Eliezer,,"Priest Ezra sent to Iddo (EZR 8:16), married a foreign wife (EZR 10:18, EZR 10:23)",male,Levi,Aaronic priest (EZR 10:18),7,2147
 Ariel_2,Ariel,,Levite Ezra sent to Iddo (EZR 8:16),male,Levi,,2,2148
 Shemaiah_14,Shemaiah,,Levite Ezra sent to Iddo (EZR 8:16),male,Levi,,14,2149
 Elnathan_2,Elnathan,,Levite Ezra sent to Iddo (EZR 8:16),male,Levi,,2,2150
@@ -2157,7 +2157,7 @@ Joiarib_1,Joiarib,,Levite teacher Ezra sent to Iddo (EZR 8:16),male,Levi,,1,2155
 Elnathan_4,Elnathan,,Levite teacher Ezra sent to Iddo (EZR 8:16),male,Levi,,4,2156
 Iddo_6,Iddo,,the leading man at the place Casiphia (EZR 8:17),male,Levi,,6,2157
 Sherebiah_1,Sherebiah,,a man of insight sent to Ezra (EZR 8:18),male,Levi,descendant of Mahli,1,2158
-Hashabiah_4,Hashabiah,,Levite sent to Ezra (EZR 8:19),male,Levi,"descendant of Merari, named on the sealed document of Neh 10:1-27 (NEH 10:11)",4,2159
+Hashabiah_4,Hashabiah,,Levite sent to Ezra (EZR 8:19),male,Levi,"descendant of Merari, named on the sealed document of NEH 10:1-27 (NEH 10:11)",4,2159
 Jeshaiah_4,Jeshaiah,,Levite sent to Ezra (EZR 8:19),male,Levi,descendant of Merari,4,2160
 Meremoth_1,Meremoth,,son of Uriah the priest (EZR 8:33),male,Levi,"made repairs to the wall of Jerusalem (NEH 3:4, NEH 3:21), named on the sealed document of NEH 10:1-27 (NEH 10:5), Aaronic priest (NEH 10:8)",1,2161
 Uriah_2,Uriah,,"the priest, father of Meremoth (EZR 8:33)",male,Levi,"father of Meremoth (NEH 3:4, NEH 3:21)",2,2162
@@ -2589,7 +2589,7 @@ Ram_3,Ram,,ancestor of Barachel (JOB 32:2),male,,,3,2587
 Jemimah_1,Jemimah,,daughter of Job (JOB 42:14),female,,,1,2588
 Keziah_1,Keziah,,daughter of Job (JOB 42:14),female,,,1,2589
 Keren-happuch_1,Keren-happuch,,daughter of Job (JOB 42:14),female,,,1,2590
-Cush_2,Cush,,a Benjamite (Psalm 7:0),male,,,2,2591
+Cush_2,Cush,,a Benjamite (PSA 7:0),male,,,2,2591
 Agur_1,Agur,,"son of Jakeh, the oracle (PRO 30:1)",male,,,1,2592
 Jakeh_1,Jakeh,,father of Agur (PRO 30:1),male,,,1,2593
 Ithiel_2,Ithiel,,audience of Agur (PRO 30:1),male,,,2,2594
@@ -2674,16 +2674,16 @@ Hoshaiah_2,Hoshaiah,,"father of Jezaniah [Jaazaniah_1] (JER 42:1) and a Maacathi
 Azariah_17,Azariah,,"son of Hoshaiah, opposed Jeremiah (JER 43:2)",male,,,17,2673
 Amon_3,Amon,,"of Thebes, punished by G-d (JER 46:25)",male,,,3,2674
 Seraiah_10,Seraiah,,son of Neriah_1 (JER 51:59),male,,brother to Baruch?,10,2675
-Ezekiel_1,Ezekiel,,"the priest, son of Buzi (EZK  1:3)",male,Levi,,1,2676
-Buzi_1,Buzi,,"the priest, father of Ezekiel (EZK  1:3)",male,Levi,,1,2677
-Jaazaniah_3,Jaazaniah,,son of Shaphan (EZK  8:11),male,,,3,2678
-Shaphan_3,Shaphan,,father of Jaazaniah (EZK  8:11),male,,,3,2679
-Jaazaniah_4,Jaazaniah,,son of Azzur (EZK  11:1),male,,,4,2680
-Azzur_3,Azzur,,father of Jaazaniah (EZK  11:1),male,,,3,2681
-Pelatiah_4,Pelatiah,,son of Benaiah (EZK  11:1),male,,,4,2682
-Benaiah_11,Benaiah,,father of Pelatiah (EZK  11:1),male,,,11,2683
-Daniel_2,Daniel,,the prophet of the book of Daniel (EZK  14:14),male,,,2,2684
-Gog_2,Gog,,"prince of Rosh, Meshech, and Tubal (EZK  28:2)",male,,,2,2685
+Ezekiel_1,Ezekiel,,"the priest, son of Buzi (EZK 1:3)",male,Levi,,1,2676
+Buzi_1,Buzi,,"the priest, father of Ezekiel (EZK 1:3)",male,Levi,,1,2677
+Jaazaniah_3,Jaazaniah,,son of Shaphan (EZK 8:11),male,,,3,2678
+Shaphan_3,Shaphan,,father of Jaazaniah (EZK 8:11),male,,,3,2679
+Jaazaniah_4,Jaazaniah,,son of Azzur (EZK 11:1),male,,,4,2680
+Azzur_3,Azzur,,father of Jaazaniah (EZK 11:1),male,,,3,2681
+Pelatiah_4,Pelatiah,,son of Benaiah (EZK 11:1),male,,,4,2682
+Benaiah_11,Benaiah,,father of Pelatiah (EZK 11:1),male,,,11,2683
+Daniel_2,Daniel,,the prophet of the book of Daniel (EZK 14:14),male,,,2,2684
+Gog_2,Gog,,"prince of Rosh, Meshech, and Tubal (EZK 38:2)",male,,,2,2685
 Ashpenaz_1,Ashpenaz,,the chief of Nebuchadnezzar's officials (DAN 1:3),male,,,1,2686
 Hananiah_12,Hananiah,,chosen for Nebuchadnezzar's service along with Daniel (DAN 1:6),male,,,12,2687
 Mishael_3,Mishael,,chosen for Nebuchadnezzar's service along with Daniel (DAN 1:6),male,,possibly the same as Mishael_2? (NEH 8:4),3,2688
@@ -2712,7 +2712,7 @@ Pethuel_1,Pethuel,,father of Joel the prophet (JOL 1:1),male,,,1,2710
 Amos_1,Amos,,"the prophet, from among the sheepherders of Tekoa (AMO 1:1)",male,,,1,2711
 Obadiah_12,Obadiah,,the prophet (OBA 1:1),male,,,12,2712
 King of Nineveh_1,King of Nineveh,,the king of Jonah's account (JON 3:6),male,,,1,2713
-Nahum_1,Nahum,,"the Elkoshite, prophet of the book of Nahum (NAH 1:1)",male,,,1,2714
+Nahum_1,Nahum,,"the Elkoshite, prophet of the book of Nahum (NAM 1:1)",male,,,1,2714
 Habakkuk_1,Habakkuk,,the prophet (HAB 1:1),male,,,1,2715
 Zephaniah_3,Zephaniah,,"the prophet, the son of Cushi (ZEP 1:1)",male,,,3,2716
 Cushi_2,Cushi,,father of Zephaniah the prophet (ZEP 1:1),male,,,2,2717
@@ -2862,7 +2862,7 @@ Gamaliel_2,Gamaliel,,a Pharisee and member of the Council (ACT 5:34),male,,,2,28
 Theudas_1,Theudas,,someone who rose up but was killed (ACT 5:36),male,,,1,2861
 Judas_3,Judas,,someone who rose up in the days of the census (ACT 5:37),male,,of Galilee,3,2862
 Stephen_1,Stephen,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,,1,2863
-Philip_3,Philip,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,"called ""the evangelist"" in ACTS 21:8",3,2864
+Philip_3,Philip,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,"called ""the evangelist"" in ACT 21:8",3,2864
 Prochorus_1,Prochorus,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,,1,2865
 Nicanor_1,Nicanor,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,,1,2866
 Timon_1,Timon,,chosen to serve the widows of the Hellenistic Jews (ACT 6:5),male,,,1,2867
