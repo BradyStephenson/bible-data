@@ -1,6 +1,6 @@
 ﻿person_verse_id,reference_id,person_label_id,person_id,person_label,person_label_count,person_verse_sequence,person_verse_notes
 GEN 1:1__YHVH_1_1,GEN 1:1,YHVH_1_1,YHVH_1,G-d,1,1,
-GEN 1:2__YHVH_1_1,GEN 1:2,YHVH_1_1,YHVH_1,G-d,1,2,
+GEN 1:2__YHVH_1_1,GEN 1:2,YHVH_1_1,YHVH_1,G-d,1,2,the Spirit of G-d
 GEN 1:3__YHVH_1_1,GEN 1:3,YHVH_1_1,YHVH_1,G-d,1,3,
 GEN 1:4__YHVH_1_1,GEN 1:4,YHVH_1_1,YHVH_1,G-d,1,4,
 GEN 1:5__YHVH_1_1,GEN 1:5,YHVH_1_1,YHVH_1,G-d,1,5,
@@ -600,7 +600,7 @@ GEN 14:18__YHVH_1_5,GEN 14:18,YHVH_1_5,YHVH_1,G-d Most High,1,598,
 GEN 14:18__Melchizedek_1_3,GEN 14:18,Melchizedek_1_3,Melchizedek_1,priest of G-d Most High,1,599,
 GEN 14:19__Abram_1_1,GEN 14:19,Abram_1_1,Abram_1,Abram,1,600,
 GEN 14:19__YHVH_1_5,GEN 14:19,YHVH_1_5,YHVH_1,G-d Most High,1,601,
-GEN 14:19__YHVH_1_6,GEN 14:19,YHVH_1_6,YHVH_1,posessor of heaven and earth,1,602,
+GEN 14:19__YHVH_1_6,GEN 14:19,YHVH_1_6,YHVH_1,Possessor of heaven and earth,1,602,
 GEN 14:20__YHVH_1_5,GEN 14:20,YHVH_1_5,YHVH_1,G-d Most High,1,603,
 GEN 14:21__Bera_1_2,GEN 14:21,Bera_1_2,Bera_1,King of Sodom,1,604,
 GEN 14:21__Abram_1_1,GEN 14:21,Abram_1_1,Abram_1,Abram,1,605,
@@ -608,7 +608,7 @@ GEN 14:22__Abram_1_1,GEN 14:22,Abram_1_1,Abram_1,Abram,1,606,
 GEN 14:22__Bera_1_2,GEN 14:22,Bera_1_2,Bera_1,King of Sodom,1,607,
 GEN 14:22__YHVH_1_3,GEN 14:22,YHVH_1_3,YHVH_1,LORD,1,608,
 GEN 14:22__YHVH_1_5,GEN 14:22,YHVH_1_5,YHVH_1,G-d Most High,1,609,
-GEN 14:22__YHVH_1_6,GEN 14:22,YHVH_1_6,YHVH_1,posessor of heaven and earth,1,610,
+GEN 14:22__YHVH_1_6,GEN 14:22,YHVH_1_6,YHVH_1,Possessor of heaven and earth,1,610,
 GEN 14:23__Abram_1_1,GEN 14:23,Abram_1_1,Abram_1,Abram,1,611,
 GEN 14:24__Aner_1_1,GEN 14:24,Aner_1_1,Aner_1,Aner,1,612,
 GEN 14:24__Eshcol_1_1,GEN 14:24,Eshcol_1_1,Eshcol_1,Eshcol,1,613,
@@ -3984,7 +3984,7 @@ EXO 31:2__Bezalel_1_1,EXO 31:2,Bezalel_1_1,Bezalel_1,Bezalel,1,3982,
 EXO 31:2__Uri_1_1,EXO 31:2,Uri_1_1,Uri_1,Uri,1,3983,
 EXO 31:2__Hur_1_1,EXO 31:2,Hur_1_1,Hur_1,Hur,1,3984,
 EXO 31:2__Judah_1_1,EXO 31:2,Judah_1_1,Judah_1,Judah,1,3985,tribe of Judah
-EXO 31:3__YHVH_1_1,EXO 31:3,YHVH_1_1,YHVH_1,G-d,1,3986,Spirit of G-d
+EXO 31:3__YHVH_1_1,EXO 31:3,YHVH_1_1,YHVH_1,G-d,1,3986,the Spirit of G-d
 EXO 31:4__NA,EXO 31:4,NA,NA,NA,,3987,
 EXO 31:5__NA,EXO 31:5,NA,NA,NA,,3988,
 EXO 31:6__Oholiab_1_1,EXO 31:6,Oholiab_1_1,Oholiab_1,Oholiab,1,3989,
@@ -4187,7 +4187,7 @@ EXO 35:30__Bezalel_1_1,EXO 35:30,Bezalel_1_1,Bezalel_1,Bezalel,1,4185,
 EXO 35:30__Uri_1_1,EXO 35:30,Uri_1_1,Uri_1,Uri,1,4186,
 EXO 35:30__Hur_1_1,EXO 35:30,Hur_1_1,Hur_1,Hur,1,4187,
 EXO 35:30__Judah_1_1,EXO 35:30,Judah_1_1,Judah_1,Judah,1,4188,tribe of Judah
-EXO 35:31__YHVH_1_1,EXO 35:31,YHVH_1_1,YHVH_1,G-d,1,4189,Spirit of G-d
+EXO 35:31__YHVH_1_1,EXO 35:31,YHVH_1_1,YHVH_1,G-d,1,4189,the Spirit of G-d
 EXO 35:32__NA,EXO 35:32,NA,NA,NA,,4190,
 EXO 35:33__NA,EXO 35:33,NA,NA,NA,,4191,
 EXO 35:34__Oholiab_1_1,EXO 35:34,Oholiab_1_1,Oholiab_1,Oholiab,1,4192,
@@ -15003,7 +15003,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 2KI 3:1__Jehoram_2_1,2KI 3:1,Jehoram_2_1,Jehoram_2,Jehoram,1,15002,
 2KI 3:1__Ahab_1_1,2KI 3:1,Ahab_1_1,Ahab_1,Ahab,1,15003,
 2KI 3:1__Jehoshaphat_3_1,2KI 3:1,Jehoshaphat_3_1,Jehoshaphat_3,Jehoshaphat,1,15004,
-2KI 3:1__Jehoram_1_2,2KI 3:1,Jehoram_1_2,Jehoram_1,King of Judah,1,15005,
+2KI 3:1__Jehoshaphat_3_2,2KI 3:1,Jehoshaphat_3_2,Jehoshaphat_3,King of Judah,1,15005,
 2KI 3:2__YHVH_1_3,2KI 3:2,YHVH_1_3,YHVH_1,LORD,1,15006,
 2KI 3:3__Jeroboam_1_1,2KI 3:3,Jeroboam_1_1,Jeroboam_1,Jeroboam,1,15007,the sins of Jeroboam
 2KI 3:3__Nebat_1_1,2KI 3:3,Nebat_1_1,Nebat_1,Nebat,1,15008,
@@ -15248,7 +15248,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 2KI 8:16__Jehoram_2_2,2KI 8:16,Jehoram_2_2,Jehoram_2,King of Israel,1,15247,
 2KI 8:16__Jehoshaphat_3_1,2KI 8:16,Jehoshaphat_3_1,Jehoshaphat_3,Jehoshaphat,2,15248,
 2KI 8:16__Jehoshaphat_3_2,2KI 8:16,Jehoshaphat_3_2,Jehoshaphat_3,King of Judah,2,15249,
-2KI 8:16__Jehoram_2_1,2KI 8:16,Jehoram_2_1,Jehoram_2,Jehoram,1,15250,
+2KI 8:16__Jehoram_1_1,2KI 8:16,Jehoram_1_1,Jehoram_1,Jehoram,1,15250,
 2KI 8:17__NA,2KI 8:17,NA,NA,NA,,15251,
 2KI 8:18__Ahab_1_1,2KI 8:18,Ahab_1_1,Ahab_1,Ahab,2,15252,"house of Ahab, daughter of Ahab"
 2KI 8:18__YHVH_1_3,2KI 8:18,YHVH_1_3,YHVH_1,LORD,1,15253,
@@ -17237,7 +17237,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 6:47__Mushi_1_1,1CH 6:47,Mushi_1_1,Mushi_1,Mushi,1,17236,
 1CH 6:47__Merari_1_1,1CH 6:47,Merari_1_1,Merari_1,Merari,1,17237,
 1CH 6:47__Levi_1_1,1CH 6:47,Levi_1_1,Levi_1,Levi,1,17238,
-1CH 6:48__YHVH_1_1,1CH 6:48,YHVH_1_1,YHVH_1,G-d,1,17239,house of G-d
+1CH 6:48__YHVH_1_1,1CH 6:48,YHVH_1_1,YHVH_1,G-d,1,17239,the house of G-d
 1CH 6:49__Aaron_1_1,1CH 6:49,Aaron_1_1,Aaron_1,Aaron,1,17240,
 1CH 6:49__Moses_1_1,1CH 6:49,Moses_1_1,Moses_1,Moses,1,17241,
 1CH 6:49__Moses_1_5,1CH 6:49,Moses_1_5,Moses_1,the servant of G-d,1,17242,
@@ -17643,7 +17643,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 9:11__Zadok_3_1,1CH 9:11,Zadok_3_1,Zadok_3,Zadok,1,17642,
 1CH 9:11__Meraioth_2_1,1CH 9:11,Meraioth_2_1,Meraioth_2,Meraioth,1,17643,
 1CH 9:11__Ahitub_3_1,1CH 9:11,Ahitub_3_1,Ahitub_3,Ahitub,1,17644,
-1CH 9:11__YHVH_1_1,1CH 9:11,YHVH_1_1,YHVH_1,G-d,1,17645,house of G-d
+1CH 9:11__YHVH_1_1,1CH 9:11,YHVH_1_1,YHVH_1,G-d,1,17645,the house of G-d
 1CH 9:12__Adaiah_4_1,1CH 9:12,Adaiah_4_1,Adaiah_4,Adaiah,1,17646,
 1CH 9:12__Jeroham_3_1,1CH 9:12,Jeroham_3_1,Jeroham_3,Jeroham,1,17647,
 1CH 9:12__Pashhur_1_1,1CH 9:12,Pashhur_1_1,Pashhur_1,Pashhur,1,17648,
@@ -17654,7 +17654,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 9:12__Meshullam_6_1,1CH 9:12,Meshullam_6_1,Meshullam_6,Meshullam,1,17653,
 1CH 9:12__Meshillemith_1_1,1CH 9:12,Meshillemith_1_1,Meshillemith_1,Meshillemith,1,17654,
 1CH 9:12__Immer_1_1,1CH 9:12,Immer_1_1,Immer_1,Immer,1,17655,
-1CH 9:13__YHVH_1_1,1CH 9:13,YHVH_1_1,YHVH_1,G-d,1,17656,house of G-d
+1CH 9:13__YHVH_1_1,1CH 9:13,YHVH_1_1,YHVH_1,G-d,1,17656,the house of G-d
 1CH 9:14__Shemaiah_5_1,1CH 9:14,Shemaiah_5_1,Shemaiah_5,Shemaiah,1,17657,
 1CH 9:14__Hasshub_1_1,1CH 9:14,Hasshub_1_1,Hasshub_1,Hasshub,1,17658,
 1CH 9:14__Azrikam_3_1,1CH 9:14,Azrikam_3_1,Azrikam_3,Azrikam,1,17659,
@@ -17694,8 +17694,8 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 9:23__YHVH_1_3,1CH 9:23,YHVH_1_3,YHVH_1,LORD,1,17693,the house of the LORD
 1CH 9:24__NA,1CH 9:24,NA,NA,NA,,17694,
 1CH 9:25__NA,1CH 9:25,NA,NA,NA,,17695,
-1CH 9:26__YHVH_1_1,1CH 9:26,YHVH_1_1,YHVH_1,G-d,1,17696,house of G-d
-1CH 9:27__YHVH_1_1,1CH 9:27,YHVH_1_1,YHVH_1,G-d,1,17697,house of G-d
+1CH 9:26__YHVH_1_1,1CH 9:26,YHVH_1_1,YHVH_1,G-d,1,17696,the house of G-d
+1CH 9:27__YHVH_1_1,1CH 9:27,YHVH_1_1,YHVH_1,G-d,1,17697,the house of G-d
 1CH 9:28__NA,1CH 9:28,NA,NA,NA,,17698,
 1CH 9:29__NA,1CH 9:29,NA,NA,NA,,17699,
 1CH 9:30__NA,1CH 9:30,NA,NA,NA,,17700,
@@ -18877,7 +18877,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 28:11__David_1_1,1CH 28:11,David_1_1,David_1,David,1,18876,
 1CH 28:11__Solomon_1_1,1CH 28:11,Solomon_1_1,Solomon_1,Solomon,1,18877,
 1CH 28:12__YHVH_1_3,1CH 28:12,YHVH_1_3,YHVH_1,LORD,1,18878,the house of the LORD
-1CH 28:12__YHVH_1_1,1CH 28:12,YHVH_1_1,YHVH_1,G-d,1,18879,house of G-d
+1CH 28:12__YHVH_1_1,1CH 28:12,YHVH_1_1,YHVH_1,G-d,1,18879,the house of G-d
 1CH 28:13__YHVH_1_3,1CH 28:13,YHVH_1_3,YHVH_1,LORD,2,18880,the house of the LORD
 1CH 28:14__NA,1CH 28:14,NA,NA,NA,,18881,
 1CH 28:15__NA,1CH 28:15,NA,NA,NA,,18882,
@@ -18890,7 +18890,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 28:20__YHVH_1_2,1CH 28:20,YHVH_1_2,YHVH_1,LORD G-d,1,18889,
 1CH 28:20__YHVH_1_1,1CH 28:20,YHVH_1_1,YHVH_1,G-d,1,18890,
 1CH 28:20__YHVH_1_3,1CH 28:20,YHVH_1_3,YHVH_1,LORD,1,18891,the house of the LORD
-1CH 28:21__YHVH_1_1,1CH 28:21,YHVH_1_1,YHVH_1,G-d,1,18892,house of G-d
+1CH 28:21__YHVH_1_1,1CH 28:21,YHVH_1_1,YHVH_1,G-d,1,18892,the house of G-d
 1CH 29:1__David_1_5,1CH 29:1,David_1_5,David_1,King David,1,18893,
 1CH 29:1__Solomon_1_1,1CH 29:1,Solomon_1_1,Solomon_1,Solomon,1,18894,
 1CH 29:1__YHVH_1_1,1CH 29:1,YHVH_1_1,YHVH_1,G-d,1,18895,
@@ -18900,7 +18900,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 1CH 29:4__NA,1CH 29:4,NA,NA,NA,,18899,
 1CH 29:5__YHVH_1_3,1CH 29:5,YHVH_1_3,YHVH_1,LORD,1,18900,
 1CH 29:6__NA,1CH 29:6,NA,NA,NA,,18901,
-1CH 29:7__YHVH_1_1,1CH 29:7,YHVH_1_1,YHVH_1,G-d,1,18902,house of G-d
+1CH 29:7__YHVH_1_1,1CH 29:7,YHVH_1_1,YHVH_1,G-d,1,18902,the house of G-d
 1CH 29:8__YHVH_1_3,1CH 29:8,YHVH_1_3,YHVH_1,LORD,1,18903,the house of the LORD
 1CH 29:8__Jehiel_1_1,1CH 29:8,Jehiel_1_1,Jehiel_1,Jehiel,1,18904,
 1CH 29:9__YHVH_1_3,1CH 29:9,YHVH_1_3,YHVH_1,LORD,1,18905,
@@ -19426,7 +19426,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 2CH 14:13__YHVH_1_3,2CH 14:13,YHVH_1_3,YHVH_1,LORD,1,19425,
 2CH 14:14__YHVH_1_3,2CH 14:14,YHVH_1_3,YHVH_1,LORD,1,19426,
 2CH 14:15__NA,2CH 14:15,NA,NA,NA,,19427,
-2CH 15:1__YHVH_1_1,2CH 15:1,YHVH_1_1,YHVH_1,G-d,1,19428,Spirit of G-d
+2CH 15:1__YHVH_1_1,2CH 15:1,YHVH_1_1,YHVH_1,G-d,1,19428,the Spirit of G-d
 2CH 15:1__Azariah_8_1,2CH 15:1,Azariah_8_1,Azariah_8,Azariah,1,19429,
 2CH 15:1__Oded_1_1,2CH 15:1,Oded_1_1,Oded_1,Oded,1,19430,
 2CH 15:2__Asa_1_1,2CH 15:2,Asa_1_1,Asa_1,Asa,2,19431,
@@ -20273,7 +20273,7 @@ RUT 4:22__David_1_1,RUT 4:22,David_1_1,David_1,David,1,10763,
 2CH 33:4__YHVH_1_3,2CH 33:4,YHVH_1_3,YHVH_1,LORD,2,20272,
 2CH 33:5__YHVH_1_3,2CH 33:5,YHVH_1_3,YHVH_1,LORD,1,20273,
 2CH 33:6__YHVH_1_3,2CH 33:6,YHVH_1_3,YHVH_1,LORD,1,20274,
-2CH 33:7__YHVH_1_1,2CH 33:7,YHVH_1_1,YHVH_1,G-d,2,20275,"house of G-d, G-d"
+2CH 33:7__YHVH_1_1,2CH 33:7,YHVH_1_1,YHVH_1,G-d,2,20275,"the house of G-d, G-d"
 2CH 33:7__David_1_1,2CH 33:7,David_1_1,David_1,David,1,20276,
 2CH 33:7__Solomon_1_1,2CH 33:7,Solomon_1_1,Solomon_1,Solomon,1,20277,
 2CH 33:8__Moses_1_1,2CH 33:8,Moses_1_1,Moses_1,Moses,1,20278,
@@ -23782,11 +23782,11 @@ PSA 24:4__NA,PSA 24:4,NA,NA,NA,,23780,
 PSA 24:5__YHVH_1_3,PSA 24:5,YHVH_1_3,YHVH_1,LORD,1,23781,
 PSA 24:5__YHVH_1_58,PSA 24:5,YHVH_1_58,YHVH_1,G-d of my salvation,1,23782,G-d of his salvation
 PSA 24:6__Jacob_1_1,PSA 24:6,Jacob_1_1,Jacob_1,Jacob,1,23783,
-PSA 24:7__YHVH_1_59,PSA 24:7,YHVH_1_59,YHVH_1,King of glory,1,23784,
-PSA 24:8__YHVH_1_59,PSA 24:8,YHVH_1_59,YHVH_1,King of glory,1,23785,
+PSA 24:7__YHVH_1_60,PSA 24:7,YHVH_1_60,YHVH_1,King of glory,1,23784,
+PSA 24:8__YHVH_1_60,PSA 24:8,YHVH_1_60,YHVH_1,King of glory,1,23785,
 PSA 24:8__YHVH_1_3,PSA 24:8,YHVH_1_3,YHVH_1,LORD,2,23786,
-PSA 24:9__YHVH_1_59,PSA 24:9,YHVH_1_59,YHVH_1,King of glory,1,23787,
-PSA 24:10__YHVH_1_59,PSA 24:10,YHVH_1_59,YHVH_1,King of glory,2,23788,
+PSA 24:9__YHVH_1_60,PSA 24:9,YHVH_1_60,YHVH_1,King of glory,1,23787,
+PSA 24:10__YHVH_1_60,PSA 24:10,YHVH_1_60,YHVH_1,King of glory,2,23788,
 PSA 24:10__YHVH_1_40,PSA 24:10,YHVH_1_40,YHVH_1,LORD of Hosts,1,23789,
 PSA 25:0__David_1_1,PSA 25:0,David_1_1,David_1,David,1,23790,
 PSA 25:1__YHVH_1_3,PSA 25:1,YHVH_1_3,YHVH_1,LORD,1,23791,
@@ -27073,7 +27073,7 @@ PRO 30:1__Ucal_1_1,PRO 30:1,Ucal_1_1,Ucal_1,Ucal,1,27071,
 PRO 30:2__NA,PRO 30:2,NA,NA,NA,,27072,
 PRO 30:3__YHVH_1_52,PRO 30:3,YHVH_1_52,YHVH_1,Holy One,1,27073,
 PRO 30:4__NA,PRO 30:4,NA,NA,NA,,27074,
-PRO 30:5__YHVH_1_1,PRO 30:5,YHVH_1_1,YHVH_1,G-d,1,27075,word of G-d
+PRO 30:5__YHVH_1_1,PRO 30:5,YHVH_1_1,YHVH_1,G-d,1,27075,the word of G-d
 PRO 30:6__NA,PRO 30:6,NA,NA,NA,,27076,
 PRO 30:7__NA,PRO 30:7,NA,NA,NA,,27077,
 PRO 30:8__NA,PRO 30:8,NA,NA,NA,,27078,
@@ -30838,8 +30838,8 @@ JER 47:1__YHVH_1_3,JER 47:1,YHVH_1_3,YHVH_1,LORD,1,30836,word of the LORD
 JER 47:1__Jeremiah_6_1,JER 47:1,Jeremiah_6_1,Jeremiah_6,Jeremiah,2,30837,
 JER 47:1__Pharaoh_8_1,JER 47:1,Pharaoh_8_1,Pharaoh_8,Pharaoh,1,30838,
 JER 47:2__YHVH_1_3,JER 47:2,YHVH_1_3,YHVH_1,LORD,1,30839,
-JER 47:3__YHVH_1_3,JER 47:3,NA,NA,NA,,30840,
-JER 47:4__NA,JER 47:4,YHVH_1_3,YHVH_1,LORD,1,30841,
+JER 47:3__NA,JER 47:3,NA,NA,NA,,30840,
+JER 47:4__YHVH_1_3,JER 47:4,YHVH_1_3,YHVH_1,LORD,1,30841,
 JER 47:5__NA,JER 47:5,NA,NA,NA,,30842,
 JER 47:6__YHVH_1_3,JER 47:6,YHVH_1_3,YHVH_1,LORD,1,30843,sword of the LORD
 JER 47:7__YHVH_1_3,JER 47:7,YHVH_1_3,YHVH_1,LORD,1,30844,
@@ -32427,7 +32427,7 @@ EZK 39:1__Gog_2_1,EZK 39:1,Gog_2_1,Gog_2,Gog,2,32425,
 EZK 39:1__YHVH_1_7,EZK 39:1,YHVH_1_7,YHVH_1,Lord G-D,1,32426,
 EZK 39:1__Gog_2_2,EZK 39:1,Gog_2_2,Gog_2,"Prince of Rosh, Meshech, and Tubal",1,32427,
 EZK 39:2__NA,EZK 39:2,NA,NA,NA,,32428,
-EZK 39:3__Gog_2_1,EZK 39:3,NA,NA,NA,,32429,
+EZK 39:3__NA,EZK 39:3,NA,NA,NA,,32429,
 EZK 39:4__NA,EZK 39:4,NA,NA,NA,,32430,
 EZK 39:5__YHVH_1_7,EZK 39:5,YHVH_1_7,YHVH_1,Lord G-D,1,32431,
 EZK 39:6__YHVH_1_3,EZK 39:6,YHVH_1_3,YHVH_1,LORD,1,32432,
