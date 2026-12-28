@@ -419,7 +419,7 @@ Five years before Solomon's death is sufficient time in his life to obtain ""sev
 END:*HYPOTHESIS:
 Five years after Jeroboam's reign began is sufficient time for him to institute his idolatrous practices (1KI 12), be warned (1KI 13), and fail to repent (1KI 13:33), resulting in Ahijah's second prophecy.
 [Shulman date p83]"
-Reign_of_Jeroboam,The reign of Jeroboam,"It came about when all Israel heard that Jeroboam had returned, that they sent and called him to the assembly and made him king over all Israel. None but the tribe of Judah followed the house of David.  (1KI 12:20) 
+Reign_of_Jeroboam_1,The reign of Jeroboam,"It came about when all Israel heard that Jeroboam had returned, that they sent and called him to the assembly and made him king over all Israel. None but the tribe of Judah followed the house of David.  (1KI 12:20) 
 The time that Jeroboam reigned was twenty-two years; and he slept with his fathers, and Nadab his son reigned in his place.  (1KI 14:20)",Reign,Jeroboam_1,3031,3052,21,The year Jeroboam's reign began is the year Rehoboam's reign began = 3031,,1KI 12:20,The year Jeroboam's reign ended is the year his reign began (3031) + the length of his reign (22) - Israel's 1-year all-calendar-years overcount = 3052,1KI 14:20,,"START:Thiele places this in the fall of 930 BCE which is AH 3030.
 [Shulman date p83]
 [Ussher date p67]
@@ -555,7 +555,7 @@ Micaiah said, “If you indeed return safely the LORD has not spoken by me.” A
 Micaiah prophesies against Ahab at least one year before the prophecy regarding the battle at Ramoth-gilead.
 END:*HYPOTHESIS:
 Micaiah's last prophecy was against Ahab regarding the battle at Ramoth-gilead."
-Reign_of_Ahaziah,The reign of Ahaziah,"Ahaziah the son of Ahab became king over Israel in Samaria in the seventeenth year of Jehoshaphat king of Judah, and he reigned two years over Israel.  (1KI 22:51)",Reign,Ahaziah_1,3109,3110,1,The year Ahaziah's reign began is the year Jehoshaphat's reign began (3093) + 17 years - the 1-year accession/non-accession-year offset = 3109,17,1KI 22:51,The year Ahaziah's reign ended is the year his reign began (3109) + the length of his reign (2) - Israel's 1-year all-calendar-years overcount = 3110,1KI 22:51,,"START:*HYPOTHESIS:
+Reign_of_Ahaziah_1,The reign of Ahaziah,"Ahaziah the son of Ahab became king over Israel in Samaria in the seventeenth year of Jehoshaphat king of Judah, and he reigned two years over Israel.  (1KI 22:51)",Reign,Ahaziah_1,3109,3110,1,The year Ahaziah's reign began is the year Jehoshaphat's reign began (3093) + 17 years - the 1-year accession/non-accession-year offset = 3109,17,1KI 22:51,The year Ahaziah's reign ended is the year his reign began (3109) + the length of his reign (2) - Israel's 1-year all-calendar-years overcount = 3110,1KI 22:51,,"START:*HYPOTHESIS:
 Israel and Judah counted the years of a king's reign differently than the other.  See dataset notes for more information.
 [Shulman date p83]
 [Ussher date p71]
@@ -566,16 +566,16 @@ Israel's ""all calendar years"" approach means that Scipture records one year mo
 Reign_of_Joram,The reign of Joram,"Now in the fifth year of J[eh]oram the son of Ahab king of Israel, Jehoshaphat being then the king of Judah, Jehoram the son of Jehoshaphat king of Judah became king.  (2KI 8:16)",Reign,Jehoram_1,3109,3121,12,The year Jehoram's regency began is the year Jehoshaphat's reign began (3093) + 16 years = 3109,16,,The year Jehoram's reign ended is the year his reign began (3114) + the length of his reign (8) - a 1-year duration overcount = 3121,2KI 8:17,,"""In the eleventh year."" That is to say, after the eleventh year, for he became king in the twelfth year, as we read above: (2KI 8:25): ""In the twelfth year of King Joram..."" For his father Joram became king in the fifth year of Joram son of Ahab, and he reigned for eight incomplete years, ending in the twelfth year of Joram son of Ahab, when Ahaziah became king. (Mezudat David)
 
 Shulman, p122"
-Reign_of_Ahaziah,The reign of Ahaziah,"In the twelfth year of Joram the son of Ahab king of Israel, Ahaziah the son of Jehoram king of Judah began to reign.  (2KI 8:25) 
+Reign_of_Ahaziah_2,The reign of Ahaziah,"In the twelfth year of Joram the son of Ahab king of Israel, Ahaziah the son of Jehoram king of Judah began to reign.  (2KI 8:25) 
  
-Ahaziah was twenty-two years old when he became king, and he reigned one year in Jerusalem. And his mother's name was Athaliah the granddaughter of Omri king of Israel.  (2KI 8:26)",Reign,Ahaziah_1,3109,3110,1,The year Ahaziah's reign began is the year Jehoshaphat's reign began (3093) + 17 years - the 1-year accession/non-accession-year offset = 3109,17,1KI 22:51,The year Ahaziah's reign ended is the year his reign began (3109) + the length of his reign (2) - Israel's 1-year all-calendar-years overcount = 3110,1KI 22:51,,"START:*HYPOTHESIS:
-Israel and Judah counted the years of a king's reign differently than the other.  See dataset notes for more information.
+Ahaziah was twenty-two years old when he became king, and he reigned one year in Jerusalem. And his mother's name was Athaliah the granddaughter of Omri king of Israel.  (2KI 8:26)",Reign,Ahaziah_2,3121,3121,0,The year Ahaziah's reign began is the year Jehoram's reign began (3110) + 12 years - Israel's 1-year all-calendar-years overcount = 3121,12,2KI 8:25,The year Ahaziah's reign ended is the year his reign began = 3121,2KI 8:26,,"START:This is the ""twelfth year of King Joram"" when counted using Israel's non-accession-year approach.  2KI 9:29 counts this time using the accession-year approach and states ""eleventh year"" accordingly.  See dataset notes for more information.
+Ahaziah was TWENTY-TWO YEARS old when he became king (2KI 8:26)
 [Shulman date p83]
-[Ussher date p71]
+[Ussher date p72]
 END:*HYPOTHESIS:
-Israel's ""all calendar years"" approach means that Scipture records one year more than the ""total duration"" used in this dataset.  See dataset notes for more information.
+Although the duration is one year, the beginning and end of Ahaziah's reign is the same calendar year (3121).
 [Shulman date p83]
-[Ussher date p71]"
+[Ussher date p72]"
 Elisha_prophesies,Elisha prophesies,"The LORD said to him, “Go, return on your way to the wilderness of Damascus, and when you have arrived, you shall anoint Hazael king over Aram; and Jehu the son of Nimshi you shall anoint king over Israel; and Elisha the son of Shaphat of Abel-meholah you shall anoint as prophet in your place.  So he departed from there and found Elisha the son of Shaphat, while he was plowing with twelve pairs of oxen before him, and he with the twelfth.  And Elijah passed over to him and threw his mantle on him. (1KI 19:15-16, 19)
 Elisha died, and they buried him. Now the bands of the Moabites would invade the land in the spring of the year. (2KI 13:20)",Prophet,Elisha_1,3110,3164,54,The estimated year Elisha's time as prophet begins is the year Elijah's time as prophet ended = 3110,,1KI 19:15,The estimated year Elisha's time as prophet ends is the year Joash (Jehoash) began to reign over Israel = 3164,2KI 13:20,,"START:[Shulman date p83]
 [Ussher date p71]
@@ -603,7 +603,7 @@ Reign_of_Athaliah,The reign of Athaliah,"When Athaliah the mother of Ahaziah saw
 END:So he was hidden with her in the house of the LORD SIX YEARS, while Athaliah was reigning over the land. (2KI 11:3)
 [Shulman date p83]
 [Ussher date p72]"
-Reign_of_Jehoash,The reign of Jehoash,"In the seventh year of Jehu, Jehoash became king, and he reigned forty years in Jerusalem; and his mother's name was Zibiah of Beersheba.  (2KI 12:1)",Reign,Joash_3,3127,3166,39,The year Joash's reign began is the year Jehu's reign began (3121) + 7 years - the Israel-Judah calendar year offset = 3127,7,2KI 12:1,The year Joash's reign ended is the year his reign began (3127) + the length of his reign (40) - a 1-year duration overcount = 3166,2KI 12:1,,"START:*HYPOTHESIS:
+Reign_of_Joash_3,The reign of Jehoash,"In the seventh year of Jehu, Jehoash became king, and he reigned forty years in Jerusalem; and his mother's name was Zibiah of Beersheba.  (2KI 12:1)",Reign,Joash_3,3127,3166,39,The year Joash's reign began is the year Jehu's reign began (3121) + 7 years - the Israel-Judah calendar year offset = 3127,7,2KI 12:1,The year Joash's reign ended is the year his reign began (3127) + the length of his reign (40) - a 1-year duration overcount = 3166,2KI 12:1,,"START:*HYPOTHESIS:
 3127 is the ""seventh year of Jehu"" when counted using Israel's non-accession-year approach.
 [Shulman date p83]
 [Ussher date p72]
@@ -612,7 +612,7 @@ END:In this case, the duration (forty years) includes the first year of Joash's 
 [Ussher date p73]"
 Life_of_Amaziah_1,The Life of Amaziah,"He was TWENTY-FIVE YEARS old when he became king, and he reigned twenty-nine years in Jerusalem. And his mother’s name was Jehoaddan of Jerusalem. (2KI 14:2)
 Amaziah the son of Joash king of Judah lived FIFTEEN YEARS after the death of Jehoash son of Jehoahaz king of Israel. (2KI 14:17)",Life,Amaziah_1,3141,3195,54,The year of Amaziah_1's birth is the year his reign began (3166) - his age when his reign began (25) = 3141,25,2KI 14:2,The year of Amaziah_1's death (3195) is 15 years after Jehoash died (3180 + 15) = 3195,2KI 14:17,,
-Reign_of_Jehoahaz,The reign of Jehoahaz,"And Jehu slept with his fathers, and they buried him in Samaria. And Jehoahaz his son became king in his place.  (2KI 10:35)
+Reign_of_Jehoahaz_1,The reign of Jehoahaz,"And Jehu slept with his fathers, and they buried him in Samaria. And Jehoahaz his son became king in his place.  (2KI 10:35)
 
 In the twenty-third year of Joash the son of Ahaziah, king of Judah, Jehoahaz the son of Jehu became king over Israel at Samaria, and he reigned seventeen years.  (2KI 13:1)",Reign,Jehoahaz_1,3148,3164,16,The year Jehoahaz's reign began is the year Joash's reign began (3127) + 23 years - the Israel-Judah calendar year offset - a 1-year duration overcount = 3148,23,2KI 13:1,The year Jehoahaz's reign ended is the year his reign began (3148) + the length of his reign (17) - Israel's 1-year all-calendar-years overcount = 3164,2KI 13:1,,"START:*HYPOTHESIS:
 Israel's ""all calendar years"" approach means that Scipture records one year more than the ""total duration"" used in this dataset.  Israel and Judah were using a nonaccession-year approach during this time.  See dataset notes for more information.
@@ -624,7 +624,7 @@ Israel's ""all calendar years"" approach means that Scipture records one year mo
 [Ussher date p73]"
 Life_of_Azariah_3,The Life of Azariah,"All the people of Judah took Azariah, who was SIXTEEN YEARS old, and made him king in the place of his father Amaziah. (2KI 14:21)
 He was SIXTEEN YEARS old when he became king, and he reigned FIFTY-TWO YEARS in Jerusalem; and his mother’s name was Jecoliah of Jerusalem. (2KI 15:2)",Life,Azariah_3,3154,3223,69,The year of Azariah_3's birth is the year his reign began (3170) - his age when his reign began (16) = 3154,16,2KI 14:21,The year of Azariah_3's death (3223) is the year his reign ended = 3223,2KI 15:2,,
-Reign_of_Jehoash,The reign of Jehoash,"In the thirty-seventh year of Joash king of Judah, Jehoash the son of Jehoahaz became king over Israel in Samaria, and reigned sixteen years.  (2KI 13:10)",Reign,Joash_4,3164,3180,16,The year Joash's reign over Israel began is the year Joash (Jehoahaz)'s reign over Judah began (3127) + 37 = 3164,37,2KI 13:10,The year Joash's reign ended is the year his reign began (3164) + the length of his reign (16) = 3180,2KI 13:10,,"START:[Shulman date p83]
+Reign_of_Joash_4,The reign of Jehoash,"In the thirty-seventh year of Joash king of Judah, Jehoash the son of Jehoahaz became king over Israel in Samaria, and reigned sixteen years.  (2KI 13:10)",Reign,Joash_4,3164,3180,16,The year Joash's reign over Israel began is the year Joash (Jehoahaz)'s reign over Judah began (3127) + 37 = 3164,37,2KI 13:10,The year Joash's reign ended is the year his reign began (3164) + the length of his reign (16) = 3180,2KI 13:10,,"START:[Shulman date p83]
 [Ussher date p73]
 END:[Shulman date p83]
 [Ussher date p73]"
@@ -636,7 +636,7 @@ Amaziah was TWENTY-FIVE YEARS old when he became king (2CH 25:1)
 [Ussher date p73]
 END:[Shulman date p83]
 [Ussher date p73]"
-Reign_of_Jeroboam,The reign of Jeroboam,"So J[eh]oash slept with his fathers, and Jeroboam sat on his throne; and Joash was buried in Samaria with the kings of Israel.  (2KI 13:13) 
+Reign_of_Jeroboam_2,The reign of Jeroboam,"So J[eh]oash slept with his fathers, and Jeroboam sat on his throne; and Joash was buried in Samaria with the kings of Israel.  (2KI 13:13) 
 
 In the fifteenth year of Amaziah the son of Joash king of Judah, Jeroboam the son of Joash king of Israel became king in Samaria, and reigned forty-one years.  (2KI 14:23)",Reign,Jeroboam_2,3169,3209,40,The year Jeroboam's reign began is the year Azariah's reign began (3195) - 27 years + the Israel-Judah calendar year offset (since we're counting backwards) = 3169,27,2KI 15:1,The year Jeroboam's reign ended is the year his reign began (3169) + the length of his reign (41) - Israel's 1-year all-calendar-years overcount = 3209,2KI 14:23,,"Shulman, p124"
 Jonah_prophesies,Jonah prophesies,"He [Jeroboam] restored the border of Israel from the entrance of Hamath as far as the Sea of the Arabah, according to the word of the LORD, the God of Israel, which He spoke 1through His servant Jonah the son of Amittai, the prophet, who was of Gath-hepher. (2KI 14:25)
@@ -801,7 +801,7 @@ END:Jeremiah prophesied 23 years (JER 25:3).
 See The Sequence of Events in the Old Testament by Shulman, p173
 [Shulman date p83]
 [Ussher date p103]"
-Reign_of_Jehoahaz,The reign of Jehoahaz,"His [Josiah's] servants drove his body in a chariot from Megiddo, and brought him to Jerusalem and buried him in his own tomb. Then the people of the land took Jehoahaz the son of Josiah and anointed him and made him king in place of his father.  (2KI 23:30) 
+Reign_of_Jehoahaz_2,The reign of Jehoahaz,"His [Josiah's] servants drove his body in a chariot from Megiddo, and brought him to Jerusalem and buried him in his own tomb. Then the people of the land took Jehoahaz the son of Josiah and anointed him and made him king in place of his father.  (2KI 23:30) 
  
 Jehoahaz was twenty-three years old when he became king, and he reigned three months in Jerusalem; and his mother's name was Hamutal the daughter of Jeremiah of Libnah.  (2KI 23:31)",Reign,Jehoahaz_2,3353,3353,0,The year Jehoahaz's reign began is the year Josiah's reign ended = 3353,,2KI 23:30,The year Jehoahaz's reign ended is the year his reign began (3353) + the length of his reign (3 months) = 3353,2KI 23:31,,"START:[Shulman date p83]
 [Ussher date p94]
