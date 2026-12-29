@@ -3,14 +3,14 @@
 **Structured data from the Holy Bible** — turning millennia of Scripture into clean, queryable, machine-readable datasets.
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19539956.svg)](https://doi.org/10.5281/zenodo.19539956)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19539955.svg)](https://doi.org/10.5281/zenodo.19539955)
 
 © 2021–2026 Brady Stephenson  
 These datasets are also available on [data.world](https://data.world/bradys).
 
 **How to cite this work:**
 
-Brady Stephenson. (2026). *BibleData: Structured Datasets from the Holy Bible* (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19539956
+Brady Stephenson. (2026). *BibleData: Structured Datasets from the Holy Bible* (Version 2.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.19539955
 
 ---
 
@@ -130,4 +130,4 @@ Prepared with care for students, scholars, researchers, and all who approach the
 
 Questions or suggestions are always welcome. Please open an issue or reach out via [data.world](https://data.world/bradys).
 
-Last updated: 26 April 2026
+Last updated: 28 December 2026

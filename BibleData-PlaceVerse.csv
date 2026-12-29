@@ -13,8 +13,8 @@ GEN 1:7__waters_1_1,GEN 1:7,waters_1_1,waters_1,waters,2,11,waters above = cloud
 GEN 1:8__heaven_2_2,GEN 1:8,heaven_2_2,heaven_2,expanse,1,12,
 GEN 1:8__heaven_2_1,GEN 1:8,heaven_2_1,heaven_2,heaven,1,13,
 GEN 1:9__waters_1_1,GEN 1:9,waters_1_1,waters_1,waters,1,14,"""waters below the heavens"""
-GEN 1:9__earth_2_2,GEN 1:9,earth_2_2,earth_2,dry land,1,15,
-GEN 1:10__earth_2_2,GEN 1:10,earth_2_2,earth_2,dry land,1,16,
+GEN 1:9__earth_2_1,GEN 1:9,earth_2_1,earth_2,dry land,1,15,
+GEN 1:10__earth_2_1,GEN 1:10,earth_2_1,earth_2,dry land,1,16,
 GEN 1:10__earth_2_2,GEN 1:10,earth_2_2,earth_2,earth,1,17,
 GEN 1:10__waters_1_1,GEN 1:10,waters_1_1,waters_1,waters,1,18,
 GEN 1:10__waters_1_2,GEN 1:10,waters_1_2,waters_1,sea,1,19,
@@ -216,7 +216,7 @@ GEN 7:19__earth_2_2,GEN 7:19,earth_2_2,earth_2,earth,1,214,the land rather than 
 GEN 7:19__heaven_2_1,GEN 7:19,heaven_2_1,heaven_2,heaven,1,215,assuming the Flood was limited to Earth and wasn't a universal event
 GEN 7:20__NA,GEN 7:20,NA,NA,NA,,216,
 GEN 7:21__earth_2_2,GEN 7:21,earth_2_2,earth_2,earth,2,217,the land rather than the planet
-GEN 7:22__earth_2_2,GEN 7:22,earth_2_2,earth_2,dry land,1,218,
+GEN 7:22__earth_2_1,GEN 7:22,earth_2_1,earth_2,dry land,1,218,
 GEN 7:23__earth_2_3,GEN 7:23,earth_2_3,earth_2,land,1,219,face of the land
 GEN 7:23__heaven_2_4,GEN 7:23,heaven_2_4,heaven_2,sky,1,220,birds of the sky
 GEN 7:23__earth_2_2,GEN 7:23,earth_2_2,earth_2,earth,2,221,the land rather than the planet
