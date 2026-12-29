@@ -108,9 +108,21 @@ Contributions of any kind are warmly welcomed — whether corrections, new entri
 
 ## License
 
-This project is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+BibleData is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/), except for the third-party text described below. The license covers the original work in these datasets: their selection, structure, identifiers, relationships, calculations, titles, and notes.
 
-You are free to share, adapt, and use the data (including for commercial purposes) as long as appropriate credit is given.
+You are free to share, adapt, and use that work (including for commercial purposes) as long as appropriate credit is given.
+
+### Third-party text
+
+**New American Standard Bible.** The English Scripture quotations in BibleData-Commandments (`scripture_english`), and those in the descriptions and notes of BibleData-Event, BibleData-Epoch, and other BibleData files, are from the NASB 1995. They are **not** covered by the CC BY 4.0 license. To reuse them, follow [The Lockman Foundation's terms](https://www.lockman.org/permission-to-quote-copyright-trademark-information/), or leave the quotations out and use the reference IDs with a translation of your choice.
+
+Scripture quotations taken from the (NASB®) New American Standard Bible®, Copyright © 1960, 1971, 1977, 1995 by The Lockman Foundation. Used by permission. All rights reserved. [www.Lockman.org](https://www.lockman.org)
+
+**Ussher’s Annals of the World.** The text was edited and structured from a [modern-English PDF](https://archive.org/details/AnnalsOfTheWorld) that states it is in the public domain. Its modern editor is not named, and that statement has not been independently confirmed. The CC BY 4.0 license covers only the structure and corrections added here.
+
+**Place identifiers.** The OpenBible.info IDs and links in BibleData-Place and BibleData-PlaceLabel are from [OpenBible.info](https://www.openbible.info/geo/), licensed under CC BY 4.0.
+
+**Older works.** The Alamo Polyglot, Strong’s, Nave’s, and Hitchcock’s reproduce existing works. No rights are claimed in those texts.
 
 ---
 
