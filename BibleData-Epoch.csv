@@ -222,15 +222,9 @@ The sons of Israel served Eglon the king of Moab eighteen years. (JDG 3:14)",Bon
 The year Eglon's oppression began is the year Othniel died.
 [Ussher date p53]
 END:[Ussher date p53]"
-Israel_bondage_Jabin,Israel in bondage to Jabin/Sisera,"Then the sons of Israel again did evil in the sight of the LORD, after Ehud died. And the LORD sold them into the hand of Jabin king of Canaan, who reigned in Hazor; and the commander of his army was Sisera, who lived in Harosheth-hagoyim.  (JDG 4:1-2)
- 
-The sons of Israel cried to the LORD; for he had nine hundred iron chariots, and he oppressed the sons of Israel severely for twenty years.  (JDG 4:3)",Bondage,Jabin_1,2649,2769,120,The year Jabin_1's oppression of Israel began is the year Ehud_1's time as judge ended (2659) - 10 years = 2649,10,JDG 4:2,The year Jabin_1's oppression ended is the year he began to oppress Israel (2749) + the years of his oppression (20) = 2769,JDG 4:3,,"START:*HYPOTHESIS:
-The year Jabin's oppression began is ten years before Ehud's period of peace ended.
-[Ussher date p53]
-END:[Ussher date p53]"
 Ehud_judges,Ehud judges,"But when the sons of Israel cried to the LORD, the LORD raised up a deliverer for them, Ehud the son of Gera, the Benjamite, a left-handed man. And the sons of Israel sent tribute by him to Eglon the king of Moab.  (JDG 3:15)
  
-So Moab was subdued that day under the hand of Israel. And the land was undisturbed for eighty years.  (JDG 3:30)",Judge,Ehud_1,2659,2749,90,The year Ehud_1 began to judge is the year Eglon_1's oppression ended = 2659,,JDG 3:15,The year Ehud_1 ceased to judge Israel is the year he began to judge (2669) + the years he judged (80) = 2749,JDG 3:30,,"START:*HYPOTHESIS:
+So Moab was subdued that day under the hand of Israel. And the land was undisturbed for eighty years.  (JDG 3:30)",Judge,Ehud_1,2659,2739,80,The year Ehud_1 began to judge is the year Eglon_1's oppression ended = 2659,,JDG 3:15,The year Ehud_1 ceased to judge Israel is the year he began to judge (2659) + the years he judged (80) = 2739,JDG 3:30,,"START:*HYPOTHESIS:
 The year Ehud began to judge is the year Eglon's oppression ended.
 [Shulman date p83]
 [Ussher date p53]
@@ -238,26 +232,32 @@ END:*HYPOTHESIS:
 Ehud judged Israel throughout the 80-year period the land was undisturbed.
 [Shulman date p83]
 [Ussher date p53]"
+Israel_bondage_Jabin,Israel in bondage to Jabin/Sisera,"Then the sons of Israel again did evil in the sight of the LORD, after Ehud died. And the LORD sold them into the hand of Jabin king of Canaan, who reigned in Hazor; and the commander of his army was Sisera, who lived in Harosheth-hagoyim.  (JDG 4:1-2)
+ 
+The sons of Israel cried to the LORD; for he had nine hundred iron chariots, and he oppressed the sons of Israel severely for twenty years.  (JDG 4:3)",Bondage,Jabin_1,2729,2749,20,The year Jabin_1's oppression of Israel began is the year Ehud_1's time as judge ended (2739) - 10 years = 2729,10,JDG 4:2,The year Jabin_1's oppression ended is the year he began to oppress Israel (2729) + the years of his oppression (20) = 2749,JDG 4:3,,"START:*HYPOTHESIS:
+The year Jabin's oppression began is ten years before Ehud's period of peace ended.
+[Ussher date p53]
+END:[Ussher date p53]"
 Deborah_judges,Deborah judges,"Now Deborah, a prophetess, the wife of Lappidoth, was judging Israel at that time.  (JDG 4:4)
 
 And behold, as Barak pursued Sisera, Jael came out to meet him and said to him, ""Come, and I will show you the man whom you are seeking."" And he entered with her, and behold Sisera was lying dead with the tent peg in his temple.  (JDG 4:22)
 
 So God subdued on that day Jabin the king of Canaan before the sons of Israel.  (JDG 4:23)
  
-""Thus let all Your enemies perish, O LORD; But let those who love Him be like the rising of the sun in its might."" And the land was undisturbed for forty years.  (JDG 5:31)",Judge,Deborah_2,2759,2799,40,The year Deborah_2 began to judge is the year Shamgar_1's oppression began (2749) + 10 years = 2759,10,JDG 4:4,The year Deborah_2 ceased to judge Israel is the year she began to judge (2759) + the years she judged (40) = 2799,JDG 5:31,,"START:*HYPOTHESIS:
+""Thus let all Your enemies perish, O LORD; But let those who love Him be like the rising of the sun in its might."" And the land was undisturbed for forty years.  (JDG 5:31)",Judge,Deborah_2,2749,2789,40,The year Deborah_2 began to judge is the year Shamgar_1's oppression began (2739) + 10 years = 2749,10,JDG 4:4,The year Deborah_2 ceased to judge Israel is the year she began to judge (2749) + the years she judged (40) = 2789,JDG 5:31,,"START:*HYPOTHESIS:
 The year Deborah began to judge is the year Shamgar's time as judge ended.
 [Shulman date p83]
 [Ussher date p53]
 END:*HYPOTHESIS:
 Deborah judged Israel throughout the 40-year period the land was undisturbed.
 [Shulman date p83]"
-Israel_bondage_Midian,Israel in bondage to Midian,Then the sons of Israel did what was evil in the sight of the LORD; and the LORD gave them into the hands of Midian seven years.  (JDG 6:1),Bondage,,2799,2806,7,The year Midian's oppression of Israel began is the year Deborah_2's time of peace ended = 2799,,JDG 6:1,The year Midian's oppression ended is the year they began to oppress Israel (2799) + the years of their oppression (7) = 2806,JDG 6:1,,"START:*HYPOTHESIS:
+Israel_bondage_Midian,Israel in bondage to Midian,Then the sons of Israel did what was evil in the sight of the LORD; and the LORD gave them into the hands of Midian seven years.  (JDG 6:1),Bondage,,2789,2796,7,The year Midian's oppression of Israel began is the year Deborah_2's time of peace ended = 2789,,JDG 6:1,The year Midian's oppression ended is the year they began to oppress Israel (2789) + the years of their oppression (7) = 2796,JDG 6:1,,"START:*HYPOTHESIS:
 The year Midian's oppression began is the year Deborah's period of peace ended.
 [Ussher date p54]
 END:[Ussher date p54]"
 Gideon_judges,Gideon judges,"Then the angel of the LORD came and sat under the oak that was in Ophrah, which belonged to Joash the Abiezrite as his son Gideon was beating out wheat in the wine press in order to save it from the Midianites.  (JDG 6:11)
  
-So Midian was subdued before the sons of Israel, and they did not lift up their heads anymore. And the land was undisturbed for forty years in the days of Gideon.  (JDG 8:28)",Judge,Gideon_1,2801,2841,40,The year Gideon_1 began to judge is the year Midian's oppression began (2799) + 2 years = 2801,2,JDG 8:28,The year Gideon_1 ceased to judge Israel is the year he began to judge (2801) + the years he judged (40) = 2841,JDG 8:28,,"START:*HYPOTHESIS:
+So Midian was subdued before the sons of Israel, and they did not lift up their heads anymore. And the land was undisturbed for forty years in the days of Gideon.  (JDG 8:28)",Judge,Gideon_1,2791,2831,40,The year Gideon_1 began to judge is the year Midian's oppression began (2789) + 2 years = 2791,2,JDG 8:28,The year Gideon_1 ceased to judge Israel is the year he began to judge (2791) + the years he judged (40) = 2831,JDG 8:28,,"START:*HYPOTHESIS:
 The year Gideon began to judge is the second year of Midian's oppression.
 [Shulman date p83]
 [Ussher date p54]
@@ -265,19 +265,17 @@ END:*HYPOTHESIS:
 Gideon judged Israel throughout the 40-year period the land was undisturbed.
 [Shulman date p83]
 [Ussher date p54]"
-Life_of_Eli_1,The Life of Eli,"Now Eli was NINETY-EIGHT YEARS old, and his eyes were set so that he could not see. (1SA 4:15)
-When he mentioned the ark of God, Eli fell off the seat backward beside the gate, and his neck was broken and he died, for he was old and heavy. Thus he judged Israel FORTY years. (1SA 4:18)",Life,Eli_1,2838,2936,98,The year of Eli_1's birth is the year he died (2936) - his age when he died (98) = 2838,98,1SA 4:15,The year of Eli_1's death is the year the ark was taken in battle = 2936,1SA 4:18,,
 Abimelech_rules,Abimelech rules,"And Abimelech the son of Jerubbaal [i.e. Gideon] went to Shechem to his mother's relatives, and spoke to them and to the whole clan of the household of his mother's father, saying, ""Speak, now, in the hearing of all the leaders of Shechem, 'Which is better for you, that seventy men, all the sons of Jerubbaal, rule over you, or that one man rule over you?' Also, remember that I am your bone and your flesh.""  (JDG 9:1-2)
  
 Now Abimelech ruled over Israel three years.  (JDG 9:22)
  
-When the men of Israel saw that Abimelech was dead, each departed to his home. Thus God repaid the wickedness of Abimelech, which he had done to his father in killing his seventy brothers. (JDG 9:55-56)",Reign,Abimelech_2,2841,2844,3,The year Abimelech_2 began to rule is the year Gideon_1's time as judge ended = 2841,,JDG 9:22,The year Abimelech_2's rule ended is the year he began to rule (2841) + the years he ruled (3) = 2844,JDG 9:22,,"START:*HYPOTHESIS:
+When the men of Israel saw that Abimelech was dead, each departed to his home. Thus God repaid the wickedness of Abimelech, which he had done to his father in killing his seventy brothers. (JDG 9:55-56)",Reign,Abimelech_2,2831,2834,3,The year Abimelech_2 began to rule is the year Gideon_1's time as judge ended = 2831,,JDG 9:22,The year Abimelech_2's rule ended is the year he began to rule (2831) + the years he ruled (3) = 2834,JDG 9:22,,"START:*HYPOTHESIS:
 Abimelech's treachery that brought about his rule occurred at the end of Gideon's 40-year period of peace upon Gideon's death and the search for a successor.
 [Shulman date p83]
 [Ussher date p54]
 END:[Shulman date p83]
 [Ussher date p54]"
-Tola_judges,Tola judges,"Now after Abimelech died, Tola the son of Puah, the son of Dodo, a man of Issachar, arose to save Israel; and he lived in Shamir in the hill country of Ephraim. He judged Israel twenty-three years. Then he died and was buried in Shamir.  (JDG 10:1-2)",Judge,Tola_2,2844,2867,23,The year Tola_2 began to judge is the year Abimelech_2's rule ended = 2844,,JDG 10:1,The year Tola_2 ceased to judge Israel is the year he began to judge (2844) + the years he judged (23) = 2867,JDG 10:2,,"START:*HYPOTHESIS:
+Tola_judges,Tola judges,"Now after Abimelech died, Tola the son of Puah, the son of Dodo, a man of Issachar, arose to save Israel; and he lived in Shamir in the hill country of Ephraim. He judged Israel twenty-three years. Then he died and was buried in Shamir.  (JDG 10:1-2)",Judge,Tola_2,2834,2857,23,The year Tola_2 began to judge is the year Abimelech_2's rule ended = 2834,,JDG 10:1,The year Tola_2 ceased to judge Israel is the year he began to judge (2834) + the years he judged (23) = 2857,JDG 10:2,,"START:*HYPOTHESIS:
 The year Tola began to judge is the year Abimelech's rule ended.
 [Shulman date p83]
 [Ussher date p54]
@@ -285,27 +283,29 @@ END:*HYPOTHESIS:
 Tola's judgeship overlapped with Jair's.
 [Shulman date p83]
 [Ussher date p54]"
+Life_of_Eli_1,The Life of Eli,"Now Eli was NINETY-EIGHT YEARS old, and his eyes were set so that he could not see. (1SA 4:15)
+When he mentioned the ark of God, Eli fell off the seat backward beside the gate, and his neck was broken and he died, for he was old and heavy. Thus he judged Israel FORTY years. (1SA 4:18)",Life,Eli_1,2838,2936,98,The year of Eli_1's birth is the year he died (2936) - his age when he died (98) = 2838,98,1SA 4:15,The year of Eli_1's death is the year the ark was taken in battle = 2936,1SA 4:18,,
 Jair_judges,Jair judges,"After him, Jair the Gileadite arose and judged Israel twenty-two years.  (JDG 10:3)
- ",Judge,Jair_2,2852,2875,23,The year Jair_2 began to judge is the year Tola_2 began to judge (2844) + 8 years = 2852,8,JDG 10:1,The year Jair_2 ceased to judge Israel is the year he began to judge (2852) + the years he judged (23) = 2875,JDG 10:2,,"START:*HYPOTHESIS:
+ ",Judge,Jair_2,2842,2864,22,The year Jair_2 began to judge is the year Tola_2 began to judge (2834) + 8 years = 2842,8,JDG 10:1,The year Jair_2 ceased to judge Israel is the year he began to judge (2842) + the years he judged (22) = 2864,JDG 10:3,,"START:*HYPOTHESIS:
 The year Jair began to judge is 10 years into Tola's time as judge.
 [Shulman date p83]
 [Ussher date p55]
 END:[Shulman date p83]"
-Jephthah_judges,Jephthah judges,"When the sons of Ammon fought against Israel, the elders of Gilead went to get Jephthah from the land of Tob; and they said to Jephthah, ""Come and be our chief that we may fight against the sons of Ammon.""  (JDG 11:5-6)
- 
- Jephthah judged Israel six years . Then Jephthah the Gileadite died and was buried in one of the cities of Gilead.  (JDG 12:7)",Judge,Jephthah_1,2855,2861,6,The year Jephthah_1 began to rule is the year Jair_2's time as judge ended = 2875,,JDG 11:11,The year Jephthah_1 ceased to judge Israel is the year he began to judge (2855) + the years he judged (6) = 2861,JDG 12:7,,"START:The Ammonite oppression is still ongoing when Jephthah began to judge (see JDG 11:12).
-*HYPOTHESIS:
-The year Jephthah began to judge is the year Jair's time as judge ended.
-[Shulman date p83]
-[Ussher date p55]
-END:[Shulman date p83]
-[Ussher date p55]"
 Israel_bondage_Philistines_Ammonites,Israel in bondage to the Philistines and Ammonites,"Then the sons of Israel again did evil in the sight of the LORD, served the Baals and the Ashtaroth, the gods of Aram, the gods of Sidon, the gods of Moab, the gods of the sons of Ammon, and the gods of the Philistines; thus they forsook the LORD and did not serve Him. The anger of the LORD burned against Israel, and He sold them into the hands of the Philistines and into the hands of the sons of Ammon.  (JDG 10:6-7)
  
 They afflicted and crushed the sons of Israel that year; for eighteen years they afflicted all the sons of Israel who were beyond the Jordan in Gilead in the land of the Amorites.  (JDG 10:8)
  
-So Jephthah crossed over to the sons of Ammon to fight against them; and the LORD gave them into his hand. He struck them with a very great slaughter from Aroer to the entrance of Minnith, twenty cities, and as far as Abel-keramim. So the sons of Ammon were subdued before the sons of Israel.  (JDG 11:32-33)",Bondage,,2860,2878,18,The year the Philistine's and Ammonite's oppression of Israel began is the year Jair_2's time as judge began (2852) + 8 years = 2860,8,JDG 10:6,The year the Philistine's and Ammonite's oppression ended is the year they began to oppress Israel (2860) + the years of their oppression (18) = 2878,JDG 10:8,,"START:*HYPOTHESIS:
+So Jephthah crossed over to the sons of Ammon to fight against them; and the LORD gave them into his hand. He struck them with a very great slaughter from Aroer to the entrance of Minnith, twenty cities, and as far as Abel-keramim. So the sons of Ammon were subdued before the sons of Israel.  (JDG 11:32-33)",Bondage,,2850,2868,18,The year the Philistine's and Ammonite's oppression of Israel began is the year Jair_2's time as judge began (2842) + 8 years = 2850,8,JDG 10:6,The year the Philistine's and Ammonite's oppression ended is the year they began to oppress Israel (2850) + the years of their oppression (18) = 2868,JDG 10:8,,"START:*HYPOTHESIS:
 The year the Philistine and Ammonite oppression of Israel began is 8 years after Jair's time as judge began.
+[Shulman date p83]
+[Ussher date p55]
+END:[Shulman date p83]
+[Ussher date p55]"
+Jephthah_judges,Jephthah judges,"When the sons of Ammon fought against Israel, the elders of Gilead went to get Jephthah from the land of Tob; and they said to Jephthah, ""Come and be our chief that we may fight against the sons of Ammon.""  (JDG 11:5-6)
+ 
+ Jephthah judged Israel six years . Then Jephthah the Gileadite died and was buried in one of the cities of Gilead.  (JDG 12:7)",Judge,Jephthah_1,2855,2861,6,The year Jephthah_1 began to rule is the year his 300-year period ended = 2855,,JDG 11:11,The year Jephthah_1 ceased to judge Israel is the year he began to judge (2855) + the years he judged (6) = 2861,JDG 12:7,,"START:The Ammonite oppression is still ongoing when Jephthah began to judge (see JDG 11:12).
+*HYPOTHESIS:
+The year Jephthah began to judge is the year the 300 years of JDG 11:26 ended.
 [Shulman date p83]
 [Ussher date p55]
 END:[Shulman date p83]
@@ -504,7 +504,7 @@ END:*HYPOTHESIS:
 Israel's ""all calendar years"" approach means that Scipture records one year more than the ""total duration"" used in this dataset.  See dataset notes for more information.
 [Shulman date p83]
 [Ussher date p70]"
-Life_of_Jehoram_1,The Life of Jehoram,"He was THIRTY-TWO YEARS old when he became king, and he reigned EIGHT YEARS in Jerusalem. (2KI 8:17)",Life,Jehoram_1,3077,3121,44,The year of Jehoram_1's birth is the year his reign began (3121) - his age when his reign began (44) = 3077,32,2KI 8:17,The year of Jehoram_1's death is the year his reign ended = 3121,2KI 8:24,,
+Life_of_Jehoram_1,The Life of Jehoram,"He was THIRTY-TWO YEARS old when he became king, and he reigned EIGHT YEARS in Jerusalem. (2KI 8:17)",Life,Jehoram_1,3077,3121,44,The year of Jehoram_1's birth is the year his reign began (3109) - his age when his reign began (32) = 3077,32,2KI 8:17,The year of Jehoram_1's death is the year his reign ended = 3121,2KI 8:24,,
 Reign_of_Zimri,The reign of Zimri,"His [Elah's] servant Zimri, commander of half his chariots, conspired against him. Now he was at Tirzah drinking himself drunk in the house of Arza, who was over the household at Tirzah. Then Zimri went in and struck him and put him to death in the twenty-seventh year of Asa king of Judah, and became king in his place.  (1KI 16:9-10) 
  
 In the twenty-seventh year of Asa king of Judah, Zimri reigned SEVEN DAYS at Tirzah. Now the people were camped against Gibbethon, which belonged to the Philistines. The people who were camped heard it said, ""Zimri has Conspired and has also struck down the king."" Therefore all Israel made Omri, the commander of the army, king over Israel that day in the camp. Then Omri and all Israel with him went up from Gibbethon and besieged Tirzah.  When Zimri saw that the city was taken, he went into the citadel of the king's house and burned the king's house over him with fire, and died, because of his sins which he sinned, doing evil in the sight of the LORD, walking in the way of Jeroboam, and in his sin which he did, making Israel sin.  (1KI 16:15-19) ",Reign,Zimri_2,3078,3078,0,The year Zimri's reign began is the year Asa's reign began (3052) + 27 years - the 1-year accession/non-accession-year offset = 3078,27,1KI 16:15,The year Zimri's reign ended is the same year his reign began (3078) as he only reigned for seven days = 3078,1KI 16:15,,"START:*HYPOTHESIS:
@@ -566,16 +566,6 @@ Israel's ""all calendar years"" approach means that Scipture records one year mo
 Reign_of_Joram,The reign of Joram,"Now in the fifth year of J[eh]oram the son of Ahab king of Israel, Jehoshaphat being then the king of Judah, Jehoram the son of Jehoshaphat king of Judah became king.  (2KI 8:16)",Reign,Jehoram_1,3109,3121,12,The year Jehoram's regency began is the year Jehoshaphat's reign began (3093) + 16 years = 3109,16,,The year Jehoram's reign ended is the year his reign began (3114) + the length of his reign (8) - a 1-year duration overcount = 3121,2KI 8:17,,"""In the eleventh year."" That is to say, after the eleventh year, for he became king in the twelfth year, as we read above: (2KI 8:25): ""In the twelfth year of King Joram..."" For his father Joram became king in the fifth year of Joram son of Ahab, and he reigned for eight incomplete years, ending in the twelfth year of Joram son of Ahab, when Ahaziah became king. (Mezudat David)
 
 Shulman, p122"
-Reign_of_Ahaziah_2,The reign of Ahaziah,"In the twelfth year of Joram the son of Ahab king of Israel, Ahaziah the son of Jehoram king of Judah began to reign.  (2KI 8:25) 
- 
-Ahaziah was twenty-two years old when he became king, and he reigned one year in Jerusalem. And his mother's name was Athaliah the granddaughter of Omri king of Israel.  (2KI 8:26)",Reign,Ahaziah_2,3121,3121,0,The year Ahaziah's reign began is the year Jehoram's reign began (3110) + 12 years - Israel's 1-year all-calendar-years overcount = 3121,12,2KI 8:25,The year Ahaziah's reign ended is the year his reign began = 3121,2KI 8:26,,"START:This is the ""twelfth year of King Joram"" when counted using Israel's non-accession-year approach.  2KI 9:29 counts this time using the accession-year approach and states ""eleventh year"" accordingly.  See dataset notes for more information.
-Ahaziah was TWENTY-TWO YEARS old when he became king (2KI 8:26)
-[Shulman date p83]
-[Ussher date p72]
-END:*HYPOTHESIS:
-Although the duration is one year, the beginning and end of Ahaziah's reign is the same calendar year (3121).
-[Shulman date p83]
-[Ussher date p72]"
 Elisha_prophesies,Elisha prophesies,"The LORD said to him, “Go, return on your way to the wilderness of Damascus, and when you have arrived, you shall anoint Hazael king over Aram; and Jehu the son of Nimshi you shall anoint king over Israel; and Elisha the son of Shaphat of Abel-meholah you shall anoint as prophet in your place.  So he departed from there and found Elisha the son of Shaphat, while he was plowing with twelve pairs of oxen before him, and he with the twelfth.  And Elijah passed over to him and threw his mantle on him. (1KI 19:15-16, 19)
 Elisha died, and they buried him. Now the bands of the Moabites would invade the land in the spring of the year. (2KI 13:20)",Prophet,Elisha_1,3110,3164,54,The estimated year Elisha's time as prophet begins is the year Elijah's time as prophet ended = 3110,,1KI 19:15,The estimated year Elisha's time as prophet ends is the year Joash (Jehoash) began to reign over Israel = 3164,2KI 13:20,,"START:[Shulman date p83]
 [Ussher date p71]
@@ -587,6 +577,16 @@ Israel's ""all calendar years"" approach means that Scipture records one year mo
 [Ussher date p71]
 END:*HYPOTHESIS:
 Israel's ""all calendar years"" approach means that Scipture records one year more than the ""total duration"" used in this dataset.  See dataset notes for more information.
+[Shulman date p83]
+[Ussher date p72]"
+Reign_of_Ahaziah_2,The reign of Ahaziah,"In the twelfth year of Joram the son of Ahab king of Israel, Ahaziah the son of Jehoram king of Judah began to reign.  (2KI 8:25) 
+ 
+Ahaziah was twenty-two years old when he became king, and he reigned one year in Jerusalem. And his mother's name was Athaliah the granddaughter of Omri king of Israel.  (2KI 8:26)",Reign,Ahaziah_2,3121,3121,0,The year Ahaziah's reign began is the year Jehoram's reign began (3110) + 12 years - Israel's 1-year all-calendar-years overcount = 3121,12,2KI 8:25,The year Ahaziah's reign ended is the year his reign began = 3121,2KI 8:26,,"START:This is the ""twelfth year of King Joram"" when counted using Israel's non-accession-year approach.  2KI 9:29 counts this time using the accession-year approach and states ""eleventh year"" accordingly.  See dataset notes for more information.
+Ahaziah was TWENTY-TWO YEARS old when he became king (2KI 8:26)
+[Shulman date p83]
+[Ussher date p72]
+END:*HYPOTHESIS:
+Although the duration is one year, the beginning and end of Ahaziah's reign is the same calendar year (3121).
 [Shulman date p83]
 [Ussher date p72]"
 Reign_of_Jehu,The reign of Jehu,"Then Jehu rode in a chariot and went to Jezreel, for Joram was lying there. Ahaziah king of Judah had come down to see Joram.  (2KI 9:16)
@@ -678,7 +678,7 @@ Life_of_Ahaz_1,The Life of Ahaz,"Ahaz was TWENTY YEARS old when he became king, 
 So Ahaz slept with his fathers, and was buried with his fathers in the city of David; and his son Hezekiah reigned in his place. (2KI 16:20)",Life,Ahaz_1,3207,3246,39,The year of Ahaz_1's birth is the year his reign began (3227) - his age when his reign began (20) = 3207,20,2KI 16:2,The year of Ahaz_1's death (3246) is the year his reign ended = 3246,2KI 16:20,,
 Reign_of_Zechariah,The reign of Zechariah,"In the thirty-eighth year of Azariah king of Judah, Zechariah the son of Jeroboam became king over Israel in Samaria for six months.  (2KI 15:8)
 
-Zechariah reigned in Israel for 6 months: 772 BCE",Reign,Zechariah_1,3209,3210,1,The year Zechariah's reign began is the year Azariah's (Uzziah's) reign began (3170) + 38 years + 1 year for the the accession-year undercount = 3209,38,2KI 15:8,The year Zechariah's reign ended is the year his reign began (3209) + the length of his reign (6 months) = 3209,2KI 15:8,,"START:*HYPOTHESIS:
+Zechariah reigned in Israel for 6 months: 753-752 BCE",Reign,Zechariah_1,3209,3210,1,The year Zechariah's reign began is the year Azariah's (Uzziah's) reign began (3170) + 38 years + 1 year for the the accession-year undercount = 3209,38,2KI 15:8,The year Zechariah's reign ended is the year his reign began (3209) + the length of his reign (6 months) = 3210,2KI 15:8,,"START:*HYPOTHESIS:
 Judah counted regnal years starting the year AFTER a king took the throne (accession year) resulting in a 1-year undercount.  See dataset notes for more information.
 [Shulman date p83]
 [Ussher date p75]
@@ -858,7 +858,7 @@ END:[Shulman date p83 and p143]
 Obadiah_prophesies,Obadiah prophesies,"On the day that you stood aloof, On the day that strangers carried off his wealth, And foreigners entered his gate And cast lots for Jerusalem — You too were as one of them. (OBA 1:11)
 Obadiah's time as prophet ends",Prophet,Obadiah_12,3377,3378,1,The estimated year Obadiah's time as prophet begins is the year after Jerusalem fell to Nebuzaradan = 3377,1,OBA 1:11,The estimated year Obadiah's time as prophet ends is the year after it began = 3378,,,"START:[Ussher date p108]
 END:"
-Reign_of_Evil-merodach,The reign of Evil-merodach,Evil-merodach reigned after Nebuchadnezzar for 23 years: 560-538 BCE.,Reign,Evil-merodach_1,3402,3404,2,The year Evil-merodach's reign began is the year Jehoiachin's exile began (3365) + 37 years = 3402,37,JER 52:31,The year Evil-merodach's reign ended is the year his reign began (3402) + the length of his reign (2 years) = 3404,,,"START:[Shulman date p143]
+Reign_of_Evil-merodach,The reign of Evil-merodach,Evil-merodach reigned after Nebuchadnezzar for 2 years: 560-558 BCE.,Reign,Evil-merodach_1,3402,3404,2,The year Evil-merodach's reign began is the year Jehoiachin's exile began (3365) + 37 years = 3402,37,JER 52:31,The year Evil-merodach's reign ended is the year his reign began (3402) + the length of his reign (2 years) = 3404,,,"START:[Shulman date p143]
 [Ussher date p110]
 END:*EXTRA-BIBLICAL SOURCES:
 - Berossus, a Hellenistic-era Babylonian priest and historian, is cited in later works (e.g., by Josephus and Eusebius) stating that Evil-Merodach reigned for two years before being assassinated by his brother-in-law, Neriglissar. His account, preserved in fragments, describes Evil-Merodach’s rule as ""lawless and outrageous,"" leading to his overthrow after a short reign. This aligns with the two-year timeframe.
@@ -868,10 +868,10 @@ END:*EXTRA-BIBLICAL SOURCES:
 - The Uruk King List, a cuneiform document, records the reigns of Babylonian kings. While it does not provide detailed narratives, it confirms Evil-Merodach’s reign as brief, consistent with the two-year period noted in other sources.
 [Shulman date p143]
 [Ussher date p111]"
-Reign_of_Cyrus,The reign of Cyrus,Cyrus reigned after Darius for 3 years: 534-531 BCE.,Reign,Cyrus_1,3403,3432,29,The year Cyrus' reign over Persia began (according to extra-biblical sources) is 559 BCE which is 27 years after the destruction of the Temple in 586 (3376 AH + 27) = 3403,27,,The year Cyrus's reign over Persia ended is the year his reign over Persia began (3403) + the length of his reign (29) = 3432 (530 BCE),,,
+Reign_of_Cyrus,The reign of Cyrus,Cyrus reigned over Persia for 29 years: 559-530 BCE. His reign over Babylon began in 539 BCE.,Reign,Cyrus_1,3403,3432,29,The year Cyrus' reign over Persia began (according to extra-biblical sources) is 559 BCE which is 27 years after the destruction of the Temple in 586 (3376 AH + 27) = 3403,27,,The year Cyrus's reign over Persia ended is the year his reign over Persia began (3403) + the length of his reign (29) = 3432 (530 BCE),,,
 Reign_of_Belshazzar,The reign of Belshazzar,"Daniel 5
  
- Belshazzar reigned after Evil-merodach for 3 years: 538-535 BCE.",Reign,Belshazzar_1,3406,3423,17,The year Belshazzar's reign began (according to extra-biblical sources) is 5 about years after Evil-merodach's reign ended (3404 + 5) = 3409,5,,The year Belshazzar's reign ended is the year Cyrus' reign began = 3423,,,"START:*EXTRA-BIBLICAL SOURCE:
+ Belshazzar reigned as co-regent with his father, Nabonidus, for about 14 years: 553-539 BCE.",Reign,Belshazzar_1,3409,3423,14,The year Belshazzar's reign began (according to extra-biblical sources) is 5 about years after Evil-merodach's reign ended (3404 + 5) = 3409,5,,The year Belshazzar's reign ended is the year Cyrus' reign began = 3423,,,"START:*EXTRA-BIBLICAL SOURCE:
 The Nabonidus Chronicle, a Babylonian cuneiform text, documents the reign of Nabonidus, Belshazzar’s father, from 556 to 539 BCE. It notes that Nabonidus entrusted the kingship to Belshazzar in his third year (ca. 553 BCE) while Nabonidus was in Tema (Arabia). This suggests Belshazzar acted as co-regent or ruler in Babylon from around 553 BCE until the fall of Babylon in 539 BCE, implying a period of about 14 years. 
 [Shulman date p143]
 [Ussher date p113]
@@ -887,7 +887,7 @@ END:*EXTRA-BIBLICAL SOURCES:
 Second_Temple_construction,Second Temple construction,"Now in the SECOND YEAR of their coming to the house of God at Jerusalem in the second month, Zerubbabel the son of Shealtiel and Jeshua the son of Jozadak and the rest of their brothers the priests and the Levites, and all who came from the captivity to Jerusalem, began the work and appointed the Levites from twenty years and older to oversee the work of the house of the LORD. Then Jeshua with his sons and brothers stood united with Kadmiel and his sons, the sons of Judah and the sons of Henadad with their sons and brothers the Levites, to oversee the workmen in the temple of God. Now when the builders had laid the foundation of the temple of the LORD, the priests stood in their apparel with trumpets, and the Levites, the sons of Asaph, with cymbals, to praise the LORD according to the directions of King David of Israel. (EZR 3:8-10)",Construction,,3425,3446,21,The year the Second Temple foundation work began was in year 2 after Cyrus' decree (3423 + 2) = 3425,2,EZR 3:8,The year the second Temple's construction resumed is the year Darius' reign began (3440) + the years of his reign that had elapsed (6) = 3446,EZR 6:15,,"START:[Shulman date p143]
 [Ussher date p118]
 END:[Ussher date p128]"
-Reign_of_Darius,The reign of Darius,Darius (the First) reigned after Belshazzar for 1 year: 535-534 BCE.,Reign,Darius_1,3440,3476,36,The year Darius's reign began is 8 years after Cyrus' reign ended (3432 + 8 [the time of the reign of Cambyses]) = 3440,8,,The year Darius's reign ended is the his reign began (3440) + the length of his reign (36) = 3476,,,"START:*EXTRA-BIBLICAL SOURCES:
+Reign_of_Darius,The reign of Darius,Darius (the First) reigned after Cambyses for 36 years: 522-486 BCE.,Reign,Darius_1,3440,3476,36,The year Darius's reign began is 8 years after Cyrus' reign ended (3432 + 8 [the time of the reign of Cambyses]) = 3440,8,,The year Darius's reign ended is the his reign began (3440) + the length of his reign (36) = 3476,,,"START:*EXTRA-BIBLICAL SOURCES:
 - The Behistun Inscription, a monumental rock relief and trilingual cuneiform inscription, commissioned by Darius I, details his rise to power. It describes how Darius, a Persian noble, overthrew Gaumata (a Magian usurper claiming to be Bardiya, son of Cyrus) in 522 BCE, thus becoming king.
 - The Babylonian Contract Tablets, economic and administrative tablets from Babylon record transactions dated by regnal years of Persian kings. Tablets dated to “Year 1 of Darius” begin in late 522 BCE, after those dated to Bardiya (March–September 522 BCE).
 - The Canon of Ptolemy, a chronological list of kings used for astronomical calculations, lists Darius I as succeeding Cambyses II and Bardiya, with his reign beginning in 522/521 BCE.
@@ -914,7 +914,7 @@ Malachi_prophesies,Malachi prophesies,"The oracle of the word of the LORD to Isr
 Malachi's time as prophet ends",Prophet,Malachi_1,3472,3485,13,The estimated year Malachi's time as prophet begins is the year Nehemiah's second trip to Jerusalem occurred = 3472,,,The estimated year Malachi's time as prophet ends is the year his time as prophet began (3472) + 13 years = 3485,,,"START:[Shulman date p83]
 [Ussher date p160]  Malachi, the last of the prophets, was contemporary with Nehemiah. This we gather from the following. He nowhere exhorts the people to build the temple as Haggai and Zechariah did.  Since the Temple was now built, he reproved those disorders among the Jews which Nehemiah at his second return with a new commission did also. These are, the marriage with foreign women, MAL 2:11 withholding of tithes, MAL 3:8 and abuses in the worship of God. MAL 1:13 2:8.
 END:[Shulman date p83]"
-Reign_of_Ahasuerus,The reign of Ahasuerus,Ahasuerus reigned after Cyrus for 14 years: 532-519 BCE.,Reign,Ahasuerus_1,3476,3497,21,The year Ahasuerus's reign began is the year Darius' reign ended = 3476,,,The year Ahasuerus's reign ended is the year his reign began (3476)  + the length of his reign (21) years = 3497,,,"START:Most scholars identify Ahasuerus in Esther with Xerxes I (486–465 BCE). The description of his vast empire (127 provinces in EST 1:1) and opulent court aligns with Herodotus’ portrayal of Xerxes’ wealth and campaigns (Histories 7–9). The Greek form of Xerxes (Xerxes) matches the Hebrew Achashverosh via the Old Persian Xšayārša.  The account of the book of Esther, with its Persian court intrigue and reference to Susa (Shushan), fits Xerxes I’s reign.  No ancient sources explicitly name Xerxes as Ahasuerus, but the linguistic and historical fit is strong. The absence of precise dates in Esther allows flexibility, but Xerxes I is the consensus.  Xerxes I preceded Artaxerxes I, his son. Thus, Ahasuerus (Xerxes I) in Esther is not the same person as Artaxerxes in Ezra or Nehemiah.
+Reign_of_Ahasuerus,The reign of Ahasuerus,Ahasuerus reigned after Darius for 21 years: 486-465 BCE.,Reign,Ahasuerus_1,3476,3497,21,The year Ahasuerus's reign began is the year Darius' reign ended = 3476,,,The year Ahasuerus's reign ended is the year his reign began (3476)  + the length of his reign (21) years = 3497,,,"START:Most scholars identify Ahasuerus in Esther with Xerxes I (486–465 BCE). The description of his vast empire (127 provinces in EST 1:1) and opulent court aligns with Herodotus’ portrayal of Xerxes’ wealth and campaigns (Histories 7–9). The Greek form of Xerxes (Xerxes) matches the Hebrew Achashverosh via the Old Persian Xšayārša.  The account of the book of Esther, with its Persian court intrigue and reference to Susa (Shushan), fits Xerxes I’s reign.  No ancient sources explicitly name Xerxes as Ahasuerus, but the linguistic and historical fit is strong. The absence of precise dates in Esther allows flexibility, but Xerxes I is the consensus.  Xerxes I preceded Artaxerxes I, his son. Thus, Ahasuerus (Xerxes I) in Esther is not the same person as Artaxerxes in Ezra or Nehemiah.
 
 EXTRA-BIBLICAL SOURCES:
 Babylonian contract tablets dated to Darius I’s reign (522–486 BCE) cease in late 486 BCE (around October/November), and tablets dated to “Year 1 of Xerxes, King of Persia and Media” begin shortly thereafter, marking his accession in late 486 BCE. The transition is seamless, indicating Xerxes’ immediate recognition as king.
@@ -928,7 +928,7 @@ END:*EXTRA-BIBLICAL SOURCES:
 - In his Library of History (Book 11.69), Diodorus provides a later account of Xerxes’ assassination, attributing it to Artabanus, who briefly usurped power before Artaxerxes I’s rise.
 - The Persepolis Fortification and Treasury Tablets are administrative records continue under Xerxes until his death until mid-465 BCE, after which Artaxerxes I’s tablets begin.  This transition supports Xerxes’ death in 465 BCE.
 [Shulman date p143]"
-Reign_of_Artaxerxes,The reign of Artaxerxes,Artaxerxes reigned after Ahasuerus for 41 years:,Reign,Artaxerxes_1,3497,3538,41,"The year Artaxerxes's reign began is the year his father's, Ahasuerus' (Xerxes'), reign reign ended = 3497",,,The year Artaxerxes's reign ended is the year his reign began (3497) + the length of his reign (41) = 3538,,,"START:*EXTRA-BIBLICAL SOURCES:
+Reign_of_Artaxerxes,The reign of Artaxerxes,Artaxerxes reigned after Ahasuerus for 41 years: 465-424 BCE,Reign,Artaxerxes_1,3497,3538,41,"The year Artaxerxes's reign began is the year his father's, Ahasuerus' (Xerxes'), reign reign ended = 3497",,,The year Artaxerxes's reign ended is the year his reign began (3497) + the length of his reign (41) = 3538,,,"START:*EXTRA-BIBLICAL SOURCES:
 - Babylonian contract tablets dated to “Year 21 of Xerxes” appear until mid-465 BCE (around August), after which tablets dated to “Year 1 of Artaxerxes” begin, indicating Xerxes’ death in the summer of 465 BCE. Some tablets note a brief period of instability, possibly due to the assassination.
 - Ptolemy’s Canon lists Xerxes I’s reign as 21 years, ending in 465 BCE, with Artaxerxes I succeeding him.
 - In his Library of History (Book 11.69), Diodorus provides a later account of Xerxes’ assassination, attributing it to Artabanus, who briefly usurped power before Artaxerxes I’s rise.

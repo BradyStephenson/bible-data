@@ -91,6 +91,10 @@ The `surname` column was removed from BibleData-Person in December 2026. Full na
 
 In BibleData-PersonVerse, BibleData-PersonVerseTanakh, and BibleData-PersonVerseApostolic, each name or title is listed once per verse, and `person_label_count` shows how many times it appears in that verse. In December 2026, ten rows that repeated a name already listed for the same verse were removed, and any counts and notes they held were combined into the rows that remain. All other rows kept their original `person_verse_sequence` numbers, so these ten numbers are intentionally missing: 8266, 12435, 16334, 18347, 19997, 20062, 24845, 29078, 34167, 41496.
 
+### About the Event Years
+
+In BibleData-Event, `bce_year` holds BCE years through `event_year_ah` 3961 (1 BCE). From 3962 (1 CE) onward, it holds CE years.
+
 ## Contributing
 
 Contributions of any kind are warmly welcomed — whether corrections, new entries, removal of duplicates, additional fields, or improved documentation.
