@@ -6,7 +6,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19539955.svg)](https://doi.org/10.5281/zenodo.19539955)
 
 © 2021–2026 Brady Stephenson  
-These datasets are also available on [data.world](https://data.world/bradys).
 
 **How to cite this work:**
 
