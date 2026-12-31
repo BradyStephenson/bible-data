@@ -131,6 +131,6 @@ Scripture quotations taken from the (NASB®) New American Standard Bible®, Copy
 
 Prepared with care for students, scholars, researchers, and all who approach the Scriptures with curiosity and respect.  
 
-Questions or suggestions are always welcome. Please open an issue or reach out via [data.world](https://data.world/bradys).
+Questions or suggestions are always welcome. Please open an issue or PR.
 
-Last updated: 28 December 2026
+Last updated: 31 December 2026
