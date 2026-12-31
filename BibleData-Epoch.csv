@@ -244,20 +244,20 @@ And behold, as Barak pursued Sisera, Jael came out to meet him and said to him, 
 
 So God subdued on that day Jabin the king of Canaan before the sons of Israel.  (JDG 4:23)
  
-""Thus let all Your enemies perish, O LORD; But let those who love Him be like the rising of the sun in its might."" And the land was undisturbed for forty years.  (JDG 5:31)",Judge,Deborah_2,2749,2789,40,The year Deborah_2 began to judge is the year Shamgar_1's oppression began (2739) + 10 years = 2749,10,JDG 4:4,The year Deborah_2 ceased to judge Israel is the year she began to judge (2749) + the years she judged (40) = 2789,JDG 5:31,,"START:*HYPOTHESIS:
-The year Deborah began to judge is the year Shamgar's time as judge ended.
+""Thus let all Your enemies perish, O LORD; But let those who love Him be like the rising of the sun in its might."" And the land was undisturbed for forty years.  (JDG 5:31)",Judge,Deborah_2,2739,2779,40,The year Deborah_2 began to judge is the year Shamgar_1's time as judge ended = 2739,,JDG 4:4,The year Deborah_2 ceased to judge Israel is the year she began to judge (2739) + the years she judged (40) = 2779,JDG 5:31,,"START:*HYPOTHESIS:
+The year Deborah began to judge is the year Shamgar's time as judge ended. Her 40 years include the last 10 years of Jabin's oppression, when she was already judging Israel (see JDG 4:4). Shulman also begins her time as judge the year Ehud's ended, and Seder Olam 12 counts the years of Jabin's oppression within her 40 years.
 [Shulman date p83]
 [Ussher date p53]
 END:*HYPOTHESIS:
 Deborah judged Israel throughout the 40-year period the land was undisturbed.
 [Shulman date p83]"
-Israel_bondage_Midian,Israel in bondage to Midian,Then the sons of Israel did what was evil in the sight of the LORD; and the LORD gave them into the hands of Midian seven years.  (JDG 6:1),Bondage,,2789,2796,7,The year Midian's oppression of Israel began is the year Deborah_2's time of peace ended = 2789,,JDG 6:1,The year Midian's oppression ended is the year they began to oppress Israel (2789) + the years of their oppression (7) = 2796,JDG 6:1,,"START:*HYPOTHESIS:
+Israel_bondage_Midian,Israel in bondage to Midian,Then the sons of Israel did what was evil in the sight of the LORD; and the LORD gave them into the hands of Midian seven years.  (JDG 6:1),Bondage,,2779,2786,7,The year Midian's oppression of Israel began is the year Deborah_2's time of peace ended = 2779,,JDG 6:1,The year Midian's oppression ended is the year they began to oppress Israel (2779) + the years of their oppression (7) = 2786,JDG 6:1,,"START:*HYPOTHESIS:
 The year Midian's oppression began is the year Deborah's period of peace ended.
 [Ussher date p54]
 END:[Ussher date p54]"
 Gideon_judges,Gideon judges,"Then the angel of the LORD came and sat under the oak that was in Ophrah, which belonged to Joash the Abiezrite as his son Gideon was beating out wheat in the wine press in order to save it from the Midianites.  (JDG 6:11)
  
-So Midian was subdued before the sons of Israel, and they did not lift up their heads anymore. And the land was undisturbed for forty years in the days of Gideon.  (JDG 8:28)",Judge,Gideon_1,2791,2831,40,The year Gideon_1 began to judge is the year Midian's oppression began (2789) + 2 years = 2791,2,JDG 8:28,The year Gideon_1 ceased to judge Israel is the year he began to judge (2791) + the years he judged (40) = 2831,JDG 8:28,,"START:*HYPOTHESIS:
+So Midian was subdued before the sons of Israel, and they did not lift up their heads anymore. And the land was undisturbed for forty years in the days of Gideon.  (JDG 8:28)",Judge,Gideon_1,2781,2821,40,The year Gideon_1 began to judge is the year Midian's oppression began (2779) + 2 years = 2781,2,JDG 8:28,The year Gideon_1 ceased to judge Israel is the year he began to judge (2781) + the years he judged (40) = 2821,JDG 8:28,,"START:*HYPOTHESIS:
 The year Gideon began to judge is the second year of Midian's oppression.
 [Shulman date p83]
 [Ussher date p54]
@@ -269,13 +269,13 @@ Abimelech_rules,Abimelech rules,"And Abimelech the son of Jerubbaal [i.e. Gideon
  
 Now Abimelech ruled over Israel three years.  (JDG 9:22)
  
-When the men of Israel saw that Abimelech was dead, each departed to his home. Thus God repaid the wickedness of Abimelech, which he had done to his father in killing his seventy brothers. (JDG 9:55-56)",Reign,Abimelech_2,2831,2834,3,The year Abimelech_2 began to rule is the year Gideon_1's time as judge ended = 2831,,JDG 9:22,The year Abimelech_2's rule ended is the year he began to rule (2831) + the years he ruled (3) = 2834,JDG 9:22,,"START:*HYPOTHESIS:
+When the men of Israel saw that Abimelech was dead, each departed to his home. Thus God repaid the wickedness of Abimelech, which he had done to his father in killing his seventy brothers. (JDG 9:55-56)",Reign,Abimelech_2,2821,2824,3,The year Abimelech_2 began to rule is the year Gideon_1's time as judge ended = 2821,,JDG 9:22,The year Abimelech_2's rule ended is the year he began to rule (2821) + the years he ruled (3) = 2824,JDG 9:22,,"START:*HYPOTHESIS:
 Abimelech's treachery that brought about his rule occurred at the end of Gideon's 40-year period of peace upon Gideon's death and the search for a successor.
 [Shulman date p83]
 [Ussher date p54]
 END:[Shulman date p83]
 [Ussher date p54]"
-Tola_judges,Tola judges,"Now after Abimelech died, Tola the son of Puah, the son of Dodo, a man of Issachar, arose to save Israel; and he lived in Shamir in the hill country of Ephraim. He judged Israel twenty-three years. Then he died and was buried in Shamir.  (JDG 10:1-2)",Judge,Tola_2,2834,2857,23,The year Tola_2 began to judge is the year Abimelech_2's rule ended = 2834,,JDG 10:1,The year Tola_2 ceased to judge Israel is the year he began to judge (2834) + the years he judged (23) = 2857,JDG 10:2,,"START:*HYPOTHESIS:
+Tola_judges,Tola judges,"Now after Abimelech died, Tola the son of Puah, the son of Dodo, a man of Issachar, arose to save Israel; and he lived in Shamir in the hill country of Ephraim. He judged Israel twenty-three years. Then he died and was buried in Shamir.  (JDG 10:1-2)",Judge,Tola_2,2824,2847,23,The year Tola_2 began to judge is the year Abimelech_2's rule ended = 2824,,JDG 10:1,The year Tola_2 ceased to judge Israel is the year he began to judge (2824) + the years he judged (23) = 2847,JDG 10:2,,"START:*HYPOTHESIS:
 The year Tola began to judge is the year Abimelech's rule ended.
 [Shulman date p83]
 [Ussher date p54]
@@ -283,10 +283,8 @@ END:*HYPOTHESIS:
 Tola's judgeship overlapped with Jair's.
 [Shulman date p83]
 [Ussher date p54]"
-Life_of_Eli_1,The Life of Eli,"Now Eli was NINETY-EIGHT YEARS old, and his eyes were set so that he could not see. (1SA 4:15)
-When he mentioned the ark of God, Eli fell off the seat backward beside the gate, and his neck was broken and he died, for he was old and heavy. Thus he judged Israel FORTY years. (1SA 4:18)",Life,Eli_1,2838,2936,98,The year of Eli_1's birth is the year he died (2936) - his age when he died (98) = 2838,98,1SA 4:15,The year of Eli_1's death is the year the ark was taken in battle = 2936,1SA 4:18,,
 Jair_judges,Jair judges,"After him, Jair the Gileadite arose and judged Israel twenty-two years.  (JDG 10:3)
- ",Judge,Jair_2,2842,2864,22,The year Jair_2 began to judge is the year Tola_2 began to judge (2834) + 8 years = 2842,8,JDG 10:1,The year Jair_2 ceased to judge Israel is the year he began to judge (2842) + the years he judged (22) = 2864,JDG 10:3,,"START:*HYPOTHESIS:
+ ",Judge,Jair_2,2832,2854,22,The year Jair_2 began to judge is the year Tola_2 began to judge (2824) + 8 years = 2832,8,JDG 10:1,The year Jair_2 ceased to judge Israel is the year he began to judge (2832) + the years he judged (22) = 2854,JDG 10:3,,"START:*HYPOTHESIS:
 The year Jair began to judge is 10 years into Tola's time as judge.
 [Shulman date p83]
 [Ussher date p55]
@@ -295,12 +293,16 @@ Israel_bondage_Philistines_Ammonites,Israel in bondage to the Philistines and Am
  
 They afflicted and crushed the sons of Israel that year; for eighteen years they afflicted all the sons of Israel who were beyond the Jordan in Gilead in the land of the Amorites.  (JDG 10:8)
  
-So Jephthah crossed over to the sons of Ammon to fight against them; and the LORD gave them into his hand. He struck them with a very great slaughter from Aroer to the entrance of Minnith, twenty cities, and as far as Abel-keramim. So the sons of Ammon were subdued before the sons of Israel.  (JDG 11:32-33)",Bondage,,2850,2868,18,The year the Philistine's and Ammonite's oppression of Israel began is the year Jair_2's time as judge began (2842) + 8 years = 2850,8,JDG 10:6,The year the Philistine's and Ammonite's oppression ended is the year they began to oppress Israel (2850) + the years of their oppression (18) = 2868,JDG 10:8,,"START:*HYPOTHESIS:
-The year the Philistine and Ammonite oppression of Israel began is 8 years after Jair's time as judge began.
+So Jephthah crossed over to the sons of Ammon to fight against them; and the LORD gave them into his hand. He struck them with a very great slaughter from Aroer to the entrance of Minnith, twenty cities, and as far as Abel-keramim. So the sons of Ammon were subdued before the sons of Israel.  (JDG 11:32-33)",Bondage,,2837,2855,18,The year the Philistine's and Ammonite's oppression of Israel began is the year their oppression ended (2855) - the years of their oppression (18) = 2837,18,JDG 10:6,The year the Philistine's and Ammonite's oppression ended is the year Jephthah_1 began to judge = 2855,JDG 10:8,,"START:*HYPOTHESIS:
+The year the Philistine and Ammonite oppression of Israel began is 18 years (see JDG 10:8) before it ended, during Jair's time as judge. Ussher also begins it during Jair's time as judge.
 [Shulman date p83]
 [Ussher date p55]
-END:[Shulman date p83]
+END:*HYPOTHESIS:
+The year the Philistine and Ammonite oppression ended is the year Jephthah began to judge and subdued the Ammonites (see JDG 11:33). Ussher, Shulman, and Anstey also end it the year Jephthah began to judge. Seder Olam 12 ends it in his second year.
+[Shulman date p83]
 [Ussher date p55]"
+Life_of_Eli_1,The Life of Eli,"Now Eli was NINETY-EIGHT YEARS old, and his eyes were set so that he could not see. (1SA 4:15)
+When he mentioned the ark of God, Eli fell off the seat backward beside the gate, and his neck was broken and he died, for he was old and heavy. Thus he judged Israel FORTY years. (1SA 4:18)",Life,Eli_1,2838,2936,98,The year of Eli_1's birth is the year he died (2936) - his age when he died (98) = 2838,98,1SA 4:15,The year of Eli_1's death is the year the ark was taken in battle = 2936,1SA 4:18,,
 Jephthah_judges,Jephthah judges,"When the sons of Ammon fought against Israel, the elders of Gilead went to get Jephthah from the land of Tob; and they said to Jephthah, ""Come and be our chief that we may fight against the sons of Ammon.""  (JDG 11:5-6)
  
  Jephthah judged Israel six years . Then Jephthah the Gileadite died and was buried in one of the cities of Gilead.  (JDG 12:7)",Judge,Jephthah_1,2855,2861,6,The year Jephthah_1 began to rule is the year his 300-year period ended = 2855,,JDG 11:11,The year Jephthah_1 ceased to judge Israel is the year he began to judge (2855) + the years he judged (6) = 2861,JDG 12:7,,"START:The Ammonite oppression is still ongoing when Jephthah began to judge (see JDG 11:12).
