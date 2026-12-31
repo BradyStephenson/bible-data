@@ -580,8 +580,8 @@ He judged Israel TWENTY-THREE years. Then he died and was buried in Shamir.  (JD
 The year Tola began to judge is the year Abimelech's rule ended.
 [Shulman date p83]
 [Ussher date p54]"
-Begin_Jair_judge,Beginning of Jair's time as judge of Israel*,"After him, Jair the Gileadite arose and judged Israel TWENTY-TWO years.  (JDG 10:1-3)",Begin,Jair_2,2832,,8,JDG 10:1,The year Jair_2 began to judge is the year Tola_2 began to judge (2824) + 8 years = 2832,,,1130,2795,1210,367,2741,"*HYPOTHESIS:
-The year Jair began to judge is 10 years into Tola's time as judge.
+Begin_Jair_judge,Beginning of Jair's time as judge of Israel*,"After him, Jair the Gileadite arose and judged Israel TWENTY-TWO years.  (JDG 10:1-3)",Begin,Jair_2,2832,,8,JDG 10:3,The year Jair_2 began to judge is the year Tola_2 began to judge (2824) + 8 years = 2832,,,1130,2795,1210,367,2741,"*HYPOTHESIS:
+The year Jair began to judge is 8 years into Tola's time as judge.
 [Shulman date p83]
 [Ussher date p55]"
 Begin_Philistine_and_Ammonite_oppression,Beginning of the period of Israel's oppression by the Philistines and Ammonites*,"Then the sons of Israel again did evil in the sight of the LORD, served the Baals and the Ashtaroth, the gods of Aram, the gods of Sidon, the gods of Moab, the gods of the sons of Ammon, and the gods of the Philistines; thus they forsook the LORD and did not serve Him.  The anger of the LORD burned against Israel, and He sold them into the hands of the Philistines and into the hands of the sons of Ammon.  (JDG 10:6-7)",Begin,,2837,,18,JDG 10:6,The year the Philistine's and Ammonite's oppression of Israel began is the year their oppression ended (2855) - the years of their oppression (18) = 2837,,,1125,2799,1206,368,2762,"*HYPOTHESIS:
@@ -630,7 +630,7 @@ The year Abdon began to judge is the year Elon's time as judge ended.
 End_Abdon_judge,End of Abdon's time as judge of Israel*,"Now Abdon the son of Hillel the Pirathonite judged Israel after him.
 He had forty sons and thirty grandsons who rode on seventy donkeys; and he judged Israel EIGHT years. (JDG 12:13-14)",End,Abdon_1,2886,,8,JDG 12:14,The year Abdon_1 ceased to judge Israel is the year he began to judge (2878) + the years he judged (8) = 2886,,,1076,2848,1157,378,2811,"[Shulman date p83]
 [Ussher date p56]"
-Begin_Samson_judge,Beginning of Samson's time as judge of Israel*,So he judged Israel TWENTY years in the days of the Philistines. (JDG 15:20),Begin,Samson_1,2886,,,JDG 12:13,The year Samson_1 began to judge is the year Abdon_1's time as judge ended = 2886,,,1076,2867,1137,383,2811,"*HYPOTHESIS:
+Begin_Samson_judge,Beginning of Samson's time as judge of Israel*,So he judged Israel TWENTY years in the days of the Philistines. (JDG 15:20),Begin,Samson_1,2886,,,JDG 15:20,The year Samson_1 began to judge is the year Abdon_1's time as judge ended = 2886,,,1076,2867,1137,383,2811,"*HYPOTHESIS:
 The year Samson began to judge is the year Abdon's time as judge ended.
 [Shulman date p83]
 [Ussher date p56]"
@@ -642,7 +642,7 @@ Begin_40-year_Philistine_oppression,Beginning of the 40-year period of Israel's 
 The year the Philistine's 40-year oppression of Israel began is 10 years after Samson's time as judge began.
 [Ussher date p56]"
 Birth_Barzillai_1,Birth of Barzillai the Gileadite*,"Now Barzillai the Gileadite had come down from Rogelim; and he went on to the Jordan with the king to escort him over the Jordan.  Now Barzillai was very old, being EIGHTY YEARS old; and he had sustained the king while he stayed at Mahanaim, for he was a very great man.  The king said to Barzillai, “You cross over with me and I will sustain you in Jerusalem with me.” (2SA 19:31-33)",Birth,Barzillai_1,2898,0,80,2SA 19:32,The year of Barzillai_1's birth is the year David returned to Jerusalem after Absalom's death (2978) - Barzillai's age at that time (80) = 2898,,,1064,2891,1113,389,,[Ussher date p57]
-End_Samson_judge,End of Samson's time as judge of Israel*,So he judged Israel TWENTY years in the days of the Philistines. (JDG 15:20),End,Samson_1,2906,,20,JDG 12:14,The year Samson_1 ceased to judge Israel is the year he began to judge (2886) + the years he judged (20) = 2906,,,1056,2887,1117,385,2831,"[Shulman date p83]
+End_Samson_judge,End of Samson's time as judge of Israel*,So he judged Israel TWENTY years in the days of the Philistines. (JDG 15:20),End,Samson_1,2906,,20,JDG 15:20,The year Samson_1 ceased to judge Israel is the year he began to judge (2886) + the years he judged (20) = 2906,,,1056,2887,1117,385,2831,"[Shulman date p83]
 [Ussher date p57] - 385a"
 Birth_Jonathan_2,Birth of Jonathan*,Now the sons of Saul were Jonathan and Ishvi and Malchi-shua; and the names of his two daughters were these: the name of the firstborn Merab and the name of the younger Michal. (1SA 14:49),Birth,Jonathan_2,2911,0,1,1SA 13:16,"The year of Jonathan_2's birth is the year his younger brother, Ishvi_2, was born (2912) - 1 year (estimated) = 2911",,,1051,,,,,"*HYPOTHESIS
 Jonathan was born at least 1 year before Ishvi"
